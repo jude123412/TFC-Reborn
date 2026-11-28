@@ -190,6 +190,18 @@ ServerEvents.recipes(event => {
         Fluid.of('tfc:metal/cast_iron', 100),
         15000
     )
+    tfc.bloomery(
+        'tfc:raw_iron_bloom',
+        '2x #forge:charcoal',
+        Fluid.of('tfc:metal/cast_iron', 100),
+        15000
+    )
+    tfc.bloomery(
+        'tfc:raw_iron_bloom',
+        '#forge:coal_coke',
+        Fluid.of('tfc:metal/cast_iron', 100),
+        15000
+    )
 
     // Wrought Iron Ingot
     event.custom({

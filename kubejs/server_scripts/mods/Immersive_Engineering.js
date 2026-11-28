@@ -364,7 +364,7 @@ ServerEvents.recipes(event => {
         type: 'immersiveengineering:coke_oven',
         creosote: 500,
         input: {
-            tag: 'forge:gems/coal'
+            item: 'tfc:ore/bituminous_coal'
         },
         result: {
             item: 'kubejs:coal_coke'

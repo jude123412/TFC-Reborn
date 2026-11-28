@@ -268,7 +268,7 @@ ServerEvents.tags('item', event => {
     event.add('tfc:blasting_aggregate', 'tfc:rock/mossy_loose/gabbro')
 
     // Blast Furnace Fuel
-    event.remove('tfc:blast_furnace_fuel', 'minecraft:charcoal')
+    event.add('tfc:blast_furnace_fuel', '#forge:coal_coke')
     event.add('tfc:blast_furnace_fuel', 'tfcoreprocessing:kindle/charcoal_pellets')
     event.add('tfc:blast_furnace_fuel', 'tfcoreprocessing:kindle/coke_pellets')
 

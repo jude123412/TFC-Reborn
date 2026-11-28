@@ -57,10 +57,10 @@ TFCEvents.data(event => {
     event.itemSize('kubejs:wooden_board', 'small', 'medium')
 
     // Coal Coke
-    event.fuel('kubejs:coal_coke', 1550, 3300, null)
+    event.fuel('kubejs:coal_coke', 1550, 2200, null)
 
     // Block of Coal Coke
-    event.fuel('kubejs:coal_coke_block', 1550, 33000, null)
+    event.fuel('kubejs:coal_coke_block', 1550, 19800, null)
 
     // Refactory Clay Knapping
     event.knappingType(
@@ -1090,7 +1090,7 @@ ServerEvents.recipes(event => {
     event.custom({
         type: 'tfc:quern',
         ingredient: {
-            tag: 'forge:gems/coal'
+            item: 'tfc:ore/lignite'
         },
         result: {
             item: 'kubejs:powder/coal',
@@ -1098,10 +1098,20 @@ ServerEvents.recipes(event => {
         }
     })
     event.custom({
+        type: 'tfc:quern',
+        ingredient: {
+            item: 'tfc:ore/bituminous_coal'
+        },
+        result: {
+            item: 'kubejs:powder/coal',
+            count: 6
+        }
+    })
+    event.custom({
         type: 'create:milling',
         ingredients: [
             {
-                tag: 'forge:gems/coal'
+                item: 'tfc:ore/lignite'
             }
         ],
         processingTime: 400,
@@ -1113,10 +1123,25 @@ ServerEvents.recipes(event => {
         ]
     })
     event.custom({
+        type: 'create:milling',
+        ingredients: [
+            {
+                item: 'tfc:ore/bituminous_coal'
+            }
+        ],
+        processingTime: 400,
+        results: [
+            {
+                item: 'kubejs:powder/coal',
+                count: 6
+            }
+        ]
+    })
+    event.custom({
         type: 'create:crushing',
         ingredients: [
             {
-                tag: 'forge:gems/coal'
+                item: 'tfc:ore/lignite'
             }
         ],
         processingTime: 400,
@@ -1126,8 +1151,23 @@ ServerEvents.recipes(event => {
                 count: 4
             },
             {
-                chance: 0.50,
-                item: 'kubejs:powder/coal'
+                chance: 0.10,
+                item: 'tfc:powder/sulfur'
+            }
+        ]
+    })
+    event.custom({
+        type: 'create:crushing',
+        ingredients: [
+            {
+                item: 'tfc:ore/bituminous_coal'
+            }
+        ],
+        processingTime: 400,
+        results: [
+            {
+                item: 'kubejs:powder/coal',
+                count: 6
             },
             {
                 chance: 0.10,
@@ -1138,7 +1178,7 @@ ServerEvents.recipes(event => {
     event.custom({
         type: 'railcraft:crusher',
         ingredient: {
-            tag: 'forge:gems/coal'
+            item: 'tfc:ore/lignite'
         },
         outputs: [
             {
@@ -1146,7 +1186,28 @@ ServerEvents.recipes(event => {
                 result: {
                     item: 'kubejs:powder/coal'
                 },
-                count: 5
+                count: 4
+            },
+            {
+                probability: 0.20,
+                result: {
+                    item: 'tfc:powder/sulfur'
+                }
+            },
+        ]
+    })
+    event.custom({
+        type: 'railcraft:crusher',
+        ingredient: {
+            item: 'tfc:ore/bituminous_coal'
+        },
+        outputs: [
+            {
+                probability: 1.00,
+                result: {
+                    item: 'kubejs:powder/coal'
+                },
+                count: 6
             },
             {
                 probability: 0.20,
@@ -1160,7 +1221,26 @@ ServerEvents.recipes(event => {
         type: "immersiveengineering:crusher",
         energy: 6000,
         input: {
-            tag: 'forge:gems/coal'
+            item: 'tfc:ore/lignite'
+        },
+        result: {
+            item: 'kubejs:powder/coal',
+            count: 4
+        },
+        secondaries: [
+            {
+                chance: 0.30,
+                output: {
+                    item: 'tfc:powder/sulfur'
+                } 
+            }
+        ]
+    })
+    event.custom({
+        type: "immersiveengineering:crusher",
+        energy: 6000,
+        input: {
+            item: 'tfc:ore/bituminous_coal'
         },
         result: {
             item: 'kubejs:powder/coal',
