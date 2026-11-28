@@ -944,4 +944,20 @@ ServerEvents.recipes(event => {
         secondaries: [],
         time: 100
     })
+
+    // Rotation Speed Controller
+    event.remove({id: 'create:crafting/kinetics/rotation_speed_controller'})
+    event.shaped(
+        'create:rotation_speed_controller',
+        [
+            'M',
+            'F',
+            'S'
+        ],
+        {
+            M: 'tfc:brass_mechanisms',
+            F: 'create:brass_casing',
+            S: 'create:shaft'
+        }
+    )
 })
