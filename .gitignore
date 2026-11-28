@@ -37,3 +37,5 @@ config/trinketsandbaubles_mana_hud.json
 /local
 config/buildcraft-update-checker.json
 config/resourceful-config-web.json
+config/buildcraft/server-defaults.properties
+config/buildcraft/client.properties
