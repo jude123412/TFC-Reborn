@@ -267,6 +267,11 @@ ServerEvents.tags('item', event => {
     event.add('tfc:blasting_aggregate', 'tfc:rock/loose/gabbro')
     event.add('tfc:blasting_aggregate', 'tfc:rock/mossy_loose/gabbro')
 
+    // Blast Furnace Fuel
+    event.remove('tfc:blast_furnace_fuel', 'minecraft:charcoal')
+    event.add('tfc:blast_furnace_fuel', 'tfcoreprocessing:kindle/charcoal_pellets')
+    event.add('tfc:blast_furnace_fuel', 'tfcoreprocessing:kindle/coke_pellets')
+
     // Remove these to stop them showing up
     // in railcraft loot tables
     event.removeAll('railcraft:ingot_chest_loot')

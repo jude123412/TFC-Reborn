@@ -177,9 +177,10 @@ ServerEvents.recipes(event => {
     })
 
     // Raw Iron Bloom
+    event.remove({id: 'tfc:bloomery/raw_iron_bloom'})
     tfc.bloomery(
         'tfc:raw_iron_bloom',
-        'kubejs:coal_coke',
+        '2x tfcoreprocessing:kindle/charcoal_pellets',
         Fluid.of('tfc:metal/cast_iron', 100),
         15000
     )
