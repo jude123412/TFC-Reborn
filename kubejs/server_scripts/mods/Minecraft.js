@@ -693,7 +693,7 @@ ServerEvents.recipes(event => {
     // TNT
     event.remove({id: 'minecraft:tnt'})
     event.shaped(
-        Item.of('minecraft:tnt', 4),
+        Item.of('minecraft:tnt'),
         [
             'NSN',
             'PNP',
