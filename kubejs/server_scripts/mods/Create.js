@@ -960,4 +960,37 @@ ServerEvents.recipes(event => {
             S: 'create:shaft'
         }
     )
+
+    // Cardboard
+    event.remove({id: 'create:pressing/cardboard'})
+    event.custom({
+        type: 'create:pressing',
+        ingredients: [
+            {
+                item: 'tfc:unrefined_paper',
+                count: 2
+            }
+        ],
+        results: [
+            {
+                item: 'create:cardboard'
+            }
+        ]
+    })
+    event.custom({
+        type: 'tfc:anvil',
+        input: {
+            item: 'tfc:unrefined_paper'
+        },
+        result: {
+            item: 'create:cardboard'
+        },
+        tier: 0,
+        rules: [
+            'hit_any',
+            'bend_second_last',
+            'hit_any'
+        ],
+        "apply_forging_bonus": false
+    })
 })

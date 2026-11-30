@@ -440,6 +440,19 @@ ServerEvents.recipes(event => {
         ],
         "apply_forging_bonus": false
     })
+    event.custom({
+        type: 'create:pressing',
+        ingredients: [
+            {
+                item: 'create:pulp'
+            }
+        ],
+        results: [
+            {
+                item: 'tfc:unrefined_paper'
+            }
+        ]
+    })
 
     // Flux
     event.remove({id: 'tfc:quern/fluxstone'})
