@@ -477,4 +477,9 @@ ClientEvents.lang('en_us', event => {
     // Knapping Recipe Names
     event.add('tfc.jei.refactory_clay_knapping', 'Refactory Clay Knapping Recipe')
     event.add('tfc.jei.lumber_knapping', 'Lumber Knapping Recipe')
+
+    // Jei Custom Categories
+    event.add('jei.kubejs.tfc_ore_veins.category', 'TFC Ore Veins')
+    event.add('jei.kubejs.tfc_ore_veins.height', 'Height:')
+    event.add('jei.kubejs.tfc_ore_veins.stone', 'Generates In:')
 })
