@@ -55,3 +55,43 @@
 	#Allowed Values: AUTO, TRUE, FALSE
 	energySource = "AUTO"
 
+#Manual settings
+[manual]
+	#Whether the Immersive Manual item is registered. AUTO registers it only when Immersive Engineering is not loaded, since Immersive Engineering has its own manual; TRUE always registers it and FALSE never does. Read once at startup; a change needs a game restart.
+	#Allowed Values: AUTO, TRUE, FALSE
+	registration = "AUTO"
+
+[blocks]
+
+	[blocks.barrels]
+		#Whether the Creative Barrel is registered. When false it is not registered at all, and a placed Creative Barrel and its fluid are removed when its chunk loads. Read once at startup; a change needs a game restart.
+		barrel_creative_enable = true
+		#Whether the Open Barrel is registered. When false it is not registered at all, and a placed Open Barrel and its fluid are removed when its chunk loads. Read once at startup; a change needs a game restart.
+		barrel_open_enable = true
+		#Whether the Steel Barrel is registered. When false it is not registered at all, and a placed Steel Barrel and its fluid are removed when its chunk loads. Read once at startup; a change needs a game restart.
+		barrel_steel_enable = true
+		#Whether the Metal Barrel is registered. AUTO registers it only when Immersive Engineering is not loaded, since Immersive Engineering has its own metal barrel; TRUE always registers it and FALSE never does. When it is not registered, a placed Metal Barrel and its fluid are removed when its chunk loads. Read once at startup; a change needs a game restart.
+		#Allowed Values: AUTO, TRUE, FALSE
+		barrel_metal_registration = "AUTO"
+		#How much fluid the Creative Barrel offers each neighbor per tick. Default 2147483647.
+		#Range: > 1
+		barrel_creative_outputAmount = 2147483647
+		#The capacity of the tank for the Open Barrel. Default 12000.
+		#Range: > 1
+		barrel_open_tankSize = 12000
+		#How fast can the Open Barrel push fluids out, in mB. Default 1000.
+		#Range: > 1
+		barrel_open_transferSpeed = 1000
+		#The capacity of the tank for the Steel Barrel. Default 24000.
+		#Range: > 1
+		barrel_steel_tankSize = 24000
+		#How fast can the Steel Barrel push fluids out, in mB. Default 1000.
+		#Range: > 1
+		barrel_steel_transferSpeed = 1000
+		#The capacity of the tank for the Metal Barrel. Default 12000.
+		#Range: > 1
+		barrel_metal_tankSize = 12000
+		#How fast can the Metal Barrel push fluids out, in mB. Default 40.
+		#Range: > 1
+		barrel_metal_transferSpeed = 40
+
