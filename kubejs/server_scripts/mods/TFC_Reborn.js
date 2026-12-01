@@ -1087,174 +1087,33 @@ ServerEvents.recipes(event => {
     })
 
     // Coal Powder
-    event.custom({
-        type: 'tfc:quern',
-        ingredient: {
-            item: 'tfc:ore/lignite'
-        },
-        result: {
-            item: 'kubejs:powder/coal',
-            count: 4
-        }
-    })
-    event.custom({
-        type: 'tfc:quern',
-        ingredient: {
-            item: 'tfc:ore/bituminous_coal'
-        },
-        result: {
-            item: 'kubejs:powder/coal',
-            count: 6
-        }
-    })
-    event.custom({
-        type: 'create:milling',
-        ingredients: [
+    global.simpleCrushingRecipe(
+        event,
+        'tfc:ore/lignite',
+        'kubejs:powder/coal',
+        1,
+        4,
+        [
             {
-                item: 'tfc:ore/lignite'
+                item: 'tfc:powder/sulfur',
+                chance: 0.10
             }
         ],
-        processingTime: 400,
-        results: [
+    )
+
+    global.simpleCrushingRecipe(
+        event,
+        'tfc:ore/bituminous_coal',
+        'kubejs:powder/coal',
+        1,
+        6,
+        [
             {
-                item: 'kubejs:powder/coal',
-                count: 4
-            }
-        ]
-    })
-    event.custom({
-        type: 'create:milling',
-        ingredients: [
-            {
-                item: 'tfc:ore/bituminous_coal'
-            }
-        ],
-        processingTime: 400,
-        results: [
-            {
-                item: 'kubejs:powder/coal',
-                count: 6
-            }
-        ]
-    })
-    event.custom({
-        type: 'create:crushing',
-        ingredients: [
-            {
-                item: 'tfc:ore/lignite'
+                item: 'tfc:powder/sulfur',
+                chance: 0.10
             }
         ],
-        processingTime: 400,
-        results: [
-            {
-                item: 'kubejs:powder/coal',
-                count: 4
-            },
-            {
-                chance: 0.10,
-                item: 'tfc:powder/sulfur'
-            }
-        ]
-    })
-    event.custom({
-        type: 'create:crushing',
-        ingredients: [
-            {
-                item: 'tfc:ore/bituminous_coal'
-            }
-        ],
-        processingTime: 400,
-        results: [
-            {
-                item: 'kubejs:powder/coal',
-                count: 6
-            },
-            {
-                chance: 0.10,
-                item: 'tfc:powder/sulfur'
-            }
-        ]
-    })
-    event.custom({
-        type: 'railcraft:crusher',
-        ingredient: {
-            item: 'tfc:ore/lignite'
-        },
-        outputs: [
-            {
-                probability: 1.00,
-                result: {
-                    item: 'kubejs:powder/coal'
-                },
-                count: 4
-            },
-            {
-                probability: 0.20,
-                result: {
-                    item: 'tfc:powder/sulfur'
-                }
-            },
-        ]
-    })
-    event.custom({
-        type: 'railcraft:crusher',
-        ingredient: {
-            item: 'tfc:ore/bituminous_coal'
-        },
-        outputs: [
-            {
-                probability: 1.00,
-                result: {
-                    item: 'kubejs:powder/coal'
-                },
-                count: 6
-            },
-            {
-                probability: 0.20,
-                result: {
-                    item: 'tfc:powder/sulfur'
-                }
-            },
-        ]
-    })
-    event.custom({
-        type: "immersiveengineering:crusher",
-        energy: 6000,
-        input: {
-            item: 'tfc:ore/lignite'
-        },
-        result: {
-            item: 'kubejs:powder/coal',
-            count: 4
-        },
-        secondaries: [
-            {
-                chance: 0.30,
-                output: {
-                    item: 'tfc:powder/sulfur'
-                } 
-            }
-        ]
-    })
-    event.custom({
-        type: "immersiveengineering:crusher",
-        energy: 6000,
-        input: {
-            item: 'tfc:ore/bituminous_coal'
-        },
-        result: {
-            item: 'kubejs:powder/coal',
-            count: 6
-        },
-        secondaries: [
-            {
-                chance: 0.30,
-                output: {
-                    item: 'tfc:powder/sulfur'
-                } 
-            }
-        ]
-    })
+    )
 
     // Sawdust
     global.simpleCrushingRecipe(event, 'tfc:stick_bundle', 'kubejs:powder/wood', 1, 2)

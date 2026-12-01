@@ -1,13 +1,61 @@
-global.simpleCrushingRecipe = function(event, input, output, inputAmount, outputAmount) {
+global.simpleCrushingRecipe = function(event, input, output, inputAmount, outputAmount, byproducts) {
 
     let inputCount = inputAmount > 1 ? inputAmount : 1
     let outputCount = outputAmount > 1 ? outputAmount : 1
+
     let ingredient = input.startsWith('#') ? {
         tag: input.substring(1),
         count: inputCount
     } : {
         item: input,
         count: inputCount
+    }
+
+    let createResults = [
+        {
+            item: output,
+            count: outputCount
+        },
+    ]
+
+
+    let railcraftOutputs = [
+        {
+            probability: 1.00,
+            result: {
+                item: output
+            },
+            count: outputCount
+        }
+    ]
+
+    let ieSecondaries = []
+
+    if (byproducts) {
+        for (let byproduct of byproducts) {
+
+            createResults.push({
+                item: byproduct.item,
+                chance: byproduct.chance,
+                count: byproduct.count || 1
+            })
+
+            railcraftOutputs.push({
+                probability: byproduct.chance * 2,
+                result: {
+                    item: byproduct.item,
+                },
+                count: byproduct.count || 1
+            })
+
+            ieSecondaries.push({
+                chance: byproduct.chance * 3,
+                output: {
+                    item: byproduct.item,
+                    count: byproduct.count || 1
+                }
+            })
+        }
     }
 
     // Quern
@@ -20,7 +68,7 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
         }
     })
 
-    // Create Milling/Crushing
+    // Create Milling
     event.custom({
         type: 'create:milling',
         ingredients: [
@@ -35,19 +83,21 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
         ]
     })
 
+    // Create Crushing
+    event.custom({
+        type: 'create:crushing',
+        ingredients: [
+            ingredient
+        ],
+        processingTime: 400,
+        results: createResults
+    })
+
     // Railcraft Crushing
     event.custom({
         type: 'railcraft:crusher',
         ingredient: ingredient,
-        outputs: [
-            {
-                probability: 1.00,
-                result: {
-                    item: output
-                },
-                count: outputCount
-            }
-        ]
+        outputs: railcraftOutputs
     })
 
     // Immersive Engineering Crushing
@@ -59,6 +109,6 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
             item: output,
             count: outputCount
         },
-        secondaries: []
+        secondaries: ieSecondaries
     })
 }
