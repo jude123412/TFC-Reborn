@@ -200,6 +200,7 @@ ServerEvents.recipes(event => {
     event.remove({id: 'create:pressing/compat/immersiveengineering/plate_constantan'})
     event.remove({id: 'create:pressing/compat/immersiveengineering/plate_electrum'})
     event.remove({id: 'create:pressing/compat/immersiveengineering/plate_steel'})
+    event.remove({id: 'create:crushing/obsidian'})
 
     // Copper Backtank
     event.replaceInput(

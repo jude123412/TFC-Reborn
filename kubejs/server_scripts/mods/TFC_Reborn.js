@@ -111,90 +111,32 @@ ServerEvents.recipes(event => {
     )
 
     // Obsidian Powder
-    event.remove({id: 'railcraft:crusher/crushing_obsidian'})
-    event.remove({id: 'railcraft:crusher/crushing_crushed_obsidian'})
-    event.remove({id: 'railcraft:crusher/crushing_personal_world_spike'})
-    event.remove({id: 'create:crushing/obsidian'})
-    event.remove({id: 'mekanism:enriching/conversion/obsidian_to_obsidian_dust'})
-    create.crushing(['railcraft:crushed_obsidian', Item.of('kubejs:powder/obsidian').withChance(0.25)], '#forge:obsidian')
-    create.crushing(['kubejs:powder/obsidian', Item.of('kubejs:powder/obsidian').withChance(0.25)], 'railcraft:crushed_obsidian')
-    event.custom({
-        type: 'railcraft:crusher',
-        ingredient: {
-            tag: 'forge:obsidian'
-        },
-        outputs: [
+    global.simpleCrushingRecipe(
+        event,
+        '#forge:obsidian',
+        'railcraft:crushed_obsidian',
+        1,
+        1,
+        [
             {
-                probability: 1.0,
-                result: {
-                    item: 'railcraft:crushed_obsidian'
-                }
-            },
-            {
-                probability: 0.50,
-                result: {
-                    item: 'kubejs:powder/obsidian'
-                }
+                item: 'kubejs:powder/obsidian',
+                chance: 0.25
             }
-        ]
-    })
-    event.custom({
-        type: 'railcraft:crusher',
-        ingredient: {
-            item: 'railcraft:crushed_obsidian'
-        },
-        outputs: [
+        ],
+    )
+    global.simpleCrushingRecipe(
+        event,
+        'railcraft:crushed_obsidian',
+        'kubejs:powder/obsidian',
+        1,
+        1,
+        [
             {
-                probability: 1.0,
-                result: {
-                    item: 'kubejs:powder/obsidian'
-                }
-            },
-            {
-                probability: 0.50,
-                result: {
-                    item: 'kubejs:powder/obsidian'
-                }
+                item: 'kubejs:powder/obsidian',
+                chance: 0.25
             }
-        ]
-    })
-    event.custom({
-        type: "immersiveengineering:crusher",
-        energy: 6000,
-        input: {
-            tag: 'forge:obsidian'
-        },
-        result: {
-            item: 'railcraft:crushed_obsidian'
-        },
-        secondaries: [
-            {
-                chance: 0.75,
-                output: {
-                    item: 'kubejs:powder/obsidian'
-                }
-            }
-        ]
-    })
-    event.custom({
-        type: "immersiveengineering:crusher",
-        energy: 6000,
-        input: {
-            item: 'railcraft:crushed_obsidian'
-        },
-        result: {
-            item: 'kubejs:powder/obsidian'
-        },
-        secondaries: [
-            {
-                chance: 0.75,
-                output: {
-                    item: 'kubejs:powder/obsidian'
-                }
-            }
-        ]
-    })
-    mekanism.enriching(Item.of('kubejs:powder/obsidian', 4), Item.of('#forge:obsidian'))
+        ],
+    )
 
     // Block of Coal Coke
     event.shapeless('kubejs:coal_coke_block', [
@@ -790,54 +732,7 @@ ServerEvents.recipes(event => {
     })
 
     // Ender Pearl Powder
-    event.custom({
-        type: 'tfc:quern',
-        ingredient: {
-            item: 'minecraft:ender_pearl'
-        },
-        result: {
-            item: 'kubejs:powder/ender'
-        }
-    })
-    event.custom({
-        type: 'create:milling',
-        ingredients: [
-            {
-                item: 'minecraft:ender_pearl'
-            }
-        ],
-        processingTime: 400,
-        results: [
-            {
-                item: 'kubejs:powder/ender'
-            }
-        ]
-    })
-    event.custom({
-        type: 'railcraft:crusher',
-        ingredient: {
-            item: 'minecraft:ender_pearl'
-        },
-        outputs: [
-            {
-                probability: 1.00,
-                result: {
-                    item: 'kubejs:powder/ender'
-                }
-            }
-        ]
-    })
-    event.custom({
-        type: "immersiveengineering:crusher",
-        energy: 6000,
-        input: {
-            item: 'minecraft:ender_pearl'
-        },
-        result: {
-            item: 'kubejs:powder/ender'
-        },
-        secondaries: []
-    })
+    global.simpleCrushingRecipe(event, 'minecraft:ender_pearl', 'kubejs:powder/ender')
 
     // Iron Spike Maul head
     event.custom({

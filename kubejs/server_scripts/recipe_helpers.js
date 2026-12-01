@@ -41,7 +41,7 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
             })
 
             railcraftOutputs.push({
-                probability: byproduct.chance * 2,
+                probability: byproduct.chance * 2 > 1.00 ? 1.00 : byproduct.chance * 2,
                 result: {
                     item: byproduct.item,
                 },
@@ -49,7 +49,7 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
             })
 
             ieSecondaries.push({
-                chance: byproduct.chance * 3,
+                chance: byproduct.chance * 3 > 1.00 ? 1.00 : byproduct.chance * 3,
                 output: {
                     item: byproduct.item,
                     count: byproduct.count || 1
@@ -84,14 +84,16 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
     })
 
     // Create Crushing
-    event.custom({
-        type: 'create:crushing',
-        ingredients: [
-            ingredient
-        ],
-        processingTime: 400,
-        results: createResults
-    })
+    if (byproducts) {
+        event.custom({
+            type: 'create:crushing',
+            ingredients: [
+                ingredient
+            ],
+            processingTime: 400,
+            results: createResults
+        })
+    }
 
     // Railcraft Crushing
     event.custom({

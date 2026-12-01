@@ -194,6 +194,9 @@ ServerEvents.recipes(event => {
     event.remove({id: 'railcraft:coke_oven/coal_coke_block'})
     event.remove({id: 'railcraft:coke_oven/coal_coke'})
     event.remove({id: 'railcraft:coke_oven_bricks'})
+    event.remove({id: 'railcraft:crusher/crushing_obsidian'})
+    event.remove({id: 'railcraft:crusher/crushing_crushed_obsidian'})
+    event.remove({id: 'railcraft:crusher/crushing_personal_world_spike'})
 
     // Locking Track Kit
     event.replaceInput(
