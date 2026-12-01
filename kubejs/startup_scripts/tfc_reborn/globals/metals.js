@@ -1129,7 +1129,7 @@ global.metals = {
         anvil: null,
 
         nugget: null,
-        plate: null,
+        plate: 'kubejs:metal/plate/cast_iron',
         gear: null,
         gear_half: null,
         wire: null,

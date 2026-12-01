@@ -83,6 +83,15 @@ ServerEvents.recipes(event => {
     event.remove({id: 'createdieselgenerators:distillation/crude_oil'})
     event.remove({id: 'createaddition:compat/immersiveengineering/item_application/kiln_brick_using_deployer'})
     event.remove({id: 'createaddition:compat/immersiveengineering/item_application/kiln_brick'})
+    event.remove({id: 'steampowered:bronze_cogwheel'})
+    event.remove({id: 'steampowered:bronze_large_cogwheel'})
+    event.remove({id: 'steampowered:cast_iron_cogwheel'})
+    event.remove({id: 'steampowered:cast_iron_large_cogwheel'})
+    event.remove({id: 'steampowered:steel_cogwheel'})
+    event.remove({id: 'steampowered:steel_large_cogwheel'})
+    event.remove({id: 'steampowered:brass_flywheel'})
+    event.remove({id: 'steampowered:furnace_engine'})
+    event.remove({id: 'steampowered:alternator'})
 
     // Recipe Removal by output
     event.remove({output: 'createdieselgenerators:wood_chip'})
@@ -95,7 +104,7 @@ ServerEvents.recipes(event => {
     // Diesel Engine
     event.remove({id: 'createdieselgenerators:crafting/diesel_engine'})
     event.shaped(
-        'createdieselgenerators:diesel_engine', 
+        Item.of('createdieselgenerators:diesel_engine'), 
         [
             ' F ',
             'PSP',
@@ -113,7 +122,7 @@ ServerEvents.recipes(event => {
     // Huge Diesel Engine
     event.remove({id: 'createdieselgenerators:crafting/huge_diesel_engine'})
     event.shaped(
-        'createdieselgenerators:huge_diesel_engine', 
+        Item.of('createdieselgenerators:huge_diesel_engine'), 
         [
             'AFA',
             'PSP',
@@ -167,7 +176,7 @@ ServerEvents.recipes(event => {
     )
 
     // Chip Wood to Sawdust
-        event.shapeless(
+    event.shapeless(
         Item.of('createdieselgenerators:chip_wood_block'),
         [
             'createdieselgenerators:chip_wood_block',
@@ -192,7 +201,7 @@ ServerEvents.recipes(event => {
     // Lighter
     event.remove({id: 'createdieselgenerators:crafting/lighter'})
     event.shaped(
-        'createdieselgenerators:lighter', 
+        Item.of('createdieselgenerators:lighter'), 
         [
             ' BL',
             'BSB',
@@ -216,7 +225,7 @@ ServerEvents.recipes(event => {
     // Track layers Bag
     event.remove({id: 'createdieselgenerators:crafting/track_layers_bag'})
     event.shaped(
-        'createdieselgenerators:track_layers_bag', 
+        Item.of('createdieselgenerators:track_layers_bag'), 
         [
             ' S ',
             'LLL',
@@ -481,5 +490,242 @@ ServerEvents.recipes(event => {
                 amount: 125
             }
         ]
+    })
+
+    // Bronze Boiler
+    event.remove({id: 'steampowered:bronze_boiler'})
+    event.shaped(
+        Item.of('steampowered:bronze_boiler'), 
+        [
+            'BBB',
+            'BPB',
+            'BPB'
+        ],
+        {
+            B: '#forge:plates/bronze',
+            P: 'create:fluid_pipe'
+        }
+    )
+
+    // Bronze Burning Chamber
+    event.remove({id: 'steampowered:bronze_burner'})
+    event.shaped(
+        Item.of('steampowered:bronze_burner'), 
+        [
+            'BBB',
+            'B B',
+            'PPP'
+        ],
+        {
+            B: '#forge:plates/bronze',
+            P: 'minecraft:bricks'
+        }
+    )
+
+    // Bronze Steam Engine
+    event.remove({id: 'steampowered:bronze_steam_engine'})
+    event.shaped(
+        Item.of('steampowered:bronze_steam_engine'), 
+        [
+            'BPI',
+            'BSM',
+            'BPI'
+        ],
+        {
+            B: '#forge:plates/bronze',
+            P: 'create:fluid_pipe',
+            I: '#forge:ingots/bronze',
+            S: 'createdieselgenerators:engine_piston',
+            M: 'tfc:brass_mechanisms'
+        }
+    )
+
+    // Bronze Flywheel
+    event.remove({id: 'steampowered:bronze_flywheel'})
+    event.custom({
+        type: 'create:mechanical_crafting',
+        acceptMirrored: false,
+        result: {
+            item: 'steampowered:bronze_flywheel'
+        },
+        pattern: [
+            ' III ',
+            'ICPCI',
+            'IPSPI',
+            'ICPCI',
+            ' III '
+        ],
+        key: {
+            I: {
+                tag: 'forge:ingots/bronze'
+            },
+            C: {
+                tag: 'forge:double_ingots/bronze'
+            },
+            P: {
+                tag:  'minecraft:planks'
+            },
+            S: {
+                item: 'create:shaft'
+            }
+        }
+    })
+
+    // Cast Iron Boiler
+    event.remove({id: 'steampowered:cast_iron_boiler'})
+    event.shaped(
+        Item.of('steampowered:cast_iron_boiler'), 
+        [
+            'BBB',
+            'BPB',
+            'BPB'
+        ],
+        {
+            B: '#forge:plates/cast_iron',
+            P: 'create:fluid_pipe'
+        }
+    )
+
+    // Cast Iron Burning Chamber
+    event.remove({id: 'steampowered:cast_iron_burner'})
+    event.shaped(
+        Item.of('steampowered:cast_iron_burner'), 
+        [
+            'BBB',
+            'B B',
+            'PPP'
+        ],
+        {
+            B: '#forge:plates/cast_iron',
+            P: 'minecraft:bricks'
+        }
+    )
+
+    // Cast Iron Steam Engine
+    event.remove({id: 'steampowered:cast_iron_steam_engine'})
+    event.shaped(
+        Item.of('steampowered:cast_iron_steam_engine'), 
+        [
+            'BPI',
+            'BSM',
+            'BPI'
+        ],
+        {
+            B: '#forge:plates/cast_iron',
+            P: 'create:fluid_pipe',
+            I: '#forge:ingots/cast_iron',
+            S: 'createdieselgenerators:engine_piston',
+            M: 'tfc:brass_mechanisms'
+        }
+    )
+
+    // Cast Iron Flywheel
+    event.remove({id: 'steampowered:cast_iron_flywheel'})
+    event.custom({
+        type: 'create:mechanical_crafting',
+        acceptMirrored: false,
+        result: {
+            item: 'steampowered:cast_iron_flywheel'
+        },
+        pattern: [
+            ' III ',
+            'ICPCI',
+            'IPSPI',
+            'ICPCI',
+            ' III '
+        ],
+        key: {
+            I: {
+                tag: 'forge:ingots/cast_iron'
+            },
+            C: {
+                tag: 'forge:double_ingots/cast_iron'
+            },
+            P: {
+                tag:  'minecraft:planks'
+            },
+            S: {
+                item: 'create:shaft'
+            }
+        }
+    })
+
+    // Steel Boiler
+    event.remove({id: 'steampowered:steel_boiler'})
+    event.shaped(
+        Item.of('steampowered:steel_boiler'), 
+        [
+            'BBB',
+            'BPB',
+            'BPB'
+        ],
+        {
+            B: '#forge:plates/steel',
+            P: 'create:fluid_pipe'
+        }
+    )
+
+    // Steel Burning Chamber
+    event.remove({id: 'steampowered:steel_burner'})
+    event.shaped(
+        Item.of('steampowered:steel_burner'), 
+        [
+            'BBB',
+            'B B',
+            'PPP'
+        ],
+        {
+            B: '#forge:plates/steel',
+            P: 'minecraft:bricks'
+        }
+    )
+
+    // Steel Steam Engine
+    event.remove({id: 'steampowered:steel_steam_engine'})
+    event.shaped(
+        Item.of('steampowered:steel_steam_engine'), 
+        [
+            'BPI',
+            'BSM',
+            'BPI'
+        ],
+        {
+            B: '#forge:plates/steel',
+            P: 'create:fluid_pipe',
+            I: '#forge:ingots/steel',
+            S: 'createdieselgenerators:engine_piston',
+            M: 'tfc:brass_mechanisms'
+        }
+    )
+
+    // Steel Flywheel
+    event.remove({id: 'steampowered:steel_flywheel'})
+    event.custom({
+        type: 'create:mechanical_crafting',
+        acceptMirrored: false,
+        result: {
+            item: 'steampowered:steel_flywheel'
+        },
+        pattern: [
+            ' III ',
+            'ICPCI',
+            'IPSPI',
+            'ICPCI',
+            ' III '
+        ],
+        key: {
+            I: {
+                tag: 'forge:ingots/steel'
+            },
+            C: {
+                tag: 'forge:double_ingots/steel'
+            },
+            P: {
+                tag:  'minecraft:planks'
+            },
+            S: {
+                item: 'create:shaft'
+            }
+        }
     })
 })

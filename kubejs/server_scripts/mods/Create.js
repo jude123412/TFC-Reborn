@@ -260,30 +260,30 @@ ServerEvents.recipes(event => {
     // Cogwheel
     event.remove({output: 'create:cogwheel'})
     event.shaped(
-        Item.of('create:cogwheel'),
+        Item.of('create:cogwheel', 4),
         [
-            ' L ',
-            'LSL',
-            ' L '
+            ' S ',
+            'SGS',
+            ' S '
         ],
         {
-            L: '#tfc:lumber',
-            S: 'create:shaft'
+            S: 'create:shaft',
+            G: 'buildcraftcore:gears/gear_wood'
         }
     )
 
     // Large Cogwheel
     event.remove({output: 'create:large_cogwheel'})
     event.shaped(
-        Item.of('create:large_cogwheel'),
+        Item.of('create:large_cogwheel', 4),
         [
-            ' L ',
-            'LSL',
-            ' L '
+            ' S ',
+            'SGS',
+            ' S '
         ],
         {
-            L: '#tfc:lumber',
-            S: 'create:cogwheel'
+            S: 'create:cogwheel',
+            G: 'buildcraftcore:gears/gear_wood'
         }
     )
 

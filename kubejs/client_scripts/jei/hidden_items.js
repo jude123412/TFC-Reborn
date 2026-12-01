@@ -157,6 +157,15 @@ JEIEvents.hideItems(event => {
     event.hide('railcraft:bronze_tunnel_bore_head')
     event.hide('railcraft:steel_tunnel_bore_head')
     event.hide('railcraft:diamond_tunnel_bore_head')
+    event.hide('steampowered:bronze_cogwheel')
+    event.hide('steampowered:bronze_large_cogwheel')
+    event.hide('steampowered:cast_iron_cogwheel')
+    event.hide('steampowered:cast_iron_large_cogwheel')
+    event.hide('steampowered:steel_cogwheel')
+    event.hide('steampowered:steel_large_cogwheel')
+    event.hide('steampowered:brass_flywheel')
+    event.hide('steampowered:furnace_engine')
+    event.hide('steampowered:alternator')
 
     // Hidden Buckets
     event.hide('buildcraftenergy:oil/hot_bucket')
