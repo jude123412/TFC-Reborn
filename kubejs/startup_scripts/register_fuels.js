@@ -1,5 +1,5 @@
 
-StartupEvents.init(event => {
+StartupEvents.postInit(event => {
 
     // Railcraft Liquid Fuels
     global.addBoilerLiquidFuel('#tfc:alcohols', 200)
@@ -11,4 +11,7 @@ StartupEvents.init(event => {
     global.addBoilerLiquidFuel('#forge:diesel', 8000)
     global.addBoilerLiquidFuel('#forge:biodiesel', 9000)
     global.addBoilerLiquidFuel('#forge:ethene', 12000)
+
+    // Forestry Combustion Engine Fuels
+    global.addCombustionFuel('immersiveengineering:creosote', 20, 400, 2)
 })
