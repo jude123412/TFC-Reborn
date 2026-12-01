@@ -290,6 +290,7 @@ JEIEvents.hideItems(event => {
     event.hide('immersivetechnology:salt')
     event.hide('railcraft:ender_dust')
     event.hide('tfcoreprocessing:kindle/coal_dust')
+    event.hide('tfcoreprocessing:kindle/sawdust')
 
     // Hidden Nuggets
     event.hide('railcraft:lead_nugget')
