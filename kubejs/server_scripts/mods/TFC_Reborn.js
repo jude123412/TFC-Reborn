@@ -1255,4 +1255,9 @@ ServerEvents.recipes(event => {
             }
         ]
     })
+
+    // Sawdust
+    global.simpleCrushingRecipe(event, 'tfc:stick_bundle', 'kubejs:powder/wood', 1, 2)
+    global.simpleCrushingRecipe(event, 'tfc:stick_bunch', 'kubejs:powder/wood')
+    global.simpleCrushingRecipe(event, '#tfc:wood_knapping', 'kubejs:powder/wood')
 })

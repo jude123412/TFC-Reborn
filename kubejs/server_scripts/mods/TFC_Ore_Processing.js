@@ -4,6 +4,13 @@ ServerEvents.recipes(event => {
     event.remove({id: 'tfcoreprocessing:heating/coke_baking'})
     event.remove({id: 'tfcoreprocessing:quern/kindle/coal_dust_bituminous_coal'})
     event.remove({id: 'tfcoreprocessing:quern/kindle/coal_dust_lignite'})
+    event.remove({id: 'tfcoreprocessing:quern/kindle/stick_bunch_sawdust'})
+    event.remove({id: 'tfcoreprocessing:quern/kindle/lumber_sawdust'})
+    event.remove({id: 'tfcoreprocessing:quern/kindle/stick_bundle_sawdust'})
+    event.remove({id: 'tfcoreprocessing:quern/kindle/hay_sawdust'})
+    event.remove({id: 'tfcoreprocessing:quern/kindle/thatch_sawdust'})
+    event.remove({id: 'tfcoreprocessing:quern/kindle/leaves_sawdust'})
+    event.remove({id: 'tfcoreprocessing:quern/kindle/bamboo_fiber'})
 
     // Firelog
     event.remove({id: 'tfcoreprocessing:compress/firelog'})
@@ -17,7 +24,7 @@ ServerEvents.recipes(event => {
         ]
     )
 
-    // Bamboo Firelog
+    // Biofuel Firelog
     event.remove({id: 'tfcoreprocessing:compress/bamboo_firelog'})
     event.shapeless(
         Item.of('tfcoreprocessing:kindle/bamboo_firelog'), 
@@ -205,13 +212,25 @@ ServerEvents.recipes(event => {
     event.shapeless(
         Item.of('tfcoreprocessing:kindle/bamboo_fiber'), 
         [
-            '#tfc:compost_greens_low'
+            '#tfc:compost_greens_low',
+            '#tfc:knives'
         ]
-    )
+    ).damageIngredient('#tfc:knives')
     event.shapeless(
         Item.of('tfcoreprocessing:kindle/bamboo_fiber'), 
         [
-            '#tfc:compost_browns_low'
+            '#tfc:compost_browns_low',
+            '#tfc:knives'
         ]
-    )
+    ).damageIngredient('#tfc:knives')
+    event.shapeless(
+        Item.of('tfcoreprocessing:kindle/bamboo_fiber'), 
+        [
+            '#minecraft:leaves',
+            '#tfc:knives'
+        ]
+    ).damageIngredient('#tfc:knives')
+    global.simpleCrushingRecipe(event, '#tfc:compost_greens_low', 'tfcoreprocessing:kindle/bamboo_fiber')
+    global.simpleCrushingRecipe(event, '#tfc:compost_browns_low', 'tfcoreprocessing:kindle/bamboo_fiber')
+    global.simpleCrushingRecipe(event, '#minecraft:leaves', 'tfcoreprocessing:kindle/bamboo_fiber')
 })
