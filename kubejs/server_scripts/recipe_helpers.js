@@ -1,3 +1,40 @@
+/*
+ * simpleCrushingRecipe(
+ *     event,
+ *     input,
+ *     output,
+ *     inputAmount,
+ *     outputAmount,
+ *     byproducts
+ * )
+ *
+ * Generates:
+ * - TFC Quern
+ * - Create Milling
+ * - Create Crushing
+ * - Railcraft Crusher
+ * - Immersive Engineering Crusher
+ *
+ * Input supports:
+ * - Item IDs
+ * - Tags (#namespace:tag)
+ *
+ * Byproducts:
+ * [
+ *     {
+ *         item: 'mod:item',
+ *         chance: 0.25,
+ *         count: 1 // optional
+ *     }
+ * ]
+ *
+ * Chance scaling:
+ * Create     = chance
+ * Railcraft  = chance * 2
+ * IE         = chance * 3
+ *
+ * Chance is capped at 1.00
+ */
 global.simpleCrushingRecipe = function(event, input, output, inputAmount, outputAmount, byproducts) {
 
     let inputCount = inputAmount > 1 ? inputAmount : 1
