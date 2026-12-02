@@ -5,4 +5,90 @@ ServerEvents.recipes(event => {
     event.remove({id: 'forestry:gear_copper'})
     event.remove({id: 'forestry:gear_iron'})
     event.remove({id: 'forestry:gear_bronze'})
+
+    // Peat-Fired Engine
+    event.remove({id: 'forestry:engine_peat'})
+    event.shaped(
+        Item.of('forestry:engine_peat'),
+        [
+            'WWW',
+            ' C ',
+            'GBG'
+        ],
+        {
+            W: '#forge:plates/copper',
+            C: 'kubejs:engine_core',
+            G: 'kubejs:metal/gear/copper',
+            B: 'buildcraftrobotics:redstone_board'
+        }
+    )
+
+    // Biogas Engine
+    event.remove({id: 'forestry:engine_biogas'})
+    event.shaped(
+        Item.of('forestry:engine_biogas'),
+        [
+            'WWW',
+            ' C ',
+            'GBG'
+        ],
+        {
+            W: '#forge:plates/bronze',
+            C: 'kubejs:engine_core',
+            G: 'kubejs:metal/gear/bronze',
+            B: 'buildcraftrobotics:redstone_board'
+        }
+    )
+
+    // Clockwork Engine
+    event.remove({id: 'forestry:engine_clockwork'})
+    event.shaped(
+        Item.of('forestry:engine_clockwork'),
+        [
+            'WWW',
+            ' C ',
+            'ABH'
+        ],
+        {
+            W: '#forge:plates/gold',
+            C: 'kubejs:engine_core',
+            A: 'create_connected:kinetic_battery',
+            H: 'create:hand_crank',
+            B: 'buildcraftrobotics:redstone_board'
+        }
+    )
+
+    // Combustion Engine
+    event.remove({id: 'forestry:engine_combustion'})
+    event.shaped(
+        Item.of('forestry:engine_combustion'),
+        [
+            'WWW',
+            ' C ',
+            'GBG'
+        ],
+        {
+            W: '#forge:plates/wrought_iron',
+            C: 'kubejs:engine_core',
+            G: 'kubejs:metal/gear/wrought_iron',
+            B: 'buildcraftrobotics:redstone_board'
+        }
+    )
+
+    // Solar Engine
+    event.remove({id: 'forestry:engine_solar'})
+    event.shaped(
+        Item.of('forestry:engine_solar'),
+        [
+            'WWW',
+            ' C ',
+            'GBG'
+        ],
+        {
+            W: '#forge:plates/tin',
+            C: 'kubejs:engine_core',
+            G: 'kubejs:metal/gear/tin',
+            B: 'buildcraftrobotics:redstone_board'
+        }
+    )
 })

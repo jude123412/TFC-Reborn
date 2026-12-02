@@ -56,6 +56,9 @@ TFCEvents.data(event => {
     // Wood Board
     event.itemSize('kubejs:wooden_board', 'small', 'medium')
 
+    // Unfinished Engine Core
+    event.itemSize('kubejs:unfinished_engine_core', 'normal', 'heavy')
+
     // Coal Coke
     event.fuel('kubejs:coal_coke', 1550, 2200, null)
 
@@ -1014,4 +1017,19 @@ ServerEvents.recipes(event => {
     global.simpleCrushingRecipe(event, 'tfc:stick_bundle', 'kubejs:powder/wood', 1, 2)
     global.simpleCrushingRecipe(event, 'tfc:stick_bunch', 'kubejs:powder/wood')
     global.simpleCrushingRecipe(event, '#tfc:wood_knapping', 'kubejs:powder/wood')
+
+    // Unfinished Engine Core
+    event.shaped(
+        Item.of('kubejs:engine_core'), 
+        [
+            'E',
+            'G',
+            'P'
+        ],
+        {
+            E: 'kubejs:unfinished_engine_core',
+            G: '#forge:glass/colorless',
+            P: 'minecraft:piston'
+        }
+    )
 })

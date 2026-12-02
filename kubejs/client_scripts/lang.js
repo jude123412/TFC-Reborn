@@ -188,6 +188,7 @@ ClientEvents.lang('en_us', event => {
     event.add('item.kubejs.rough_gun_stock', 'Rough Gun Stock')
     event.add('item.kubejs.gun_stock', 'Gun Stock')
     event.add('item.kubejs.illegal_gun_parts', 'Illegal Gun Parts')
+    event.add('item.kubejs.unfinished_engine_core', 'Unfinished Engine Core')
 
     // Ore Powders
     event.add('item.kubejs.powder.chromite', 'Chromite Powder')

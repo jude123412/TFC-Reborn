@@ -251,15 +251,14 @@ ServerEvents.recipes(event => {
         Item.of('buildcraftenergy:engine_stone'),
         [
             'WWW',
-            'BCB',
-            'GPG'
+            ' C ',
+            'GBG'
         ],
         {
             W: '#forge:smooth_stone',
-            B: 'buildcraftrobotics:redstone_board',
             C: 'kubejs:engine_core',
             G: 'buildcraftcore:gears/gear_stone',
-            P: 'minecraft:piston'
+            B: 'buildcraftrobotics:redstone_board'
         }
     )
 

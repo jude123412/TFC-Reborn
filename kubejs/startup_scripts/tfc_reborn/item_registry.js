@@ -288,4 +288,9 @@ StartupEvents.registry('item', event => {
     event.create('kubejs:illegal_gun_parts')
         .texture('kubejs:item/illegal_gun_parts')
         .translationKey('kubejs:item/illegal_gun_parts')
+
+    // Unfinished Engine Core
+    event.create('kubejs:unfinished_engine_core')
+        .texture('kubejs:item/unfinished_engine_core')
+        .translationKey('kubejs:item/unfinished_engine_core')
 })
