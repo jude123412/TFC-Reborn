@@ -91,4 +91,26 @@ ServerEvents.recipes(event => {
             B: 'buildcraftrobotics:redstone_board'
         }
     )
+
+    // Scoop
+    event.remove({id: 'forestry:scoop'})
+    event.shaped(
+        Item.of('forestry:scoop'),
+        [
+            'SWS',
+            'SSS',
+            ' S '
+        ],
+        {
+            S: '#forge:rods/wooden',
+            W: '#tfc:high_quality_cloth'
+        }
+    )
+
+    // Bee Smoker
+    event.replaceInput(
+        {id: 'forestry:smoker'},
+        'minecraft:flint_and_steel',
+        '#tfc:starts_fires_with_durability'
+    )
 })
