@@ -323,6 +323,12 @@ ServerEvents.tags('fluid', event => {
     event.add('artisanal:acids', 'mekanism:hydrofluoric_acid')
     event.add('artisanal:acids', 'mekanism:sulfuric_acid')
     event.add('artisanal:acids', 'vintage:sulfuric_acid')
+
+    // Ethanol
+    event.add('forge:ethanol', 'forestry:bio_ethanol')
+
+    // Plant Oil
+    event.add('forge:plantoil', 'forestry:seed_oil')
 })
 
 ServerEvents.tags('block', event => {
