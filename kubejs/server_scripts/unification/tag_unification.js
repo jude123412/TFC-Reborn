@@ -272,6 +272,10 @@ ServerEvents.tags('item', event => {
     event.add('tfc:blast_furnace_fuel', 'tfcoreprocessing:kindle/charcoal_pellets')
     event.add('tfc:blast_furnace_fuel', 'tfcoreprocessing:kindle/coke_pellets')
 
+    // Forestry Mining Backpack
+    event.add('forestry:backpack/allow/miner', '#tfc:small_ore_pieces')
+    event.add('forestry:backpack/allow/miner', '#tfc:ore_pieces')
+
     // Remove these to stop them showing up
     // in railcraft loot tables
     event.removeAll('railcraft:ingot_chest_loot')
