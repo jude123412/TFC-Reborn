@@ -324,6 +324,10 @@ JEIEvents.hideItems(event => {
     event.hide('railcraft:brass_gear')
     event.hide('railcraft:bronze_gear')
     event.hide('railcraft:invar_gear')
+    event.hide('forestry:gear_tin')
+    event.hide('forestry:gear_copper')
+    event.hide('forestry:gear_iron')
+    event.hide('forestry:gear_bronze')
 
     // Hidden Plates
     event.hide('create:copper_sheet')
