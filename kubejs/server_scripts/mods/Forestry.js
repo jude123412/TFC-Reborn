@@ -2,6 +2,9 @@ TFCEvents.data(event => {
 
     // Grafter
     event.itemHeat('forestry:grafter', 2.857, 570, 760)
+
+    // Spectacles
+    event.itemHeat('forestry:naturalist_helmet', 7.143 * 2.5, 138, 184)
 })
 ServerEvents.recipes(event => {
     const tfc = event.recipes.tfc
@@ -151,4 +154,7 @@ ServerEvents.recipes(event => {
             L: 'tfc:lens'
         }
     )
+    tfc.heating('forestry:naturalist_helmet', 230)
+        .resultFluid(Fluid.of('tfc:metal/tin', 250))
+        .useDurability(true)
 })
