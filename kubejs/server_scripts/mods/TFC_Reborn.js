@@ -678,7 +678,7 @@ ServerEvents.recipes(event => {
         }
     )
 
-    // Engine Core
+    // Unfinished Engine Core
     event.custom({
         type: 'tfc:knapping',
         knapping_type: 'tfc:rock',
@@ -694,7 +694,7 @@ ServerEvents.recipes(event => {
             tag: 'kubejs:knapping/lapis'
         },
         result: {
-            item: 'kubejs:engine_core'
+            item: 'kubejs:unfinished_engine_core'
         }
     })
 
@@ -1056,4 +1056,21 @@ ServerEvents.recipes(event => {
     })
     tfc.heating('kubejs:metal/grafter_head/bronze', 950)
         .resultFluid(Fluid.of('tfc:metal/bronze', 100))
+
+    // Glass Insulator
+    event.custom({
+        type: 'tfc:glassworking',
+        operations: [
+            'blow',
+            'pinch',
+            'stretch',
+            'saw'
+        ],
+        batch: {
+            item: 'tfc:silica_glass_batch'
+        },
+        result: {
+            item: 'kubejs:pipette_tube'
+        }
+    })
 })

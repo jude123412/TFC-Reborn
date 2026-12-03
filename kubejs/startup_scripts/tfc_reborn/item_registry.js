@@ -298,4 +298,9 @@ StartupEvents.registry('item', event => {
     event.create('kubejs:metal/grafter_head/bronze')
         .texture('kubejs:item/metal/grafter_head/bronze')
         .translationKey('kubejs:item/metal/grafter_head/bronze')
+    
+    // Pipette Tube
+    event.create('kubejs:pipette_tube')
+        .texture('kubejs:item/pipette_tube')
+        .translationKey('kubejs:item/pipette_tube')
 })
