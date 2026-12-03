@@ -4,7 +4,7 @@ TFCEvents.data(event => {
     event.itemHeat('forestry:grafter', 2.857, 570, 760)
 
     // Spectacles
-    event.itemHeat('forestry:naturalist_helmet', 7.143 * 2.5, 138, 184)
+    event.itemHeat('forestry:naturalist_helmet', 2.857 * 2.5, 570, 760)
 })
 ServerEvents.recipes(event => {
     const tfc = event.recipes.tfc
@@ -149,12 +149,12 @@ ServerEvents.recipes(event => {
             'L L'
         ],
         {
-            P: '#forge:plates/tin',
-            S: '#forge:rods/tin',
+            P: '#forge:plates/bronze',
+            S: '#forge:rods/bronze',
             L: 'tfc:lens'
         }
     )
-    tfc.heating('forestry:naturalist_helmet', 230)
-        .resultFluid(Fluid.of('tfc:metal/tin', 250))
+    tfc.heating('forestry:naturalist_helmet', 950)
+        .resultFluid(Fluid.of('tfc:metal/bronze', 250))
         .useDurability(true)
 })
