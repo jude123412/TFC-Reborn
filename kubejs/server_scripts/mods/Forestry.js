@@ -1,4 +1,10 @@
+TFCEvents.data(event => {
+
+    // Grafter
+    event.itemHeat('forestry:grafter', 2.857, 570, 760)
+})
 ServerEvents.recipes(event => {
+    const tfc = event.recipes.tfc
 
     // Recipe Removal
     event.remove({id: 'forestry:gear_tin'})
@@ -127,6 +133,9 @@ ServerEvents.recipes(event => {
             S: '#forge:rods/wooden',
         }
     )
+    tfc.heating('forestry:grafter', 950)
+        .resultFluid(Fluid.of('tfc:metal/bronze', 100))
+        .useDurability(true)
 
     // Spectacles
     event.remove({id: 'forestry:naturalist_helmet'})
