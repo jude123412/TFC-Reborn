@@ -127,4 +127,19 @@ ServerEvents.recipes(event => {
             S: '#forge:rods/wooden',
         }
     )
+
+    // Spectacles
+    event.remove({id: 'forestry:naturalist_helmet'})
+    event.shaped(
+        Item.of('forestry:naturalist_helmet'),
+        [
+            'PSP',
+            'L L'
+        ],
+        {
+            P: '#forge:plates/tin',
+            S: '#forge:rods/tin',
+            L: 'tfc:lens'
+        }
+    )
 })
