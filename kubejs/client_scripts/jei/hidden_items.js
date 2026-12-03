@@ -441,9 +441,4 @@ JEIEvents.hideItems(event => {
     event.hide('railcraft:deepslate_tin_ore')
     event.hide('railcraft:zinc_ore')
     event.hide('railcraft:deepslate_zinc_ore')
-
-    // Hidden Dyanimc Trees AFC Bark
-    // Im feeling too lazy to add them :D
-    event.hide(/dtafc:.*_bark$/)
-    event.hide(/dtafc:.*_bark_powder$/)
 })
