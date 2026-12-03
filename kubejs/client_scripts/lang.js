@@ -139,6 +139,9 @@ ClientEvents.lang('en_us', event => {
     event.add('item.kubejs.metal.spike_maul_head.steel', 'Steel Spike Maul Head')
     event.add('item.kubejs.metal.spike_maul_head.diamond', 'Diamond Spike Maul Head')
 
+    // Grafter Heads
+    event.add('item.kubejs.metal.grafter_head.bronze', 'Bronze Grafter Head')
+
     // Unfinished Helmet
     event.add('item.kubejs.metal.unfinished_helmet.manasteel', 'Manasteel Unfinished Helmet')
     event.add('item.kubejs.metal.unfinished_helmet.elementium', 'Elementium Unfinished Helmet')

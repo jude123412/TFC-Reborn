@@ -293,4 +293,9 @@ StartupEvents.registry('item', event => {
     event.create('kubejs:unfinished_engine_core')
         .texture('kubejs:item/unfinished_engine_core')
         .translationKey('kubejs:item/unfinished_engine_core')
+
+    // Bronze Grafter Head
+    event.create('kubejs:metal/grafter_head/bronze')
+        .texture('kubejs:item/metal/grafter_head/bronze')
+        .translationKey('kubejs:item/metal/grafter_head/bronze')
 })

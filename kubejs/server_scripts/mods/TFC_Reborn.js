@@ -44,6 +44,10 @@ TFCEvents.data(event => {
     event.itemHeat('kubejs:metal/spike_maul_head/steel', 2.857 * 2, 924, 1232)
     event.itemHeat('kubejs:metal/spike_maul_head/diamond', 2.857 * 2, 924, 1232)
 
+    // Bronze Grafter Head
+    event.itemHeat('kubejs:metal/grafter_head/bronze', 2.857, 570, 760)
+    event.itemSize('kubejs:metal/grafter_head/bronze', 'small', 'light')
+
     // Quicklime
     event.itemSize('kubejs:quicklime', 'small', 'light')
 
@@ -1032,4 +1036,24 @@ ServerEvents.recipes(event => {
             P: 'minecraft:piston'
         }
     )
+
+    // Bronze Grafter Head
+    event.custom({
+        type: 'tfc:anvil',
+        input: {
+            tag: 'forge:ingots/bronze'
+        },
+        result: {
+            item: 'kubejs:metal/grafter_head/bronze'
+        },
+        tier: 2,
+        rules: [
+            'draw_third_last',
+            'draw_second_last',
+            'bend_last'
+        ],
+        "apply_forging_bonus": false
+    })
+    tfc.heating('kubejs:metal/grafter_head/bronze', 950)
+        .resultFluid(Fluid.of('tfc:metal/bronze', 100))
 })

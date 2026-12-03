@@ -113,4 +113,18 @@ ServerEvents.recipes(event => {
         'minecraft:flint_and_steel',
         '#tfc:starts_fires_with_durability'
     )
+
+    // Grafter
+    event.remove({id: 'forestry:grafter'})
+    event.shaped(
+        Item.of('forestry:grafter'),
+        [
+            'H',
+            'S'
+        ],
+        {
+            H: 'kubejs:metal/grafter_head/bronze',
+            S: '#forge:rods/wooden',
+        }
+    )
 })
