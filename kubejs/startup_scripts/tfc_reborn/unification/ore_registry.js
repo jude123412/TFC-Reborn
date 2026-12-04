@@ -46,6 +46,13 @@ StartupEvents.registry('item', event => {
 				.texture(`kubejs:item/roasted_brick/${ore}`)
 				.tag('tfcoreprocessing:roasted_brick')
 		})
+
+		// Gem
+		global.createIfNeeded(o.gem_ore_piece, () => {
+			event.create(o.gem_ore_piece)
+				.texture(`kubejs:item/ore/${ore}`)
+				.tag('tfc:ore_pieces')
+		})
 	}
 })
 
@@ -67,6 +74,25 @@ StartupEvents.registry('block', event => {
 					.requiresTool(true)
 					.tagBlock('minecraft:mineable/shovel')
 			})
+		}
+
+		if (o.ore_gem && o.ore_gem.startsWith('kubejs:')) {
+			for (const stone in global.stone_types) {
+				global.createIfNeeded(`${o.ore_gem}/${stone}`, () => {
+					event.create(`${o.ore_gem.replace('kubejs:', '')}/${stone}`)
+						.stoneSoundType()
+						.hardness(6.5)
+						.resistance(10)
+						.requiresTool(true)
+						.defaultCutout()
+						.tagBlock('tfc:can_collapse')
+						.tagBlock('tfc:can_start_collapse')
+						.tagBlock('tfc:monsters_spawn_on')
+						.tagBlock('tfc:powderkeg_breaking_blocks')
+						.tagBlock('tfc:prospectable')
+						.tagBlock('minecraft:mineable/pickaxe')
+				})
+			}
 		}
 	}
 })

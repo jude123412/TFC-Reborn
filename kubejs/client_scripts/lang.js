@@ -314,6 +314,9 @@ ClientEvents.lang('en_us', event => {
     event.add('item.kubejs.mana_glass_batch', 'Managlass Batch')
     event.add('item.kubejs.alf_glass_batch', 'Alfglass Batch')
     event.add('item.kubejs.slag_glass_batch', 'Slag Glass Batch')
+
+    // Non-Graded ores
+    event.add('item.kubejs.ore.apatite', 'Apatite')
     
     // Metal Buckets
     event.add('item.kubejs.metal.andesite_alloy_bucket', 'Andesite Alloy Bucket')
@@ -466,6 +469,50 @@ ClientEvents.lang('en_us', event => {
     // Metal Anvils
     event.add('block.kubejs.metal.anvil.manasteel', 'Manasteel Anvil')
     event.add('block.kubejs.metal.anvil.terrasteel', 'Terrasteel Anvil')
+
+    // Ore Blocks
+    event.add('block.kubejs.ore.apatite.granite', 'Granite Apatite')
+    event.add('block.kubejs.ore.apatite.diorite', 'Diorite Apatite')
+    event.add('block.kubejs.ore.apatite.gabbro', 'Gabbro Apatite')
+    event.add('block.kubejs.ore.apatite.shale', 'Shale Apatite')
+    event.add('block.kubejs.ore.apatite.claystone', 'Claystone Apatite')
+    event.add('block.kubejs.ore.apatite.limestone', 'Limestone Apatite')
+    event.add('block.kubejs.ore.apatite.conglomerate', 'Conglomerate Apatite')
+    event.add('block.kubejs.ore.apatite.dolomite', 'Dolomite Apatite')
+    event.add('block.kubejs.ore.apatite.chert', 'Chert Apatite')
+    event.add('block.kubejs.ore.apatite.chalk', 'Chalk Apatite')
+    event.add('block.kubejs.ore.apatite.rhyolite', 'Rhyolite Apatite')
+    event.add('block.kubejs.ore.apatite.basalt', 'Basalt Apatite')
+    event.add('block.kubejs.ore.apatite.andesite', 'Andesite Apatite')
+    event.add('block.kubejs.ore.apatite.dacite', 'Dacite Apatite')
+    event.add('block.kubejs.ore.apatite.quartzite', 'Quartzite Apatite')
+    event.add('block.kubejs.ore.apatite.slate', 'Slate Apatite')
+    event.add('block.kubejs.ore.apatite.phyllite', 'Phyllite Apatite')
+    event.add('block.kubejs.ore.apatite.schist', 'Schist Apatite')
+    event.add('block.kubejs.ore.apatite.gneiss', 'Gneiss Apatite')
+    event.add('block.kubejs.ore.apatite.marble', 'Marble Apatite')
+
+    // Ore Prospecting
+    event.add('block.kubejs.ore.apatite.granite.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.diorite.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.gabbro.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.shale.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.claystone.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.limestone.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.conglomerate.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.dolomite.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.chert.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.chalk.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.rhyolite.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.basalt.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.andesite.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.dacite.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.quartzite.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.slate.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.phyllite.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.schist.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.gneiss.prospected', 'Apatite')
+    event.add('block.kubejs.ore.apatite.marble.prospected', 'Apatite')
 
     // Barrel Recipes Names
     event.add('tfc.recipe.barrel.minecraft.wood_pulp', 'Wood Pulp')

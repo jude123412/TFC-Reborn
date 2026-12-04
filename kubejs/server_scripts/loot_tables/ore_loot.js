@@ -44,7 +44,7 @@ LootJS.modifiers((event) => {
         let collected = ore_collector[ores]
 
         for (const stone in global.stone_types) {
-            event.addBlockLootModifier(new RegExp(`${collected.ore}${stone}`))
+            event.addBlockLootModifier(new RegExp(`${collected.ore}/${stone}`))
                 .removeLoot(`${collected.ore_piece}`)
                 .pool(p => {
                     p.addLoot(`${collected.ore_piece}`)

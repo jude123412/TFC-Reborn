@@ -32,7 +32,6 @@ StartupEvents.registry('block', event => {
         .fullBlock(false)
         .notSolid()
         .box(5, 0, 5, 11, 8, 11)
-        .requiresTool(true)
         .tagBlock('minecraft:mineable/pickaxe')
 
     // Glass Insulator
@@ -45,7 +44,6 @@ StartupEvents.registry('block', event => {
         .notSolid()
         .renderType('translucent')
         .box(5, 0, 5, 11, 14, 11)
-        .requiresTool(true)
         .tagBlock('minecraft:mineable/pickaxe')
     
     // Precision Machine Frame

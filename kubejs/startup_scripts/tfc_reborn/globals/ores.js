@@ -2,9 +2,9 @@
 global.ores = {
     chromite: {
         ore_gem: null,
-        ore_poor: 'firmalife:ore/poor_chromite/',
-        ore_normal: 'firmalife:ore/normal_chromite/',
-        ore_rich: 'firmalife:ore/rich_chromite/',
+        ore_poor: 'firmalife:ore/poor_chromite',
+        ore_normal: 'firmalife:ore/normal_chromite',
+        ore_rich: 'firmalife:ore/rich_chromite',
         
         small_ore_piece: 'firmalife:ore/small_chromite',
         poor_ore_piece: 'firmalife:ore/poor_chromite',
@@ -28,9 +28,9 @@ global.ores = {
     },
     bauxite: {
         ore_gem: null,
-        ore_poor: 'tfc_ie_addon:ore/poor_bauxite/',
-        ore_normal: 'tfc_ie_addon:ore/normal_bauxite/',
-        ore_rich: 'tfc_ie_addon:ore/rich_bauxite/',
+        ore_poor: 'tfc_ie_addon:ore/poor_bauxite',
+        ore_normal: 'tfc_ie_addon:ore/normal_bauxite',
+        ore_rich: 'tfc_ie_addon:ore/rich_bauxite',
         
         small_ore_piece: 'tfc_ie_addon:ore/small_bauxite',
         poor_ore_piece: 'tfc_ie_addon:ore/poor_bauxite',
@@ -54,9 +54,9 @@ global.ores = {
     },
     galena: {
         ore_gem: null,
-        ore_poor: 'tfc_ie_addon:ore/poor_galena/',
-        ore_normal: 'tfc_ie_addon:ore/normal_galena/',
-        ore_rich: 'tfc_ie_addon:ore/rich_galena/',
+        ore_poor: 'tfc_ie_addon:ore/poor_galena',
+        ore_normal: 'tfc_ie_addon:ore/normal_galena',
+        ore_rich: 'tfc_ie_addon:ore/rich_galena',
         
         small_ore_piece: 'tfc_ie_addon:ore/small_galena',
         poor_ore_piece: 'tfc_ie_addon:ore/poor_galena',
@@ -80,9 +80,9 @@ global.ores = {
     },
     uraninite: {
         ore_gem: null,
-        ore_poor: 'tfc_ie_addon:ore/poor_uraninite/',
-        ore_normal: 'tfc_ie_addon:ore/normal_uraninite/',
-        ore_rich: 'tfc_ie_addon:ore/rich_uraninite/',
+        ore_poor: 'tfc_ie_addon:ore/poor_uraninite',
+        ore_normal: 'tfc_ie_addon:ore/normal_uraninite',
+        ore_rich: 'tfc_ie_addon:ore/rich_uraninite',
         
         small_ore_piece: 'tfc_ie_addon:ore/small_uraninite',
         poor_ore_piece: 'tfc_ie_addon:ore/poor_uraninite',
@@ -106,9 +106,9 @@ global.ores = {
     },
     native_copper: {
         ore_gem: null,
-        ore_poor: 'tfc:ore/poor_native_copper/',
-        ore_normal: 'tfc:ore/normal_native_copper/',
-        ore_rich: 'tfc:ore/rich_native_copper/',
+        ore_poor: 'tfc:ore/poor_native_copper',
+        ore_normal: 'tfc:ore/normal_native_copper',
+        ore_rich: 'tfc:ore/rich_native_copper',
         
         small_ore_piece: 'tfc:ore/small_native_copper',
         poor_ore_piece: 'tfc:ore/poor_native_copper',
@@ -132,9 +132,9 @@ global.ores = {
     },
     native_gold: {
         ore_gem: null,
-        ore_poor: 'tfc:ore/poor_native_gold/',
-        ore_normal: 'tfc:ore/normal_native_gold/',
-        ore_rich: 'tfc:ore/rich_native_gold/',
+        ore_poor: 'tfc:ore/poor_native_gold',
+        ore_normal: 'tfc:ore/normal_native_gold',
+        ore_rich: 'tfc:ore/rich_native_gold',
         
         small_ore_piece: 'tfc:ore/small_native_gold',
         poor_ore_piece: 'tfc:ore/poor_native_gold',
@@ -158,9 +158,9 @@ global.ores = {
     },
     hematite: {
         ore_gem: null,
-        ore_poor: 'tfc:ore/poor_hematite/',
-        ore_normal: 'tfc:ore/normal_hematite/',
-        ore_rich: 'tfc:ore/rich_hematite/',
+        ore_poor: 'tfc:ore/poor_hematite',
+        ore_normal: 'tfc:ore/normal_hematite',
+        ore_rich: 'tfc:ore/rich_hematite',
         
         small_ore_piece: 'tfc:ore/small_hematite',
         poor_ore_piece: 'tfc:ore/poor_hematite',
@@ -184,9 +184,9 @@ global.ores = {
     },
     native_silver: {
         ore_gem: null,
-        ore_poor: 'tfc:ore/poor_native_silver/',
-        ore_normal: 'tfc:ore/normal_native_silver/',
-        ore_rich: 'tfc:ore/rich_native_silver/',
+        ore_poor: 'tfc:ore/poor_native_silver',
+        ore_normal: 'tfc:ore/normal_native_silver',
+        ore_rich: 'tfc:ore/rich_native_silver',
         
         small_ore_piece: 'tfc:ore/small_native_silver',
         poor_ore_piece: 'tfc:ore/poor_native_silver',
@@ -210,9 +210,9 @@ global.ores = {
     },
     cassiterite: {
         ore_gem: null,
-        ore_poor: 'tfc:ore/poor_cassiterite/',
-        ore_normal: 'tfc:ore/normal_cassiterite/',
-        ore_rich: 'tfc:ore/rich_cassiterite/',
+        ore_poor: 'tfc:ore/poor_cassiterite',
+        ore_normal: 'tfc:ore/normal_cassiterite',
+        ore_rich: 'tfc:ore/rich_cassiterite',
         
         small_ore_piece: 'tfc:ore/small_cassiterite',
         poor_ore_piece: 'tfc:ore/poor_cassiterite',
@@ -236,9 +236,9 @@ global.ores = {
     },
     bismuthinite: {
         ore_gem: null,
-        ore_poor: 'tfc:ore/poor_bismuthinite/',
-        ore_normal: 'tfc:ore/normal_bismuthinite/',
-        ore_rich: 'tfc:ore/rich_bismuthinite/',
+        ore_poor: 'tfc:ore/poor_bismuthinite',
+        ore_normal: 'tfc:ore/normal_bismuthinite',
+        ore_rich: 'tfc:ore/rich_bismuthinite',
         
         small_ore_piece: 'tfc:ore/small_bismuthinite',
         poor_ore_piece: 'tfc:ore/poor_bismuthinite',
@@ -262,9 +262,9 @@ global.ores = {
     },
     garnierite: {
         ore_gem: null,
-        ore_poor: 'tfc:ore/poor_garnierite/',
-        ore_normal: 'tfc:ore/normal_garnierite/',
-        ore_rich: 'tfc:ore/rich_garnierite/',
+        ore_poor: 'tfc:ore/poor_garnierite',
+        ore_normal: 'tfc:ore/normal_garnierite',
+        ore_rich: 'tfc:ore/rich_garnierite',
         
         small_ore_piece: 'tfc:ore/small_garnierite',
         poor_ore_piece: 'tfc:ore/poor_garnierite',
@@ -288,9 +288,9 @@ global.ores = {
     },
     malachite: {
         ore_gem: null,
-        ore_poor: 'tfc:ore/poor_malachite/',
-        ore_normal: 'tfc:ore/normal_malachite/',
-        ore_rich: 'tfc:ore/rich_malachite/',
+        ore_poor: 'tfc:ore/poor_malachite',
+        ore_normal: 'tfc:ore/normal_malachite',
+        ore_rich: 'tfc:ore/rich_malachite',
         
         small_ore_piece: 'tfc:ore/small_malachite',
         poor_ore_piece: 'tfc:ore/poor_malachite',
@@ -314,9 +314,9 @@ global.ores = {
     },
     magnetite: {
         ore_gem: null,
-        ore_poor: 'tfc:ore/poor_magnetite/',
-        ore_normal: 'tfc:ore/normal_magnetite/',
-        ore_rich: 'tfc:ore/rich_magnetite/',
+        ore_poor: 'tfc:ore/poor_magnetite',
+        ore_normal: 'tfc:ore/normal_magnetite',
+        ore_rich: 'tfc:ore/rich_magnetite',
         
         small_ore_piece: 'tfc:ore/small_magnetite',
         poor_ore_piece: 'tfc:ore/poor_magnetite',
@@ -340,9 +340,9 @@ global.ores = {
     },
     limonite: {
         ore_gem: null,
-        ore_poor: 'tfc:ore/poor_limonite/',
-        ore_normal: 'tfc:ore/normal_limonite/',
-        ore_rich: 'tfc:ore/rich_limonite/',
+        ore_poor: 'tfc:ore/poor_limonite',
+        ore_normal: 'tfc:ore/normal_limonite',
+        ore_rich: 'tfc:ore/rich_limonite',
         
         small_ore_piece: 'tfc:ore/small_limonite',
         poor_ore_piece: 'tfc:ore/poor_limonite',
@@ -366,9 +366,9 @@ global.ores = {
     },
     sphalerite: {
         ore_gem: null,
-        ore_poor: 'tfc:ore/poor_sphalerite/',
-        ore_normal: 'tfc:ore/normal_sphalerite/',
-        ore_rich: 'tfc:ore/rich_sphalerite/',
+        ore_poor: 'tfc:ore/poor_sphalerite',
+        ore_normal: 'tfc:ore/normal_sphalerite',
+        ore_rich: 'tfc:ore/rich_sphalerite',
         
         small_ore_piece: 'tfc:ore/small_sphalerite',
         poor_ore_piece: 'tfc:ore/poor_sphalerite',
@@ -392,9 +392,9 @@ global.ores = {
     },
     tetrahedrite: {
         ore_gem: null,
-        ore_poor: 'tfc:ore/poor_tetrahedrite/',
-        ore_normal: 'tfc:ore/normal_tetrahedrite/',
-        ore_rich: 'tfc:ore/rich_tetrahedrite/',
+        ore_poor: 'tfc:ore/poor_tetrahedrite',
+        ore_normal: 'tfc:ore/normal_tetrahedrite',
+        ore_rich: 'tfc:ore/rich_tetrahedrite',
 
         small_ore_piece: 'tfc:ore/small_tetrahedrite',
         poor_ore_piece: 'tfc:ore/poor_tetrahedrite',
@@ -417,7 +417,7 @@ global.ores = {
         ore_sand: 'kubejs:ore_sand/tetrahedrite'
     },
     bituminous_coal: {
-        ore_gem: 'tfc:ore/bituminous_coal/',
+        ore_gem: 'tfc:ore/bituminous_coal',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -443,7 +443,7 @@ global.ores = {
         ore_sand: null
     },
     lignite: {
-        ore_gem: 'tfc:ore/lignite/',
+        ore_gem: 'tfc:ore/lignite',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -469,7 +469,7 @@ global.ores = {
         ore_sand: null
     },
     gypsum: {
-        ore_gem: 'tfc:ore/gypsum/',
+        ore_gem: 'tfc:ore/gypsum',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -495,7 +495,7 @@ global.ores = {
         ore_sand: null
     },
     graphite: {
-        ore_gem: 'tfc:ore/graphite/',
+        ore_gem: 'tfc:ore/graphite',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -521,7 +521,7 @@ global.ores = {
         ore_sand: null
     },
     sulfur: {
-        ore_gem: 'tfc:ore/sulfur/',
+        ore_gem: 'tfc:ore/sulfur',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -547,7 +547,7 @@ global.ores = {
         ore_sand: null
     },
     cinnabar: {
-        ore_gem: 'tfc:ore/cinnabar/',
+        ore_gem: 'tfc:ore/cinnabar',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -573,7 +573,7 @@ global.ores = {
         ore_sand: null
     },
     cryolite: {
-        ore_gem: 'tfc:ore/cryolite/',
+        ore_gem: 'tfc:ore/cryolite',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -599,7 +599,7 @@ global.ores = {
         ore_sand: null
     },
     saltpeter: {
-        ore_gem: 'tfc:ore/saltpeter/',
+        ore_gem: 'tfc:ore/saltpeter',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -625,7 +625,7 @@ global.ores = {
         ore_sand: null
     },
     sylvite: {
-        ore_gem: 'tfc:ore/sylvite/',
+        ore_gem: 'tfc:ore/sylvite',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -651,7 +651,7 @@ global.ores = {
         ore_sand: null
     },
     borax: {
-        ore_gem: 'tfc:ore/borax/',
+        ore_gem: 'tfc:ore/borax',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -677,7 +677,7 @@ global.ores = {
         ore_sand: null
     },
     halite: {
-        ore_gem: 'tfc:ore/halite/',
+        ore_gem: 'tfc:ore/halite',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -703,7 +703,7 @@ global.ores = {
         ore_sand: null
     },
     amethyst: {
-        ore_gem: 'tfc:ore/amethyst/',
+        ore_gem: 'tfc:ore/amethyst',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -729,7 +729,7 @@ global.ores = {
         ore_sand: null
     },
     diamond: {
-        ore_gem: 'tfc:ore/diamond/',
+        ore_gem: 'tfc:ore/diamond',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -755,7 +755,7 @@ global.ores = {
         ore_sand: null
     },
     emerald: {
-        ore_gem: 'tfc:ore/emerald/',
+        ore_gem: 'tfc:ore/emerald',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -781,7 +781,7 @@ global.ores = {
         ore_sand: null
     },
     lapis_lazuli: {
-        ore_gem: 'tfc:ore/lapis_lazuli/',
+        ore_gem: 'tfc:ore/lapis_lazuli',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -807,7 +807,7 @@ global.ores = {
         ore_sand: null
     },
     opal: {
-        ore_gem: 'tfc:ore/opal/',
+        ore_gem: 'tfc:ore/opal',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -833,7 +833,7 @@ global.ores = {
         ore_sand: null
     },
     pyrite: {
-        ore_gem: 'tfc:ore/pyrite/',
+        ore_gem: 'tfc:ore/pyrite',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -859,7 +859,7 @@ global.ores = {
         ore_sand: null
     },
     ruby: {
-        ore_gem: 'tfc:ore/ruby/',
+        ore_gem: 'tfc:ore/ruby',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -885,7 +885,7 @@ global.ores = {
         ore_sand: null
     },
     sapphire: {
-        ore_gem: 'tfc:ore/sapphire/',
+        ore_gem: 'tfc:ore/sapphire',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -911,7 +911,7 @@ global.ores = {
         ore_sand: null
     },
     topaz: {
-        ore_gem: 'tfc:ore/topaz/',
+        ore_gem: 'tfc:ore/topaz',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -921,6 +921,32 @@ global.ores = {
         normal_ore_piece: null,
         rich_ore_piece: null,
         gem_ore_piece: 'tfc:ore/topaz',
+
+        ore_powder: null,
+        ore_refined_powder: null,
+        ore_roasted_powder: null,
+        ore_pellet: null,
+        ore_compressed_powder: null,
+        ore_roasted_brick: null,
+
+        ore_slurry_color: null,
+        ore_slurry: null,
+        ore_metal: null,
+
+        ore_secondary_powder: null,
+        ore_sand: null
+    },
+    apatite: {
+        ore_gem: 'kubejs:ore/apatite',
+        ore_poor: null,
+        ore_normal: null,
+        ore_rich: null,
+
+        small_ore_piece: null,
+        poor_ore_piece: null,
+        normal_ore_piece: null,
+        rich_ore_piece: null,
+        gem_ore_piece: 'kubejs:ore/apatite',
 
         ore_powder: null,
         ore_refined_powder: null,
