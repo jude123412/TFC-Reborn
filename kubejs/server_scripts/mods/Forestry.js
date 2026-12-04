@@ -14,6 +14,26 @@ ServerEvents.recipes(event => {
     event.remove({id: 'forestry:gear_copper'})
     event.remove({id: 'forestry:gear_iron'})
     event.remove({id: 'forestry:gear_bronze'})
+    event.remove({id: 'forestry:apatite_from_blasting'})
+    event.remove({id: 'forestry:apatite'})
+    event.remove({id: 'forestry:ingot_tin_from_blasting'})
+    event.remove({id: 'forestry:ingot_tin'})
+    event.remove({id: 'forestry:raw_tin_from_raw_tin_block'})
+    event.remove({id: 'mobees:tin_from_bits'})
+    event.remove({id: 'forestry:ingot_tin_from_resource_storage_tin'})
+    event.remove({id: 'forestry:tin_from_nuggets'})
+    event.remove({id: 'forestry:tin_nugget'})
+    event.remove({id: 'forestry:ingot_bronze_from_resource_storage_bronze'})
+    event.remove({id: 'forestry:carpenter/reclaim_bronze_pickaxe'})
+    event.remove({id: 'forestry:carpenter/reclaim_bronze_hoe'})
+    event.remove({id: 'forestry:carpenter/reclaim_bronze_shovel'})
+    event.remove({id: 'forestry:carpenter/reclaim_bronze_sword'})
+    event.remove({id: 'forestry:carpenter/reclaim_bronze_axe'})
+    event.remove({id: 'forestry:carpenter/crates/unpack/forestry/ingot_bronze'})
+    event.remove({id: 'forestry:carpenter/crates/pack/forestry/ingot_bronze'})
+    event.remove({id: 'forestry:raw_tin_block'})
+    event.remove({id: 'forestry:resource_storage_tin'})
+    event.remove({id: 'forestry:resource_storage_bronze'})
 
     // Scoop
     event.remove({id: 'forestry:scoop'})
@@ -281,6 +301,194 @@ ServerEvents.recipes(event => {
             C: 'forestry:sturdy_machine',
             R: 'buildcraftsilicon:redstone_chipset/iron',
             W: 'forestry:worktable'
+        }
+    )
+
+    // Carpenter
+    event.remove({id: 'forestry:carpenter'})
+    event.shaped(
+        Item.of('forestry:carpenter'),
+        [
+            'MAM',
+            'GCG',
+            'RWR'
+        ],
+        {
+            M: 'create:mechanical_arm',
+            A: 'create_connected:control_chip',
+            G: '#forge:glass/colorless',
+            C: 'forestry:sturdy_machine',
+            R: 'buildcraftsilicon:redstone_chipset/gold',
+            W: 'forestry:worktable'
+        }
+    )
+
+    // Centrifuge
+    event.remove({id: 'forestry:centrifuge'})
+    event.shaped(
+        Item.of('forestry:centrifuge'),
+        [
+            'RGR',
+            'ACA',
+            'RGR'
+        ],
+        {
+            R: 'buildcraftsilicon:redstone_chipset/iron',
+            G: '#forge:glass/colorless',
+            A: '#forge:gears/bronze',
+            C: 'forestry:sturdy_machine'
+        }
+    )
+
+    // Fermenter
+    event.remove({id: 'forestry:fermenter'})
+    event.shaped(
+        Item.of('forestry:fermenter'),
+        [
+            'ABA',
+            'GCG',
+            'RAR'
+        ],
+        {
+            A: '#forge:gears/copper',
+            B: '#tfc:barrels',
+            G: '#forge:glass/colorless',
+            C: 'forestry:sturdy_machine',
+            R: 'buildcraftsilicon:redstone_chipset/iron'
+        }
+    )
+
+    // Moistener
+    event.remove({id: 'forestry:moistener'})
+    event.custom({
+        type: 'minecraft:crafting_shaped',
+        result: {
+            item: 'forestry:moistener'
+        },
+        pattern: [
+            'AGA',
+            'WCW',
+            'RGR'
+        ],
+        key: {
+            A: {
+                tag: 'forge:gears/bronze'
+            },
+            G: {
+                tag: 'forge:glass/colorless'
+            },
+            W: {
+                type: 'immersiveengineering:fluid',
+                amount: 1000,
+                tag: 'tfc:any_fresh_water'
+            },
+            C: {
+                item: 'forestry:sturdy_machine'
+            },
+            R: {
+                item: 'buildcraftsilicon:redstone_chipset/iron'
+            }
+        }
+    })
+
+    // Smelter
+    event.remove({id: 'forestry:smelter'})
+    event.shaped(
+        Item.of('forestry:smelter'),
+        [
+            'SGS',
+            'WCW',
+            'RGR'
+        ],
+        {
+            S: '#forge:sheets/wrought_iron',
+            G: '#forge:glass/colorless',
+            W: 'rosia:copper_coil',
+            C: 'forestry:hardened_machine',
+            R: 'buildcraftsilicon:redstone_chipset/diamond'
+        }
+    )
+
+    // Squeezer
+    event.remove({id: 'forestry:squeezer'})
+    event.shaped(
+        Item.of('forestry:squeezer'),
+        [
+            'AGA',
+            'PCP',
+            'RGR'
+        ],
+        {
+            A: '#forge:gears/tin',
+            G: '#forge:glass/colorless',
+            P: 'minecraft:piston',
+            C: 'forestry:sturdy_machine',
+            R: 'buildcraftsilicon:redstone_chipset/iron'
+        }
+    )
+
+    // Still
+    event.remove({id: 'forestry:still'})
+    event.shaped(
+        Item.of('forestry:still'),
+        [
+            'ADA',
+            'GCG',
+            'RAR'
+        ],
+        {
+            A: '#forge:gears/wrought_iron',
+            D: '#artisanal:metal/distilleries',
+            G: '#forge:glass/colorless',
+            C: 'forestry:sturdy_machine',
+            R: 'buildcraftsilicon:redstone_chipset/iron'
+        }
+    )
+
+    // Rainmaker
+    event.remove({id: 'forestry:rainmaker'})
+    event.shaped(
+        Item.of('forestry:rainmaker'),
+        [
+            'SRS',
+            'GCG',
+            'SRS'
+        ],
+        {
+            S: '#forge:sheets/zinc',
+            R: '#forge:rods/wrought_iron',
+            G: '#forge:glass/colorless',
+            C: 'forestry:hardened_machine'
+        }
+    )
+
+    // Burning Barrel
+    event.remove({id: 'forestry:burn_barrel'})
+    event.shaped(
+        Item.of('forestry:burn_barrel'),
+        [
+            'PBP',
+            'P P',
+            'PPP'
+        ],
+        {
+            P: '#forge:plates/cast_iron',
+            B: 'minecraft:iron_bars'
+        }
+    )
+
+    // Sturdy Casing
+    event.remove({id: 'forestry:sturdy_machine'})
+    event.shaped(
+        Item.of('forestry:sturdy_machine'),
+        [
+            'SGS',
+            'G G',
+            'SGS'
+        ],
+        {
+            S: '#forge:sheets/bronze',
+            G: '#forge:gears/bronze'
         }
     )
 })

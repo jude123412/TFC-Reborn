@@ -166,6 +166,8 @@ JEIEvents.hideItems(event => {
     event.hide('steampowered:brass_flywheel')
     event.hide('steampowered:furnace_engine')
     event.hide('steampowered:alternator')
+    event.hide('forestry:raw_tin')
+    event.hide('forestry:raw_tin_block')
 
     // Hidden Buckets
     event.hide('buildcraftenergy:oil/hot_bucket')
@@ -244,6 +246,8 @@ JEIEvents.hideItems(event => {
     event.hide('minecraft:iron_ingot')
     event.hide('minecraft:copper_ingot')
     event.hide('minecraft:gold_ingot')
+    event.hide('forestry:ingot_tin')
+    event.hide('forestry:ingot_bronze')
 
     // Hidden Dusts
     event.hide('immersiveengineering:dust_saltpeter')
@@ -310,6 +314,7 @@ JEIEvents.hideItems(event => {
     event.hide('mekanism:nugget_tin')
     event.hide('mekanism:nugget_lead')
     event.hide('mekanism:nugget_uranium')
+    event.hide('forestry:tin_nugget')
 
     // Hidden Gears
     event.hide('railcraft:iron_gear')
@@ -441,4 +446,8 @@ JEIEvents.hideItems(event => {
     event.hide('railcraft:deepslate_tin_ore')
     event.hide('railcraft:zinc_ore')
     event.hide('railcraft:deepslate_zinc_ore')
+    event.hide('forestry:apatite_ore')
+    event.hide('forestry:deepslate_apatite_ore')
+    event.hide('forestry:tin_ore')
+    event.hide('forestry:deepslate_tin_ore')
 })
