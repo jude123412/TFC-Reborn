@@ -84,7 +84,7 @@ StartupEvents.registry('block', event => {
 						.hardness(6.5)
 						.resistance(10)
 						.requiresTool(true)
-						.defaultCutout()
+						.renderType('cutout')
 						.tagBlock('tfc:can_collapse')
 						.tagBlock('tfc:can_start_collapse')
 						.tagBlock('tfc:monsters_spawn_on')
