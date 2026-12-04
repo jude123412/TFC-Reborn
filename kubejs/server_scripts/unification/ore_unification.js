@@ -1,8 +1,8 @@
 TFCEvents.data(event => {
 
     // Ore Processing!!!
-    for (const ore in global.metal_ores) {
-        let o = global.metal_ores[ore]
+    for (const ore in global.ores) {
+        let o = global.ores[ore]
         let m = global.metals[o.ore_metal]
 
         // Powder
@@ -71,8 +71,8 @@ ServerEvents.recipes(event => {
     event.remove({id: /tfcoreprocessing:heating\/roasted_brick\/.*/})
 
     // Begin...
-    for (const ore in global.metal_ores) {
-        let o = global.metal_ores[ore]
+    for (const ore in global.ores) {
+        let o = global.ores[ore]
         let m = global.metals[o.ore_metal]
 
         // Ore Powder Melting

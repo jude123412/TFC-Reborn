@@ -1,8 +1,8 @@
 StartupEvents.registry('item', event => {
 
     // TFC Ore Additions
-	for (const ore in global.metal_ores) {
-		let o = global.metal_ores[ore]
+	for (const ore in global.ores) {
+		let o = global.ores[ore]
 
 		// Ore Powder
 		global.createIfNeeded(o.ore_powder, () => {
@@ -53,8 +53,8 @@ StartupEvents.registry('block', event => {
 
 	// TFC Ore Additions 
 	// Block Registry
-	for (const ore in global.metal_ores) {
-		let o = global.metal_ores[ore]
+	for (const ore in global.ores) {
+		let o = global.ores[ore]
 
 		// Ore Sand
 		if (o.ore_sand != null) {
@@ -76,8 +76,8 @@ StartupEvents.registry('fluid', event => {
 
 	// TFC Ore Additions 
 	// Fluid Registry
-	for (const ore in global.metal_ores) {
-		let o = global.metal_ores[ore]
+	for (const ore in global.ores) {
+		let o = global.ores[ore]
 
 		// Slurry
 		if (o.ore_slurry_color != null) {
