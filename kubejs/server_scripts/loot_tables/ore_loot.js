@@ -45,7 +45,7 @@ LootJS.modifiers((event) => {
 
         for (const stone in global.stone_types) {
             event.addBlockLootModifier(new RegExp(`${collected.ore}/${stone}`))
-                .removeLoot(`${collected.ore_piece}`)
+                .removeLoot(Ingredient.all)
                 .pool(p => {
                     p.addLoot(`${collected.ore_piece}`)
                     p.applyOreBonus('minecraft:fortune');
