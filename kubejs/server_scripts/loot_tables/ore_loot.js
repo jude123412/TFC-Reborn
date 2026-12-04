@@ -1,11 +1,11 @@
 LootJS.modifiers((event) => {
     const ore_collector = {}
 
-    // Allows TFC ores to drop experience
-    // and be affected by fortune
+    // Ore Collector 9000
     for(const ore in global.ores) {
         let o = global.ores[ore]
 
+        // Collect Poor Ore Loot
         if (o.ore_poor && o.poor_ore_piece) {
             ore_collector[`ore_poor_${ore}`] = {
                 ore: o.ore_poor,
@@ -13,6 +13,7 @@ LootJS.modifiers((event) => {
             }
         }
 
+        // Collect Normal Ore Loot
         if (o.ore_normal && o.normal_ore_piece) {
             ore_collector[`ore_normal_${ore}`] = {
                 ore: o.ore_normal,
@@ -20,6 +21,7 @@ LootJS.modifiers((event) => {
             }
         }
 
+        // Collect Rich Ore Loot
         if (o.ore_rich && o.rich_ore_piece) {
             ore_collector[`ore_rich_${ore}`] = {
                 ore: o.ore_rich,
@@ -27,6 +29,7 @@ LootJS.modifiers((event) => {
             }
         }
 
+        // Collect Gemstone Ore Loot
         if (o.ore_gem && o.gem_ore_piece) {
             ore_collector[`ore_gem_${ore}`] = {
                 ore: o.ore_gem,
@@ -35,6 +38,8 @@ LootJS.modifiers((event) => {
         }
     }
 
+    // Allows TFC ores to drop experience
+    // and be affected by fortune
     for (const ores in ore_collector) {
         let collected = ore_collector[ores]
 
