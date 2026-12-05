@@ -881,7 +881,7 @@ ServerEvents.recipes(event => {
                 "apply_forging_bonus": false
             })
 
-            if (m.sheet.startsWith('kubejs:')) {
+            if (m.rod.startsWith('kubejs:')) {
                 tfc.heating(m.rod, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 50))
             }
