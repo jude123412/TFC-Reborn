@@ -365,37 +365,6 @@ ServerEvents.recipes(event => {
         ],
     })
 
-    // Saltpeter Powder
-    create.milling(Item.of('tfc:powder/saltpeter', 4), InputItem.of('tfc:ore/saltpeter'))
-    create.crushing(Item.of('tfc:powder/saltpeter', 4), InputItem.of('tfc:ore/saltpeter'))
-    event.custom({
-        type: 'railcraft:crusher',
-        ingredient: {
-            item: 'tfc:ore/saltpeter'
-        },
-        outputs: [
-            {
-                count: 4,
-                probability: 1.0,
-                result: {
-                    item: 'tfc:powder/saltpeter',
-                }
-            }
-        ]
-    })
-    event.custom({
-        type: 'mekanism:crushing',
-        input:{
-            ingredient: {
-                item: 'tfc:ore/saltpeter' 
-            }
-        },
-        output: {
-            item: 'tfc:powder/saltpeter',
-            count: 4
-        }
-    })
-
     // Windmill Blade
     event.remove({id: 'tfc:crafting/windmill_blade'})
     event.shapeless('tfc:windmill_blade', [

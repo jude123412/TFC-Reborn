@@ -6,37 +6,37 @@ TFCEvents.data(event => {
         let m = global.metals[o.ore_metal]
 
         // Powder
-        if (o.ore_powder != null && (o.ore_powder.startsWith('kubejs:') || o.ore_powder.startsWith('tfc_ie_addon:'))) {
+        if (o.ore_powder && o.ore_metal && (o.ore_powder.startsWith('kubejs:') || o.ore_powder.startsWith('tfc_ie_addon:'))) {
             event.itemHeat(o.ore_powder, m.capacity / 4, m.work, m.weld)
         }
 
         // Pellets
-        if (o.ore_pellet != null && o.ore_pellet.startsWith('kubejs:')) {
+        if (o.ore_pellet && o.ore_pellet.startsWith('kubejs:')) {
             event.itemHeat(o.ore_pellet, m.capacity / 2, m.work, m.weld)
             event.itemSize(o.ore_pellet, 'small', 'medium')
         }
 
         // Refined Powder
-        if (o.ore_refined_powder != null && o.ore_refined_powder.startsWith('kubejs:')) {
+        if (o.ore_refined_powder && o.ore_refined_powder.startsWith('kubejs:')) {
             event.itemHeat(o.ore_refined_powder, m.capacity / 4, m.work, m.weld)
         }
 
         // Compressed Brick
-        if (o.ore_compressed_powder != null && o.ore_compressed_powder.startsWith('kubejs:')) {
+        if (o.ore_compressed_powder && o.ore_compressed_powder.startsWith('kubejs:')) {
             event.itemHeat(o.ore_compressed_powder, m.capacity / 2, m.work, m.weld)
         }
 
         // Roasted Powder
-        if (o.ore_roasted_powder != null && o.ore_roasted_powder.startsWith('kubejs:')) {
+        if (o.ore_roasted_powder && o.ore_roasted_powder.startsWith('kubejs:')) {
             event.itemHeat(o.ore_roasted_powder, m.capacity / 4, m.work, m.weld)
         }
 
         // Roasted Brick
-        if (o.ore_roasted_brick != null && o.ore_roasted_brick.startsWith('kubejs:')) {
+        if (o.ore_roasted_brick && o.ore_roasted_brick.startsWith('kubejs:')) {
             event.itemHeat(o.ore_roasted_brick, m.capacity / 2, m.work, m.weld)
         }
 
-        if (o.ore_sand != null && o.ore_sand.startsWith('kubejs:')) {
+        if (o.ore_sand && o.ore_sand.startsWith('kubejs:')) {
             event.itemHeat(o.ore_sand, m.capacity, m.work, m.weld)
         }
     }
@@ -45,18 +45,9 @@ TFCEvents.data(event => {
 ServerEvents.recipes(event => {
 
     // Recipe Removal
-    event.remove({id: /tfc:quern\/small_.*/})
-    event.remove({id: /tfc:quern\/poor_.*/})
-    event.remove({id: /tfc:quern\/normal_.*/})
-    event.remove({id: /tfc:quern\/rich_.*/})
-    event.remove({id: /tfc_ie_addon:quern\/small_.*/})
-    event.remove({id: /tfc_ie_addon:quern\/poor_.*/})
-    event.remove({id: /tfc_ie_addon:quern\/normal_.*/})
-    event.remove({id: /tfc_ie_addon:quern\/rich_.*/})
-    event.remove({id: /tfc_ie_addon:crusher\/ore\/small_.*/})
-    event.remove({id: /tfc_ie_addon:crusher\/ore\/poor_.*/})
-    event.remove({id: /tfc_ie_addon:crusher\/ore\/normal_.*/})
-    event.remove({id: /tfc_ie_addon:crusher\/ore\/rich_.*/})
+    event.remove({id: /tfc:quern\/.*/})
+    event.remove({id: /tfc_ie_addon:quern\/.*/})
+    event.remove({id: /tfc_ie_addon:crusher\/.*/})
     event.remove({id: /tfcoreprocessing:uncompress\/uncompress_refined.*/})
     event.remove({id: /tfcoreprocessing:uncompress\/uncompress_roasted.*/})
     event.remove({id: /tfcoreprocessing:compress\/compress_refined.*/})
@@ -69,6 +60,7 @@ ServerEvents.recipes(event => {
     event.remove({id: /tfcoreprocessing:heating\/compressed\/.*/})
     event.remove({id: /tfcoreprocessing:heating\/roasted\/.*/})
     event.remove({id: /tfcoreprocessing:heating\/roasted_brick\/.*/})
+    event.remove({id: /artisanal:crafting\/cut_gem\/.*/})
 
     // Begin...
     for (const ore in global.ores) {
@@ -76,7 +68,7 @@ ServerEvents.recipes(event => {
         let m = global.metals[o.ore_metal]
 
         // Ore Powder Melting
-        if (o.ore_powder != null) {
+        if (o.ore_powder && o.ore_metal) {
             event.custom({
                 type: 'tfc:heating',
                 ingredient: {
@@ -90,406 +82,137 @@ ServerEvents.recipes(event => {
             })
         }
 
+        // Primary Gem Processing
+        if (o.ore_gem && o.ore_powder && o.ore_gem_primary_output_count) {
+            // Gem Crushing
+            global.simpleCrushingRecipe(
+                event, 
+                o.ore_gem, 
+                o.ore_powder, 
+                1, 
+                o.ore_gem_primary_output_count,
+                [
+                    {
+                        item: o.ore_secondary_powder,
+                        chance: 0.11
+                    }
+                ]
+            )
+        }
+
+        // Secondary Gem Processing
+        if (o.gem_ore_piece && o.ore_cut_gem && o.ore_powder && o.ore_gem_primary_output_count) {
+            // Cut Gem
+            event.shapeless(
+                Item.of(o.ore_cut_gem),
+                [
+                    o.gem_ore_piece,
+                    '#create:sandpaper',
+                    '#artisanal:magnifying_glasses'
+                ]
+            ).damageIngredient('#create:sandpaper')
+
+            // Gem Sandpaper Polishing
+            event.custom({
+                'type': 'create:sandpaper_polishing',
+                ingredients: [
+                    {
+                        item: o.gem_ore_piece
+                    }
+                ],
+                results: [
+                    {
+                        item: o.ore_cut_gem
+                    }
+                ]
+            })
+
+            // Gem Crushing
+            global.simpleCrushingRecipe(
+                event, 
+                o.ore_cut_gem, 
+                o.ore_powder, 
+                1, 
+                o.ore_gem_primary_output_count,
+                [
+                    {
+                        item: o.ore_secondary_powder,
+                        chance: 0.11
+                    }
+                ]
+            )
+        }
+
         // Small Ore Piece
-        if (o.small_ore_piece != null && o.ore_powder != null && o.ore_secondary_powder != null) {
-
-            // Quern
-            event.custom({
-                type: 'tfc:quern',
-                ingredient: {
-                    item: o.small_ore_piece
-                },
-                result: {
-                    item: o.ore_powder,
-                    count: 2
-                }
-            })
-
-            // Create Milling
-            event.custom({
-                type: 'create:milling',
-                ingredients: [
+        if (o.small_ore_piece && o.ore_powder && o.ore_secondary_powder) {
+            global.simpleCrushingRecipe(
+                event,
+                o.small_ore_piece,
+                o.ore_powder,
+                1,
+                2,
+                [
                     {
-                        item: o.small_ore_piece
-                    }
-                ],
-                processingTime: 400,
-                results: [
-                    {
-                        item: o.ore_powder,
-                        count: 2
+                        item: o.ore_secondary_powder,
+                        chance: 0.11
                     }
                 ]
-            })
-
-            // Create Crushing
-            event.custom({
-                type: 'create:crushing',
-                ingredients: [
-                    {
-                        item: o.small_ore_piece
-                    }
-                ],
-                processingTime: 400,
-                results: [
-                    {
-                        item: o.ore_powder,
-                        count: 2
-                    },
-                    {
-                        chance: 0.11,
-                        item: o.ore_secondary_powder
-                    }
-                ]
-            })
-
-            // Railcraft Crusher
-            event.custom({
-                type: 'railcraft:crusher',
-                ingredient: {
-                    item: o.small_ore_piece
-                },
-                outputs: [
-                    {
-                        probability: 1.00,
-                        result: {
-                            item: o.ore_powder
-                        },
-                        count: 2
-                    },
-                    {
-                        probability: 0.22,
-                        result: {
-                            item: o.ore_secondary_powder
-                        }
-                    }
-                ]
-            })
-
-            // Immersive Engineering Crusher
-            event.custom({
-                type: "immersiveengineering:crusher",
-                energy: 6000,
-                input: {
-                    item: o.small_ore_piece
-                },
-                result: {
-                    item: o.ore_powder,
-                    count: 2
-                },
-                secondaries: [
-                    {
-                        chance: 0.33,
-                        output: {
-                            item: o.ore_secondary_powder
-                        } 
-                    }
-                ]
-            })
+            )
         }
 
         // Poor Ore Piece
-        if (o.poor_ore_piece != null && o.ore_powder != null && o.ore_secondary_powder != null) {
-
-            // Quern
-            event.custom({
-                type: 'tfc:quern',
-                ingredient: {
-                    item: o.poor_ore_piece
-                },
-                result: {
-                    item: o.ore_powder,
-                    count: 3
-                }
-            })
-
-            // Create Milling
-            event.custom({
-                type: 'create:milling',
-                ingredients: [
+        if (o.poor_ore_piece && o.ore_powder && o.ore_secondary_powder ) {
+            global.simpleCrushingRecipe(
+                event,
+                o.poor_ore_piece,
+                o.ore_powder,
+                1,
+                3,
+                [
                     {
-                        item: o.poor_ore_piece
-                    }
-                ],
-                processingTime: 400,
-                results: [
-                    {
-                        item: o.ore_powder,
-                        count: 3
+                        item: o.ore_secondary_powder,
+                        chance: 0.11
                     }
                 ]
-            })
-
-            // Create Crushing
-            event.custom({
-                type: 'create:crushing',
-                ingredients: [
-                    {
-                        item: o.poor_ore_piece
-                    }
-                ],
-                processingTime: 400,
-                results: [
-                    {
-                        item: o.ore_powder,
-                        count: 3
-                    },
-                    {
-                        chance: 0.11,
-                        item: o.ore_secondary_powder
-                    }
-                ]
-            })
-
-            // Railcraft Crusher
-            event.custom({
-                type: 'railcraft:crusher',
-                ingredient: {
-                    item: o.poor_ore_piece
-                },
-                outputs: [
-                    {
-                        probability: 1.00,
-                        result: {
-                            item: o.ore_powder
-                        },
-                        count: 3
-                    },
-                    {
-                        probability: 0.22,
-                        result: {
-                            item: o.ore_secondary_powder
-                        }
-                    }
-                ]
-            })
-
-            // Immersive Engineering Crusher
-            event.custom({
-                type: "immersiveengineering:crusher",
-                energy: 6000,
-                input: {
-                    item: o.poor_ore_piece
-                },
-                result: {
-                    item: o.ore_powder,
-                    count: 3
-                },
-                secondaries: [
-                    {
-                        chance: 0.33,
-                        output: {
-                            item: o.ore_secondary_powder
-                        } 
-                    }
-                ]
-            })
+            )
         }
 
         // Normal Ore Piece
-        if (o.normal_ore_piece != null && o.ore_powder != null && o.ore_secondary_powder != null) {
-
-            // Quern
-            event.custom({
-                type: 'tfc:quern',
-                ingredient: {
-                    item: o.normal_ore_piece
-                },
-                result: {
-                    item: o.ore_powder,
-                    count: 5
-                }
-            })
-
-            // Create Milling
-            event.custom({
-                type: 'create:milling',
-                ingredients: [
+        if (o.normal_ore_piece && o.ore_powder && o.ore_secondary_powder ) {
+            global.simpleCrushingRecipe(
+                event,
+                o.normal_ore_piece,
+                o.ore_powder,
+                1,
+                5,
+                [
                     {
-                        item: o.normal_ore_piece
-                    }
-                ],
-                processingTime: 400,
-                results: [
-                    {
-                        item: o.ore_powder,
-                        count: 5
-                    }
-                ]
-            })
-
-            // Create Crushing
-            event.custom({
-                type: 'create:crushing',
-                ingredients: [
-                    {
-                        item: o.normal_ore_piece
-                    }
-                ],
-                processingTime: 400,
-                results: [
-                    {
-                        item: o.ore_powder,
-                        count: 5
-                    },
-                    {
-                        chance: 0.11,
                         item: o.ore_secondary_powder,
-                        count: 2
+                        chance: 0.11
                     }
                 ]
-            })
-
-            // Railcraft Crusher
-            event.custom({
-                type: 'railcraft:crusher',
-                ingredient: {
-                    item: o.normal_ore_piece
-                },
-                outputs: [
-                    {
-                        probability: 1.00,
-                        result: {
-                            item: o.ore_powder
-                        },
-                        count: 5
-                    },
-                    {
-                        probability: 0.22,
-                        result: {
-                            item: o.ore_secondary_powder
-                        },
-                        count: 2
-                    }
-                ]
-            })
-
-            // Immersive Engineering Crusher
-            event.custom({
-                type: "immersiveengineering:crusher",
-                energy: 6000,
-                input: {
-                    item: o.normal_ore_piece
-                },
-                result: {
-                    item: o.ore_powder,
-                    count: 5
-                },
-                secondaries: [
-                    {
-                        chance: 0.33,
-                        output: {
-                            item: o.ore_secondary_powder,
-                            count: 2
-                        } 
-                    }
-                ]
-            })
+            )
         }
 
         // Rich Ore Piece
-        if (o.rich_ore_piece != null && o.ore_powder != null && o.ore_secondary_powder != null) {
-
-            // Quern
-            event.custom({
-                type: 'tfc:quern',
-                ingredient: {
-                    item: o.rich_ore_piece
-                },
-                result: {
-                    item: o.ore_powder,
-                    count: 7
-                }
-            })
-
-            // Create Milling
-            event.custom({
-                type: 'create:milling',
-                ingredients: [
+        if (o.rich_ore_piece && o.ore_powder && o.ore_secondary_powder ) {
+            global.simpleCrushingRecipe(
+                event,
+                o.rich_ore_piece,
+                o.ore_powder,
+                1,
+                7,
+                [
                     {
-                        item: o.rich_ore_piece
-                    }
-                ],
-                processingTime: 400,
-                results: [
-                    {
-                        item: o.ore_powder,
-                        count: 7
-                    }
-                ]
-            })
-
-            // Create Crushing
-            event.custom({
-                type: 'create:crushing',
-                ingredients: [
-                    {
-                        item: o.rich_ore_piece
-                    }
-                ],
-                processingTime: 400,
-                results: [
-                    {
-                        item: o.ore_powder,
-                        count: 7
-                    },
-                    {
-                        chance: 0.11,
                         item: o.ore_secondary_powder,
-                        count: 3
+                        chance: 0.11
                     }
                 ]
-            })
-
-            // Railcraft Crusher
-            event.custom({
-                type: 'railcraft:crusher',
-                ingredient: {
-                    item: o.rich_ore_piece
-                },
-                outputs: [
-                    {
-                        probability: 1.00,
-                        result: {
-                            item: o.ore_powder
-                        },
-                        count: 7
-                    },
-                    {
-                        probability: 0.22,
-                        result: {
-                            item: o.ore_secondary_powder
-                        },
-                        count: 3
-                    }
-                ]
-            })
-
-            // Immersive Engineering Crusher
-            event.custom({
-                type: "immersiveengineering:crusher",
-                energy: 6000,
-                input: {
-                    item: o.rich_ore_piece
-                },
-                result: {
-                    item: o.ore_powder,
-                    count: 7
-                },
-                secondaries: [
-                    {
-                        chance: 0.33,
-                        output: {
-                            item: o.ore_secondary_powder,
-                            count: 3
-                        } 
-                    }
-                ]
-            })
+            )
         }
 
         // Pellet Processing
-        if (o.ore_pellet != null && m.ingot != null && o.ore_powder != null && o.ore_slurry != null) {
+        if (o.ore_pellet && m.ingot && o.ore_powder && o.ore_slurry ) {
 
             // Pellet
             event.shaped(Item.of(o.ore_pellet),
@@ -547,7 +270,7 @@ ServerEvents.recipes(event => {
         }
 
         // Compressed Powder Processing
-        if (o.ore_compressed_powder != null && m.ingot != null && o.ore_refined_powder != null && o.ore_slurry != null) {
+        if (o.ore_compressed_powder && m.ingot && o.ore_refined_powder && o.ore_slurry ) {
 
             // Compressed Powder
             event.shaped(Item.of(o.ore_compressed_powder),
@@ -615,7 +338,7 @@ ServerEvents.recipes(event => {
         }
 
         // Roasted Brick Processing
-        if (o.ore_roasted_brick != null && m.ingot != null && o.ore_roasted_powder != null && o.ore_refined_powder != null) {
+        if (o.ore_roasted_brick && m.ingot && o.ore_roasted_powder && o.ore_refined_powder ) {
 
             // Roasted Brick
             event.shaped(Item.of(o.ore_roasted_brick),
@@ -686,7 +409,7 @@ ServerEvents.recipes(event => {
         }
 
         // Ore Sand Processing
-        if(o.ore_sand != null && o.ore_pellet != null && o.ore_compressed_powder != null && o.ore_roasted_brick != null && m.ingot != null) {
+        if(o.ore_sand && o.ore_pellet && o.ore_compressed_powder && o.ore_roasted_brick && m.ingot ) {
             
             // Pellet -> Ore Sand
             event.shapeless(

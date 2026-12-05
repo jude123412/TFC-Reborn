@@ -233,13 +233,6 @@ StartupEvents.registry('item', event => {
         .tag('forge:dusts')
         .tag('tfc:usable_in_powder_keg')
 
-    // Coal Powder
-    event.create('kubejs:powder/coal')
-        .texture('kubejs:item/powder/coal')
-        .translationKey('kubejs:item/powder/coal')
-        .tag('forge:dusts')
-        .tag('forge:dusts/coal')
-
     // Iron Spike Maul Head
     event.create('kubejs:metal/spike_maul_head/iron')
         .texture('kubejs:item/metal/spike_maul_head/iron')

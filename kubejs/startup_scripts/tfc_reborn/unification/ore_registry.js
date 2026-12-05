@@ -7,8 +7,9 @@ StartupEvents.registry('item', event => {
 		// Ore Powder
 		global.createIfNeeded(o.ore_powder, () => {
 			event.create(o.ore_powder)
-				.texture(`kubejs:item/powder/${ore}`)
+				.texture(o.ore_powder.replace(':', ':item/'))
 				.tag('forge:dusts')
+				.tag(`forge:dusts/${ore}`)
 				.tag(`tfc:powders`)
 		})
 
@@ -85,12 +86,15 @@ StartupEvents.registry('block', event => {
 						.resistance(10)
 						.requiresTool(true)
 						.renderType('cutout')
+						.tagBoth('forge:ores')
+						.tagBoth(`forge:ores/${ore}`)
 						.tagBlock('tfc:can_collapse')
 						.tagBlock('tfc:can_start_collapse')
 						.tagBlock('tfc:monsters_spawn_on')
 						.tagBlock('tfc:powderkeg_breaking_blocks')
 						.tagBlock('tfc:prospectable')
 						.tagBlock('minecraft:mineable/pickaxe')
+						.tagBlock('minecraft:needs_stone_tool')
 				})
 			}
 		}

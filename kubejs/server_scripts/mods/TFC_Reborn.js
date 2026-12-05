@@ -129,7 +129,7 @@ ServerEvents.recipes(event => {
                 item: 'kubejs:powder/obsidian',
                 chance: 0.25
             }
-        ],
+        ]
     )
     global.simpleCrushingRecipe(
         event,
@@ -142,7 +142,7 @@ ServerEvents.recipes(event => {
                 item: 'kubejs:powder/obsidian',
                 chance: 0.25
             }
-        ],
+        ]
     )
 
     // Block of Coal Coke
@@ -987,35 +987,6 @@ ServerEvents.recipes(event => {
         ],
         "apply_forging_bonus": false
     })
-
-    // Coal Powder
-    global.simpleCrushingRecipe(
-        event,
-        'tfc:ore/lignite',
-        'kubejs:powder/coal',
-        1,
-        4,
-        [
-            {
-                item: 'tfc:powder/sulfur',
-                chance: 0.10
-            }
-        ],
-    )
-
-    global.simpleCrushingRecipe(
-        event,
-        'tfc:ore/bituminous_coal',
-        'kubejs:powder/coal',
-        1,
-        6,
-        [
-            {
-                item: 'tfc:powder/sulfur',
-                chance: 0.10
-            }
-        ],
-    )
 
     // Sawdust
     global.simpleCrushingRecipe(event, 'tfc:stick_bundle', 'kubejs:powder/wood', 1, 2)

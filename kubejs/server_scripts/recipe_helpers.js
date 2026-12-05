@@ -70,28 +70,29 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
 
     if (byproducts) {
         for (let byproduct of byproducts) {
-
-            createResults.push({
-                item: byproduct.item,
-                chance: byproduct.chance,
-                count: byproduct.count || 1
-            })
-
-            railcraftOutputs.push({
-                probability: byproduct.chance * 2 > 1.00 ? 1.00 : byproduct.chance * 2,
-                result: {
+            if (byproduct.item) {
+                createResults.push({
                     item: byproduct.item,
-                },
-                count: byproduct.count || 1
-            })
-
-            ieSecondaries.push({
-                chance: byproduct.chance * 3 > 1.00 ? 1.00 : byproduct.chance * 3,
-                output: {
-                    item: byproduct.item,
+                    chance: byproduct.chance,
                     count: byproduct.count || 1
-                }
-            })
+                })
+
+                railcraftOutputs.push({
+                    probability: byproduct.chance * 2 > 1.00 ? 1.00 : byproduct.chance * 2,
+                    result: {
+                        item: byproduct.item,
+                    },
+                    count: byproduct.count || 1
+                })
+
+                ieSecondaries.push({
+                    chance: byproduct.chance * 3 > 1.00 ? 1.00 : byproduct.chance * 3,
+                    output: {
+                        item: byproduct.item,
+                        count: byproduct.count || 1
+                    }
+                })
+            }
         }
     }
 

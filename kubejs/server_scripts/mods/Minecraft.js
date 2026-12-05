@@ -773,4 +773,13 @@ ServerEvents.recipes(event => {
         ],
         "apply_forging_bonus": false
     })
+
+    // White Dye
+    global.simpleCrushingRecipe(
+        event, 
+        '#tfc:makes_white_dye', 
+        'minecraft:white_dye', 
+        1, 
+        2
+    )
 })
