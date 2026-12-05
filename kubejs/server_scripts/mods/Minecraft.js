@@ -163,6 +163,31 @@ ServerEvents.recipes(event => {
     event.remove({id: 'minecraft:gold_ingot_from_nuggets'})
     event.remove({id: 'minecraft:neutron_ingot_from_nuggets'})
     event.remove({id: 'minecraft:infinity_ingot_from_infinity_nugget'})
+    event.remove({id: 'minecraft:white_dye_from_lily_of_the_valley'})
+    event.remove({id: 'minecraft:light_gray_dye_from_azure_bluet'})
+    event.remove({id: 'minecraft:light_gray_dye_from_oxeye_daisy'})
+    event.remove({id: 'minecraft:light_gray_dye_from_white_tulip'})
+    event.remove({id: 'minecraft:black_dye_from_wither_rose'})
+    event.remove({id: 'minecraft:brown_dye'})
+    event.remove({id: 'minecraft:red_dye_from_beetroot'})
+    event.remove({id: 'minecraft:red_dye_from_poppy'})
+    event.remove({id: 'minecraft:red_dye_from_rose_bush'})
+    event.remove({id: 'minecraft:red_dye_from_tulip'})
+    event.remove({id: 'minecraft:orange_dye_from_orange_tulip'})
+    event.remove({id: 'minecraft:orange_dye_from_torchflower'})
+    event.remove({id: 'minecraft:yellow_dye_from_dandelion'})
+    event.remove({id: 'minecraft:yellow_dye_from_sunflower'})
+    event.remove({id: 'minecraft:lime_dye_from_smelting'})
+    event.remove({id: 'minecraft:green_dye'})
+    event.remove({id: 'minecraft:cyan_dye_from_pitcher_plant'})
+    event.remove({id: 'minecraft:light_blue_dye_from_blue_orchid'})
+    event.remove({id: 'minecraft:blue_dye_from_cornflower'})
+    event.remove({id: 'minecraft:blue_dye'})
+    event.remove({id: 'minecraft:magenta_dye_from_allium'})
+    event.remove({id: 'minecraft:magenta_dye_from_lilac'})
+    event.remove({id: 'minecraft:pink_dye_from_pink_petals'})
+    event.remove({id: 'minecraft:pink_dye_from_peony'})
+    event.remove({id: 'minecraft:pink_dye_from_pink_tulip'})
 
     // Elytra
     tfc.welding(
@@ -780,6 +805,141 @@ ServerEvents.recipes(event => {
         '#tfc:makes_white_dye', 
         'minecraft:white_dye', 
         1, 
+        2
+    )
+
+    // Light Gray Dye
+    global.simpleCrushingRecipe(
+        event, 
+        '#tfc:makes_light_gray_dye', 
+        'minecraft:light_gray_dye', 
+        1, 
+        2
+    )
+
+    // Gray Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_gray_dye',
+        'minecraft:gray_dye',
+        1,
+        2
+    )
+
+    // Black Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_black_dye',
+        'minecraft:black_dye',
+        1,
+        2
+    )
+
+    // Brown Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_brown_dye',
+        'minecraft:brown_dye',
+        1,
+        2
+    )
+
+    // Red Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_red_dye',
+        'minecraft:red_dye',
+        1,
+        2
+    )
+
+    // Orange Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_orange_dye',
+        'minecraft:orange_dye',
+        1,
+        2
+    )
+
+    // Yellow Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_yellow_dye',
+        'minecraft:yellow_dye',
+        1,
+        2
+    )
+
+    // Lime Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_lime_dye',
+        'minecraft:lime_dye',
+        1,
+        2
+    )
+
+    // Green Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_green_dye',
+        'minecraft:green_dye',
+        1,
+        2
+    )
+
+    // Cyan Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_cyan_dye',
+        'minecraft:cyan_dye',
+        1,
+        2
+    )
+
+    // Light Blue Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_light_blue_dye',
+        'minecraft:light_blue_dye',
+        1,
+        2
+    )
+
+    // Blue Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_blue_dye',
+        'minecraft:blue_dye',
+        1,
+        2
+    )
+
+    // Purple Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_purple_dye',
+        'minecraft:purple_dye',
+        1,
+        2
+    )
+
+    // Magenta Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_magenta_dye',
+        'minecraft:magenta_dye',
+        1,
+        2
+    )
+
+    // Pink Dye
+    global.simpleCrushingRecipe(
+        event,
+        '#tfc:makes_pink_dye',
+        'minecraft:pink_dye',
+        1,
         2
     )
 })

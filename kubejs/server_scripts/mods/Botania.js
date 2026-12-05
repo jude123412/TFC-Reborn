@@ -36,6 +36,22 @@ ServerEvents.recipes(event => {
     event.remove({id: 'botania:conversions/manasteel_to_nuggets'})
     event.remove({id: 'botania:conversions/terrasteel_to_nugget'})
     event.remove({id: 'botania:conversions/elementium_to_nuggets'})
+    event.remove({id: 'botania:dye_white'})
+    event.remove({id: 'botania:dye_light_gray'})
+    event.remove({id: 'botania:dye_gray'})
+    event.remove({id: 'botania:dye_black'})
+    event.remove({id: 'botania:dye_brown'})
+    event.remove({id: 'botania:dye_red'})
+    event.remove({id: 'botania:dye_orange'})
+    event.remove({id: 'botania:dye_yellow'})
+    event.remove({id: 'botania:dye_lime'})
+    event.remove({id: 'botania:dye_green'})
+    event.remove({id: 'botania:dye_cyan'})
+    event.remove({id: 'botania:dye_light_blue'})
+    event.remove({id: 'botania:dye_blue'})
+    event.remove({id: 'botania:dye_purple'})
+    event.remove({id: 'botania:dye_magenta'})
+    event.remove({id: 'botania:dye_pink'})
 
     // Floating White Flower
     event.replaceInput(

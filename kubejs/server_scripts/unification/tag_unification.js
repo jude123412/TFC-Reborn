@@ -201,6 +201,62 @@ ServerEvents.tags('item', event => {
     // TFC Wood Knapping
     event.add('tfc:wood_knapping', '#tfc:lumber')
 
+    // TFC Makes White Dye
+    event.add('tfc:makes_white_dye', '#botania:petals/white')
+
+    // TFC Makes Light Gray Dye
+    event.add('tfc:makes_light_gray_dye', '#botania:petals/light_gray')
+
+        // TFC Makes Gray Dye
+    event.add('tfc:makes_gray_dye', '#botania:petals/gray')
+
+    // TFC Makes Black Dye
+    event.add('tfc:makes_black_dye', '#botania:petals/black')
+    event.add('tfc:makes_black_dye', 'minecraft:wither_rose')
+
+    // TFC Makes Brown Dye
+    event.add('tfc:makes_brown_dye', '#botania:petals/brown')
+
+    // TFC Makes Red Dye
+    event.add('tfc:makes_red_dye', '#botania:petals/red')
+
+    // TFC Makes Orange Dye
+    event.add('tfc:makes_orange_dye', '#botania:petals/orange')
+
+    // TFC Makes Yellow Dye
+    event.add('tfc:makes_yellow_dye', '#botania:petals/yellow')
+
+    // TFC Makes Lime Dye
+    event.add('tfc:makes_lime_dye', '#botania:petals/lime')
+    event.add('tfc:makes_lime_dye', 'tfc:sea_pickle')
+
+    // TFC Makes Green Dye
+    event.add('tfc:makes_green_dye', '#botania:petals/green')
+    event.add('tfc:makes_green_dye', 'tfc:plant/king_fern')
+    event.add('tfc:makes_green_dye', 'tfc:plant/lady_fern')
+    event.add('tfc:makes_green_dye', 'tfc:plant/licorice_fern')
+    event.add('tfc:makes_green_dye', 'tfc:plant/ostrich_fern')
+    event.add('tfc:makes_green_dye', 'tfc:plant/sword_fern')
+    event.add('tfc:makes_green_dye', 'tfc:plant/tree_fern')
+
+    // TFC Makes Cyan Dye
+    event.add('tfc:makes_cyan_dye', '#botania:petals/cyan')
+
+    // TFC Makes Light Blue Dye
+    event.add('tfc:makes_light_blue_dye', '#botania:petals/light_blue')
+
+    // TFC Makes Blue Dye
+    event.add('tfc:makes_blue_dye', '#botania:petals/blue')
+
+    // TFC Makes Purple Dye
+    event.add('tfc:makes_purple_dye', '#botania:petals/purple')
+
+    // TFC Makes Magenta Dye
+    event.add('tfc:makes_magenta_dye', '#botania:petals/magenta')
+
+    // TFC Makes Pink Dye
+    event.add('tfc:makes_pink_dye', '#botania:petals/pink')
+
     // Minecreaft Iron
     event.remove('forge:ingots/cast_iron', 'minecraft:iron_ingot')
     event.add('forge:ingots/wrought_iron', 'minecraft:iron_ingot')

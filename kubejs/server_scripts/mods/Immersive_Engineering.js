@@ -339,6 +339,9 @@ ServerEvents.recipes(event => {
     event.remove({id: 'immersiveengineering:arcfurnace/alloy_rose_gold'})
     event.remove({id: 'immersiveengineering:alloysmelter/rose_gold'})
     event.remove({id: 'immersiveengineering:metalpress/gear_tin'})
+    event.remove({id: 'immersiveengineering:crusher/white_dye'})
+    event.remove({id: 'immersiveengineering:smelting/lead_red'})
+    event.remove({id: 'immersiveengineering:crusher/blue_dye'})
 
     // Recipe Removal by output
     event.remove({output: 'immersiveengineering:dust_wood'})

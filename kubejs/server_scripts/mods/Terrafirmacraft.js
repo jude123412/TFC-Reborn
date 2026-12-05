@@ -23,6 +23,7 @@ ServerEvents.recipes(event => {
     event.remove({id: 'tfc:crafting/vanilla/redstone/rail'})
     event.remove({id: 'tfc:crafting/vanilla/redstone/steel_hopper'})
     event.remove({id: 'tfc:crafting/vanilla/redstone/hopper'})
+    event.remove({id: 'tfc:crafting/vanilla/blue_dye_from_graphite'})
 
     // Silt Mud bricks
     event.remove({id: 'tfc:crafting/soil/silt_drying_bricks'})
