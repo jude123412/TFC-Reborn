@@ -74,6 +74,10 @@ ServerEvents.tags('item', event => {
     // Lime
     event.add('forge:dusts/lime', 'tfc:powder/lime')
 
+    // Ash
+    event.add('forge:dusts/ash', 'tfc:powder/wood_ash')
+    event.add('forge:dusts/ash', 'tfc:powder/soda_ash')
+
     // Berries
     event.add('tfc:foods/berries', 'tfc:food/blackberry')
     event.add('tfc:foods/berries', 'tfc:food/blueberry')

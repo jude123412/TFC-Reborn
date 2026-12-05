@@ -58,4 +58,6 @@ LootJS.modifiers((event) => {
         .replaceLoot('immersiveengineering:stick_iron', 'tfc:metal/rod/wrought_iron', true)
         .replaceLoot('immersiveengineering:stick_steel', 'tfc:metal/rod/steel', true)
         .replaceLoot('immersiveengineering:stick_aluminum', 'kubejs:metal/rod/aluminum', true)
+        .replaceLoot('forestry:kit_pickaxe', 'tfc:metal/pickaxe/bronze', true)
+        .replaceLoot('forestry:kit_shovel', 'tfc:metal/shovel/bronze', true)
 })

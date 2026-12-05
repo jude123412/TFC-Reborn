@@ -34,6 +34,22 @@ ServerEvents.recipes(event => {
     event.remove({id: 'forestry:raw_tin_block'})
     event.remove({id: 'forestry:resource_storage_tin'})
     event.remove({id: 'forestry:resource_storage_bronze'})
+    event.remove({id: 'forestry:carpenter/carton'})
+    event.remove({id: 'forestry:bronze_pickaxe'})
+    event.remove({id: 'forestry:bronze_shovel'})
+    event.remove({id: 'forestry:bronze_axe'})
+    event.remove({id: 'forestry:bronze_sword'})
+    event.remove({id: 'forestry:bronze_hoe'})
+    event.remove({id: 'forestry:kit_pickaxe'})
+    event.remove({id: 'forestry:carpenter/kit_pickaxe'})
+    event.remove({id: 'forestry:kit_shovel'})
+    event.remove({id: 'forestry:carpenter/kit_shovel'})
+    event.remove({id: 'forestry:axe_kit'})
+    event.remove({id: 'forestry:carpenter/kit_axe'})
+    event.remove({id: 'forestry:sword_kit'})
+    event.remove({id: 'forestry:carpenter/kit_sword'})
+    event.remove({id: 'forestry:hoe_kit'})
+    event.remove({id: 'forestry:carpenter/kit_hoe'})
 
     // Scoop
     event.remove({id: 'forestry:scoop'})
@@ -490,5 +506,24 @@ ServerEvents.recipes(event => {
             S: '#forge:sheets/bronze',
             G: '#forge:gears/bronze'
         }
+    )
+
+    // Fertilizer
+    event.remove({id: 'forestry:fertilizer_ash'})
+    event.remove({id: 'forestry:fertilizer_apatite'})
+    event.shapeless(
+        Item.of('forestry:fertilizer_compound', 4),
+        [
+            '#forge:dusts/ash',
+            '#forge:dusts/ash',
+            '#forge:dusts/apatite'
+        ]
+    )
+    event.shapeless(
+        Item.of('forestry:fertilizer_compound', 2),
+        [
+            '#forge:sand',
+            '#forge:dusts/apatite'
+        ]
     )
 })

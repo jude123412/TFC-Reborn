@@ -916,7 +916,7 @@ global.metals = {
         double_sheet: null,
         anvil: null,
 
-        nugget: null,
+        nugget: 'forestry:tin_nugget',
         plate: 'kubejs:metal/plate/tin',
         gear: 'kubejs:metal/gear/tin',
         gear_half: 'kubejs:metal/gear/half/tin',
