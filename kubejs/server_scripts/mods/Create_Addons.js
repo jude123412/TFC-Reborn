@@ -246,10 +246,21 @@ ServerEvents.recipes(event => {
     )
 
     // Helve Hammer
-    event.replaceInput(
-        {id: 'vintage:mechanical_crafting/helve_hammer'},
-        'minecraft:iron_block',
-        '#forge:double_ingots/wrought_iron'
+    event.remove({id: 'vintage:mechanical_crafting/helve_hammer'})
+    event.shaped(
+        Item.of('vintage:helve_hammer'), 
+        [
+            ' SS',
+            'HLC',
+            '  M'
+        ],
+        {
+            S: 'vintage:iron_spring',
+            H: 'tfc:metal/hammer_head/wrought_iron',
+            L: '#minecraft:logs',
+            C: 'create:andesite_casing',
+            M: 'create:shaft'
+        }
     )
 
     // Lathe
