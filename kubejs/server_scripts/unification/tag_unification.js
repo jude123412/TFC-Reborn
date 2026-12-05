@@ -211,7 +211,7 @@ ServerEvents.tags('item', event => {
     // TFC Makes Light Gray Dye
     event.add('tfc:makes_light_gray_dye', '#botania:petals/light_gray')
 
-        // TFC Makes Gray Dye
+    // TFC Makes Gray Dye
     event.add('tfc:makes_gray_dye', '#botania:petals/gray')
 
     // TFC Makes Black Dye
@@ -335,6 +335,9 @@ ServerEvents.tags('item', event => {
     // Forestry Mining Backpack
     event.add('forestry:backpack/allow/miner', '#tfc:small_ore_pieces')
     event.add('forestry:backpack/allow/miner', '#tfc:ore_pieces')
+
+    // Forestry Comb
+    event.add('forestry:combs', new RegExp('^mobees:bee_comb.*'))
 
     // Remove these to stop them showing up
     // in railcraft loot tables
