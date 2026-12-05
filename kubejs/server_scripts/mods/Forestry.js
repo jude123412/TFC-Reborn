@@ -526,4 +526,35 @@ ServerEvents.recipes(event => {
             '#forge:dusts/apatite'
         ]
     )
+
+    // Bee House
+    event.remove({id: 'forestry:bee_house'})
+    event.shaped(
+        Item.of('forestry:bee_house'),
+        [
+            'LLL',
+            'CCC',
+            'LLL'
+        ],
+        {
+            L: '#tfc:lumber',
+            C: '#forestry:combs'
+        }
+    )
+
+    // Apiary
+    event.remove({id: 'forestry:apiary'})
+    event.shaped(
+        Item.of('forestry:apiary'),
+        [
+            'LLL',
+            'FBF',
+            'LLL'
+        ],
+        {
+            L: '#tfc:lumber',
+            F: 'forestry:frame_untreated',
+            B: 'forestry:bee_house'
+        }
+    )
 })
