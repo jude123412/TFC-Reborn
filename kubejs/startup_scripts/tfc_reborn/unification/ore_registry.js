@@ -9,7 +9,7 @@ StartupEvents.registry('item', event => {
 			event.create(o.ore_powder)
 				.texture(o.ore_powder.replace(':', ':item/'))
 				.tag('forge:dusts')
-				.tag(`forge:dusts/${ore}`)
+				.tag(`forge:dusts/${o.ore_powder.replace('kubejs:powder/', '')}`)
 				.tag(`tfc:powders`)
 		})
 
