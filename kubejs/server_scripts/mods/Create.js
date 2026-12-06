@@ -276,8 +276,8 @@ ServerEvents.recipes(event => {
     )
 
     // Shaft
-    event.remove({output: 'create:shaft'})
-    create.cutting(Item.of('create:shaft', 4), 'create:andesite_alloy').processingTime(200)
+    event.remove({id: 'create:crafting/kinetics/shaft'})
+    event.remove({id: 'create:cutting/andesite_alloy'})
     tfc.anvil(
         TFC.itemStackProvider.of('create:shaft').copyHeat().withCount(4),
         'create:andesite_alloy',
@@ -287,6 +287,16 @@ ServerEvents.recipes(event => {
             'upset_last'
         ]
     ).tier(2)
+    event.custom({
+        type: 'createaddition:rolling',
+        input: {
+            tag: 'forge:ingots/andesite_alloy'
+        },
+        result: {
+            item: 'create:shaft',
+            count: 6
+        }
+    })
     event.custom({
         type: 'railcraft:rolling',
         key: {
@@ -306,7 +316,8 @@ ServerEvents.recipes(event => {
     })
 
     // Cogwheel
-    event.remove({output: 'create:cogwheel'})
+    event.remove({id: 'create:crafting/kinetics/cogwheel'})
+    event.remove({id: 'create:deploying/cogwheel'})
     event.shaped(
         Item.of('create:cogwheel', 4),
         [
@@ -321,7 +332,9 @@ ServerEvents.recipes(event => {
     )
 
     // Large Cogwheel
-    event.remove({output: 'create:large_cogwheel'})
+    event.remove({id: 'create:crafting/kinetics/large_cogwheel_from_little'})
+    event.remove({id: 'create:crafting/kinetics/large_cogwheel'})
+    event.remove({id: 'create:deploying/large_cogwheel'})
     event.shaped(
         Item.of('create:large_cogwheel', 4),
         [
@@ -1041,4 +1054,19 @@ ServerEvents.recipes(event => {
         ],
         "apply_forging_bonus": false
     })
+
+    // Engineers Goggles
+    event.remove({id: 'create:crafting/kinetics/goggles'})
+    event.shaped(
+        Item.of('create:goggles'),
+        [
+            ' S ',
+            'LGL'
+        ],
+        {
+            S: '#forge:string',
+            L: 'tfc:lens',
+            G: '#forge:rods/brass'
+        }
+    )
 })
