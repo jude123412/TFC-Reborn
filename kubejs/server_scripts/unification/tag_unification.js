@@ -91,6 +91,14 @@ ServerEvents.tags('item', event => {
     event.add('tfc:foods/berries', 'tfc:food/strawberry')
     event.add('tfc:foods/berries', 'tfc:food/wintergreen_berry')
 
+    // Cereals
+    event.add('tfc:foods/cereals', 'tfc:food/barley')
+    event.add('tfc:foods/cereals', 'tfc:food/maize')
+    event.add('tfc:foods/cereals', 'tfc:food/oat')
+    event.add('tfc:foods/cereals', 'tfc:food/rye')
+    event.add('tfc:foods/cereals', 'tfc:food/rice')
+    event.add('tfc:foods/cereals', 'tfc:food/wheat')
+
     // Low Quality Cloth
     event.add('tfc:low_quality_cloth', 'tfc:burlap_cloth')
     event.add('tfc:low_quality_cloth', 'immersiveengineering:hemp_fabric')
@@ -337,10 +345,20 @@ ServerEvents.tags('item', event => {
     event.add('forestry:backpack/allow/miner', '#tfc:ore_pieces')
 
     // Forestry Digging Backpack
-    event.add('forestry:backpack/allow/digger', new RegExp(/tfc:rock\/(mossy_)?loose\/.*$/))
+    event.add('forestry:backpack/allow/digger', new RegExp(/tfc:rock\/(mossy_)?loose\/.*/))
     event.add('forestry:backpack/allow/digger', new RegExp(/kubejs:sandstone\/loose\/.*/))
     event.add('forestry:backpack/allow/digger', 'beneath:crackrack_rock')
     event.add('forestry:backpack/allow/digger', 'beneath:nether_pebble')
+
+    // Forestry Foresting Backpack
+    event.add('forestry:backpack/allow/forester', '#tfc:foods/fruits')
+    event.add('forestry:backpack/allow/forester', '#tfc:foods/cereals')
+    event.add('forestry:backpack/allow/forester', '#tfc:foods/vegetables')
+    event.add('forestry:backpack/allow/forester', 'tfc:pumpkin')
+    event.add('forestry:backpack/allow/forester', 'tfc:melon')
+
+    // Forestry Hunting Backpack
+    event.add('forestry:backpack/allow/hunter', '#tfc:foods/meats')
 
     // Forestry Comb
     event.add('forestry:combs', new RegExp(/mobees:bee_comb.*/))
