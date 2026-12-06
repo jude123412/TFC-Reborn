@@ -864,6 +864,24 @@ ServerEvents.recipes(event => {
             })
 
             event.custom({
+                type: 'railcraft:rolling',
+                key: {
+                    A: {
+                        item: m.ingot
+                    }
+                },
+                pattern: [
+                    'A  ',
+                    ' A ',
+                    '  A'
+                ],
+                result: {
+                    count: 6,
+                    item: m.rod
+                }
+            })
+
+            event.custom({
                 type: 'tfc:anvil',
                 input: {
                     item: m.ingot
