@@ -168,6 +168,9 @@ JEIEvents.hideItems(event => {
     event.hide('steampowered:alternator')
     event.hide('forestry:raw_tin')
     event.hide('forestry:raw_tin_block')
+    event.hide('firmalife:beeswax')
+    event.hide('firmalife:beehive_frame')
+    event.hide('firmalife:beehive')
 
     // Hidden Buckets
     event.hide('buildcraftenergy:oil/hot_bucket')

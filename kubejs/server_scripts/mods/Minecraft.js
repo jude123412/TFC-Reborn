@@ -188,6 +188,7 @@ ServerEvents.recipes(event => {
     event.remove({id: 'minecraft:pink_dye_from_pink_petals'})
     event.remove({id: 'minecraft:pink_dye_from_peony'})
     event.remove({id: 'minecraft:pink_dye_from_pink_tulip'})
+    event.remove({id: 'minecraft:sugar_from_honey_bottle'})
 
     // Elytra
     tfc.welding(
@@ -941,5 +942,14 @@ ServerEvents.recipes(event => {
         'minecraft:pink_dye',
         1,
         2
+    )
+
+    // Honey Bottle
+    event.shapeless(
+        Item.of('minecraft:honey_bottle'), 
+        [
+            'minecraft:glass_bottle',
+            'firmalife:raw_honey'
+        ]
     )
 })

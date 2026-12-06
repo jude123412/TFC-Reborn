@@ -50,6 +50,10 @@ ServerEvents.recipes(event => {
     event.remove({id: 'forestry:carpenter/kit_sword'})
     event.remove({id: 'forestry:hoe_kit'})
     event.remove({id: 'forestry:carpenter/kit_hoe'})
+    event.remove({id: 'forestry:beeswax_candles'})
+    event.remove({id: 'forestry:torch_from_wax'})
+    event.remove({id: 'forestry:bottled_honey_drops'})
+    event.remove({id: 'forestry:honey_drop_block'})
 
     // Scoop
     event.remove({id: 'forestry:scoop'})
