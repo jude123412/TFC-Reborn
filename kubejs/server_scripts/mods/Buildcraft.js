@@ -258,7 +258,7 @@ ServerEvents.recipes(event => {
             W: '#forge:smooth_stone',
             C: 'kubejs:engine_core',
             G: 'buildcraftcore:gears/gear_stone',
-            B: 'buildcraftrobotics:redstone_board'
+            B: 'buildcraftsilicon:redstone_chipset/red'
         }
     )
 

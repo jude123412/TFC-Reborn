@@ -216,7 +216,7 @@ ServerEvents.recipes(event => {
             W: '#forge:plates/copper',
             C: 'kubejs:engine_core',
             G: 'kubejs:metal/gear/copper',
-            B: 'buildcraftrobotics:redstone_board'
+            B: 'buildcraftsilicon:redstone_chipset/red'
         }
     )
 
@@ -233,7 +233,7 @@ ServerEvents.recipes(event => {
             W: '#forge:plates/bronze',
             C: 'kubejs:engine_core',
             G: 'kubejs:metal/gear/bronze',
-            B: 'buildcraftrobotics:redstone_board'
+            B: 'buildcraftsilicon:redstone_chipset/red'
         }
     )
 
@@ -268,7 +268,7 @@ ServerEvents.recipes(event => {
             W: '#forge:plates/wrought_iron',
             C: 'kubejs:engine_core',
             G: 'kubejs:metal/gear/wrought_iron',
-            B: 'buildcraftrobotics:redstone_board'
+            B: 'buildcraftsilicon:redstone_chipset/red'
         }
     )
 
@@ -285,7 +285,7 @@ ServerEvents.recipes(event => {
             W: '#forge:plates/tin',
             C: 'kubejs:engine_core',
             G: 'kubejs:metal/gear/tin',
-            B: 'buildcraftrobotics:redstone_board'
+            B: 'buildcraftsilicon:redstone_chipset/red'
         }
     )
 
