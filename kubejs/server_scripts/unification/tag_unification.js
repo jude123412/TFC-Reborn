@@ -336,8 +336,14 @@ ServerEvents.tags('item', event => {
     event.add('forestry:backpack/allow/miner', '#tfc:small_ore_pieces')
     event.add('forestry:backpack/allow/miner', '#tfc:ore_pieces')
 
+    // Forestry Digging Backpack
+    event.add('forestry:backpack/allow/digger', new RegExp(/tfc:rock\/(mossy_)?loose\/.*$/))
+    event.add('forestry:backpack/allow/digger', new RegExp(/kubejs:sandstone\/loose\/.*/))
+    event.add('forestry:backpack/allow/digger', 'beneath:crackrack_rock')
+    event.add('forestry:backpack/allow/digger', 'beneath:nether_pebble')
+
     // Forestry Comb
-    event.add('forestry:combs', new RegExp('^mobees:bee_comb.*'))
+    event.add('forestry:combs', new RegExp(/mobees:bee_comb.*/))
 
     // Remove these to stop them showing up
     // in railcraft loot tables
