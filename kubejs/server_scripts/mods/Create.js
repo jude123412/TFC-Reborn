@@ -1029,7 +1029,7 @@ ServerEvents.recipes(event => {
         hammerBlows: 5,
         ingredients: [
             {
-                    item: 'tfc:unrefined_paper'
+                item: 'tfc:unrefined_paper'
             }
         ],
         results: [
