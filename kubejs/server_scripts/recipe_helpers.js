@@ -151,6 +151,18 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
         },
         secondaries: ieSecondaries
     })
+
+    // Mekanism
+    event.custom({
+        type: 'mekanism:crushing',
+        input: {
+            ingredient: ingredient
+        },
+        output: {
+            item: output,
+            count: outputCount
+        }
+    })
 }
 
 /**

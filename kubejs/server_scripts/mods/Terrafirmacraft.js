@@ -120,48 +120,13 @@ ServerEvents.recipes(event => {
 
 
     // Coke Powder
-    tfc.quern(Item.of('tfc:powder/coke', 4), '#forge:coal_coke')
-    create.milling(Item.of('tfc:powder/coke', 4), InputItem.of('#forge:coal_coke'))
-    create.crushing(Item.of('tfc:powder/coke', 4), InputItem.of('#forge:coal_coke'))
-    event.custom({
-        type: 'immersiveengineering:crusher',
-        energy: 3000,
-        input: {
-            tag: 'forge:coal_coke'
-        },
-        result: {
-            item: 'tfc:powder/coke',
-            count: 4
-        },
-        secondaries: []
-    })
-    event.custom({
-        type: 'railcraft:crusher',
-        ingredient: {
-            tag: 'forge:coal_coke'
-        },
-        outputs: [
-            {
-                probability: 1.0,
-                count: 4,
-                result: {
-                    item: 'tfc:powder/coke',
-                }
-            }
-        ]
-    })
-    event.custom({
-        type: 'mekanism:crushing',
-        input:{
-            ingredient: {
-                tag: 'forge:coal_coke' 
-            }
-        },
-        output: {
-            item: 'tfc:powder/coke',
-            count: 4
-        }
-    })
+    global.simpleCrushingRecipe(
+        event, 
+        '#forge:coal_coke', 
+        'tfc:powder/coke', 
+        1, 
+        4
+    )
 
     // Fireclay
     event.remove({id: 'tfc:crafting/fire_clay'})
@@ -1018,5 +983,15 @@ ServerEvents.recipes(event => {
         [
             'tfc:crafting/alabaster_brick'
         ]
+    )
+
+    // Charcoal Powder
+    event.remove({id: 'firmalife:stomping/charcoal'})
+    global.simpleCrushingRecipe(
+        event, 
+        '#forge:charcoal', 
+        'tfc:powder/charcoal', 
+        1, 
+        4
     )
 })
