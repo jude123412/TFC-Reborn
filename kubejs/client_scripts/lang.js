@@ -173,8 +173,7 @@ ClientEvents.lang('en_us', event => {
     event.add('item.kubejs.powder.ender', 'Ender Pearl Powder')
     event.add('item.kubejs.powder.concentrated_blasting_mixture', 'Concentrated Blasting Mixture')
     event.add('item.kubejs.powder.nitrated_blasting_mixture', 'Nitrated Blasting Powder')
-    event.add('item.kubejs.powder.coal', 'Coal Powder')
-    event.add('item.kubejs.powder.apatite', 'Apatite Powder')
+
 
     // Misc Items
     event.add('item.kubejs.coal_coke', 'Coal Coke')
@@ -182,8 +181,6 @@ ClientEvents.lang('en_us', event => {
     event.add('item.kubejs.elytra.left_wing', 'Left Elytra Wing')
     event.add('item.kubejs.elytra.right_wing', 'Right Elytra Wing')
     event.add('item.kubejs.refactory_clay', 'Refactory Clay')
-    event.add('item.kubejs.unfired_refactory_brick', 'Unfired Refactory Brick')
-    event.add('item.kubejs.refactory_brick', 'Refactory Brick')
     event.add('item.kubejs.quicklime', 'Quicklime')
     event.add('item.kubejs.engine_core', 'Engine Core')
     event.add('item.kubejs.wooden_board', 'Wooden Board')
@@ -195,8 +192,15 @@ ClientEvents.lang('en_us', event => {
     event.add('item.kubejs.unfinished_engine_core', 'Unfinished Engine Core')
     event.add('item.kubejs.pipette_tube', 'Pipette Tube')
 
+    // Ceramics
+    event.add('item.kubejs.ceramic.unfired_refactory_brick', 'Unfired Refactory Brick')
+    event.add('item.kubejs.ceramic.refactory_brick', 'Refactory Brick')
+
     // Ore Powders
     event.add('item.kubejs.powder.chromite', 'Chromite Powder')
+    event.add('item.kubejs.powder.coal', 'Coal Powder')
+    event.add('item.kubejs.powder.apatite', 'Apatite Powder')
+    event.add('item.kubejs.powder.gypsum', 'Gypsum Powder')
 
     // Ore Pellets
     event.add('item.kubejs.pellet.chromite', 'Chromite Pellet')
@@ -318,6 +322,9 @@ ClientEvents.lang('en_us', event => {
 
     // Non-Graded ores
     event.add('item.kubejs.ore.apatite', 'Apatite')
+
+    // Metal Press Molds
+    event.add('item.kubejs.mold_brick', 'Metal Press Mold: Brick')
     
     // Metal Buckets
     event.add('item.kubejs.metal.andesite_alloy_bucket', 'Andesite Alloy Bucket')
@@ -527,6 +534,7 @@ ClientEvents.lang('en_us', event => {
     event.add('tfc.recipe.barrel.minecraft.pipe_sealant', 'Pipe Sealant')
     event.add('tfc.recipe.barrel.minecraft.nitrate_solution', 'Nitrate Solution')
     event.add('tfc.recipe.barrel.minecraft.nitrated_blasting_bixture', 'Nitrated Blasting Mixture')
+    event.add('tfc.recipe.barrel.minecraft.raw_alabaster', 'Raw Alabaster')
 
     // Knapping Recipe Names
     event.add('tfc.jei.refactory_clay_knapping', 'Refactory Clay Knapping Recipe')

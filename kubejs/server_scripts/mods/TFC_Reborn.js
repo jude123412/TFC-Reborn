@@ -13,7 +13,7 @@ TFCEvents.data(event => {
     event.itemHeat('kubejs:elytra/right_wing', 8.332, 910, 1200)
 
     // Unfired Refactory Brick
-    event.itemHeat('kubejs:unfired_refactory_brick', 0.8, null, null)
+    event.itemHeat('kubejs:ceramic/unfired_refactory_brick', 0.8, null, null)
 
     // Unfired Ceramic Insulator
     event.itemHeat('kubejs:insulator/unfired_ceramic', 2.332, null, null)
@@ -227,26 +227,24 @@ ServerEvents.recipes(event => {
             'XXXXX'
         ],
         result: {
-            item: 'kubejs:unfired_refactory_brick',
+            item: 'kubejs:ceramic/unfired_refactory_brick',
             count: 3
         }
     })
-    event.shapeless(
-        Item.of('kubejs:unfired_refactory_brick'),
-        [
-            '#artisanal:brick_molds',
-            '2x kubejs:refactory_clay'
-        ]
-    ).damageIngredient('#artisanal:brick_molds')
+    global.simpleBrickRecipe(
+        event,
+        'kubejs:refactory_clay',
+        'kubejs:ceramic/unfired_refactory_brick'
+    )
 
     // Refactory Brick
     event.custom({
         type: 'tfc:heating',
         ingredient: {
-            item: 'kubejs:unfired_refactory_brick'
+            item: 'kubejs:ceramic/unfired_refactory_brick'
         },
         result_item: {
-            item: 'kubejs:refactory_brick'
+            item: 'kubejs:ceramic/refactory_brick'
         },
         temperature: 1399
     })
@@ -1050,6 +1048,26 @@ ServerEvents.recipes(event => {
         },
         result: {
             item: 'kubejs:pipette_tube'
+        }
+    })
+
+    // Metal Press Mold: Brick
+    event.custom({
+        type: 'immersiveengineering:blueprint',
+        inputs: [
+            {
+                count: 3,
+                base_ingredient: {
+                    tag: 'forge:plates/steel'
+                }
+            },
+            {
+                item: 'immersiveengineering:wirecutter'
+            }
+        ],
+        category: 'molds',
+        result: {
+            item: 'kubejs:mold_brick'
         }
     })
 })

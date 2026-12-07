@@ -47,15 +47,15 @@ StartupEvents.registry('item', event => {
         .tag('forge:refactory_clay')
 
     // Unfired Refactory Brick
-    event.create('kubejs:unfired_refactory_brick')
-        .texture('kubejs:item/unfired_refactory_brick')
-        .translationKey('kubejs:item/unfired_refactory_brick')
+    event.create('kubejs:ceramic/unfired_refactory_brick')
+        .texture('kubejs:item/ceramic/unfired_refactory_brick')
+        .translationKey('kubejs:item/ceramic/unfired_refactory_brick')
         .tag('tfc:refactory_clay_recycle_1')
 
     // Refactory Brick
-    event.create('kubejs:refactory_brick')
-        .texture('kubejs:item/refactory_brick')
-        .translationKey('kubejs:item/refactory_brick')
+    event.create('kubejs:ceramic/refactory_brick')
+        .texture('kubejs:item/ceramic/refactory_brick')
+        .translationKey('kubejs:item/ceramic/refactory_brick')
 
     // Quicklime
     event.create('kubejs:quicklime')
@@ -296,4 +296,10 @@ StartupEvents.registry('item', event => {
     event.create('kubejs:pipette_tube')
         .texture('kubejs:item/pipette_tube')
         .translationKey('kubejs:item/pipette_tube')
+
+    // IE Metal Press Mold: Brick
+    event.create('kubejs:mold_brick')
+        .texture('kubejs:item/metal_press/mold_brick')
+        .translationKey('kubejs:item/mold_brick')
+        .tag('tfc_ie_addon:molds')
 })

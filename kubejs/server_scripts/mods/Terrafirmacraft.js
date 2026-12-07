@@ -967,12 +967,55 @@ ServerEvents.recipes(event => {
         time: 100
     })
 
-    // Unfired Fire Brick
-    event.shapeless(
-        Item.of('tfc:ceramic/unfired_fire_brick'),
+    // Unfired Brick
+    global.simpleBrickRecipe(
+        event,
+        'minecraft:clay_ball',
+        'tfc:ceramic/unfired_brick',
         [
-            '#artisanal:brick_molds',
-            '2x tfc:fire_clay'
+            'artisanal:crafting/ceramic/unfired_brick'
         ]
-    ).damageIngredient('#artisanal:brick_molds')
+    )
+
+    // Unfired Fire Brick
+    global.simpleBrickRecipe(
+        event,
+        'tfc:fire_clay',
+        'tfc:ceramic/unfired_fire_brick',
+        [
+            'kubejs:kjs/tfc_ceramic_unfired_fire_brick'
+        ]
+    )
+
+    // Raw Alabaster
+    event.remove({id: 'tfc:barrel/raw_alabaster'})
+    event.custom({
+        type: 'tfc:barrel_sealed',
+        input_item: {
+            ingredient: {
+                tag: 'forge:dusts/gypsum',
+                count: 4
+            }
+        },
+        input_fluid: {
+            ingredient: {
+                fluid: 'tfc:limewater'
+            },
+            amount: 100
+        },
+        output_item: {
+            item: 'tfc:alabaster/raw'
+        },
+        duration: 1000
+    }).id('raw_alabaster')
+
+    // Alabaster Brick
+    global.simpleBrickRecipe(
+        event,
+        'kubejs:powder/gypsum',
+        'tfc:alabaster_brick',
+        [
+            'tfc:crafting/alabaster_brick'
+        ]
+    )
 })

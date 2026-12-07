@@ -516,7 +516,7 @@ global.ores = {
         rich_ore_piece: null,
         gem_ore_piece: 'tfc:ore/gypsum',
 
-        ore_powder: '',
+        ore_powder: 'kubejs:powder/gypsum',
         ore_refined_powder: null,
         ore_roasted_powder: null,
         ore_pellet: null,
@@ -528,7 +528,7 @@ global.ores = {
         ore_slurry: null,
         ore_metal: null,
 
-        ore_gem_primary_output_count: null, 
+        ore_gem_primary_output_count: 4, 
         ore_secondary_powder: null,
         ore_sand: null
     },

@@ -6,6 +6,7 @@ TFCEvents.data(event => {
     // Spectacles
     event.itemHeat('forestry:naturalist_helmet', 2.857 * 2.5, 570, 760)
 })
+
 ServerEvents.recipes(event => {
     const tfc = event.recipes.tfc
 
@@ -563,34 +564,34 @@ ServerEvents.recipes(event => {
     )
 
     // Ash Brick
-    event.remove({id: 'forestry:carpenter/ash_brick'})
-    event.shapeless(
-        Item.of('forestry:brick_ash'),
+    global.simpleBrickRecipe(
+        event,
+        '#forge:dusts/ash',
+        'forestry:brick_ash',
         [
-            '#artisanal:brick_molds',
-            '2x #forge:dusts/ash'
+            'forestry:carpenter/ash_brick'
         ]
-    ).damageIngredient('#artisanal:brick_molds')
+    )
 
     // Wax Brick
-    event.remove({id: 'forestry:wax_bricks_ash'})
-    event.remove({id: 'forestry:wax_bricks_sawdust'})
-    event.shapeless(
-        Item.of('forestry:brick_wax'),
+    global.simpleBrickRecipe(
+        event,
+        'forestry:beeswax',
+        'forestry:brick_wax',
         [
-            '#artisanal:brick_molds',
-            '2x forestry:beeswax'
+            'forestry:wax_bricks_ash',
+            'forestry:wax_bricks_sawdust'
         ]
-    ).damageIngredient('#artisanal:brick_molds')
+    )
 
     // Refactory Wax Brick
-    event.remove({id: 'forestry:refractory_wax_bricks_sawdust'})
-    event.remove({id: 'forestry:refractory_wax_bricks_ash'})
-    event.shapeless(
-        Item.of('forestry:brick_refractory_wax'),
+    global.simpleBrickRecipe(
+        event,
+        'forestry:refractory_wax',
+        'forestry:brick_refractory_wax',
         [
-            '#artisanal:brick_molds',
-            '2x forestry:refractory_wax'
+            'forestry:refractory_wax_bricks_ash',
+            'forestry:refractory_wax_bricks_sawdust'
         ]
-    ).damageIngredient('#artisanal:brick_molds')
+    )
 })

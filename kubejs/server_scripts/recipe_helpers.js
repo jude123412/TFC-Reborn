@@ -152,3 +152,75 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
         secondaries: ieSecondaries
     })
 }
+
+/**
+ * Creates standard brick crafting recipes.
+ *
+ * Removes conflicting recipes, then creates:
+ * - A TFC shapeless recipe using a reusable brick mold.
+ * - An IE Metal Press recipe for automation.
+ *
+ * Supports both item IDs and tags as inputs.
+ *
+ * Example:
+ * global.simpleBrickRecipe(
+ *     event,
+ *     'forestry:refractory_wax',
+ *     'forestry:brick_refractory_wax',
+ *     [
+ *         'forestry:refractory_wax_bricks_ash',
+ *         'forestry:refractory_wax_bricks_sawdust'
+ *     ]
+ * )
+ *
+ * @param {Internal.RecipesEventJS} event Recipe event.
+ * @param {string} input Item ID or tag (prefixed with '#').
+ * @param {string} output Output brick item.
+ * @param {string[]} toRemove Recipe IDs to remove before generating recipes.
+ */
+global.simpleBrickRecipe = function(event, input, output, toRemove) {
+
+    // First Recipe Removal
+    if (toRemove) {
+        for (let recipe of toRemove) {
+            event.remove({id: recipe})
+        }
+    }
+
+    let ingredient = input.startsWith('#') ? {
+        tag: input.substring(1)
+    } : {
+        item: input
+    }
+
+    // Crafting Table Recipe
+    event.custom({
+        type: 'tfc:damage_inputs_shapeless_crafting',
+        recipe: {
+            type: 'minecraft:crafting_shapeless',
+            ingredients: [
+                {
+                    tag: 'artisanal:brick_molds'
+                },
+                ingredient,
+                ingredient
+            ],
+            result: {
+                item: output
+            }
+        }
+    })
+
+    // Immersive Engineering Metal Press Recipe
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 6400,
+        input: {
+            'base_ingredient': ingredient,
+        },
+        mold: 'kubejs:mold_brick',
+        result: {
+            item: output,
+        }
+    })
+}
