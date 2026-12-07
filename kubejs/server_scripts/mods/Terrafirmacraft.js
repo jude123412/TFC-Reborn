@@ -966,4 +966,13 @@ ServerEvents.recipes(event => {
         secondaries: [],
         time: 100
     })
+
+    // Unfired Fire Brick
+    event.shapeless(
+        Item.of('tfc:ceramic/unfired_fire_brick'),
+        [
+            '#artisanal:brick_molds',
+            '2x tfc:fire_clay'
+        ]
+    ).damageIngredient('#artisanal:brick_molds')
 })

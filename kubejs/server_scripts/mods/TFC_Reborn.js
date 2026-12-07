@@ -231,6 +231,13 @@ ServerEvents.recipes(event => {
             count: 3
         }
     })
+    event.shapeless(
+        Item.of('kubejs:unfired_refactory_brick'),
+        [
+            '#artisanal:brick_molds',
+            '2x kubejs:refactory_clay'
+        ]
+    ).damageIngredient('#artisanal:brick_molds')
 
     // Refactory Brick
     event.custom({

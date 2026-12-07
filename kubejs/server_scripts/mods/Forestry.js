@@ -561,4 +561,36 @@ ServerEvents.recipes(event => {
             B: 'forestry:bee_house'
         }
     )
+
+    // Ash Brick
+    event.remove({id: 'forestry:carpenter/ash_brick'})
+    event.shapeless(
+        Item.of('forestry:brick_ash'),
+        [
+            '#artisanal:brick_molds',
+            '2x #forge:dusts/ash'
+        ]
+    ).damageIngredient('#artisanal:brick_molds')
+
+    // Wax Brick
+    event.remove({id: 'forestry:wax_bricks_ash'})
+    event.remove({id: 'forestry:wax_bricks_sawdust'})
+    event.shapeless(
+        Item.of('forestry:brick_wax'),
+        [
+            '#artisanal:brick_molds',
+            '2x forestry:beeswax'
+        ]
+    ).damageIngredient('#artisanal:brick_molds')
+
+    // Refactory Wax Brick
+    event.remove({id: 'forestry:refractory_wax_bricks_sawdust'})
+    event.remove({id: 'forestry:refractory_wax_bricks_ash'})
+    event.shapeless(
+        Item.of('forestry:brick_refractory_wax'),
+        [
+            '#artisanal:brick_molds',
+            '2x forestry:refractory_wax'
+        ]
+    ).damageIngredient('#artisanal:brick_molds')
 })
