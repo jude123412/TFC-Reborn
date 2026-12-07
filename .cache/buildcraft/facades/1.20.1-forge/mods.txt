@@ -113,6 +113,7 @@ mekanism=10.4.16
 mekanismadditions=10.4.16
 mekanismgenerators=10.4.16
 mekanismtools=10.4.16
+mekmm=1.2.1
 mezz_config=0.7.1
 minecraft=1.20.1
 mininggadgets=1.15.6
