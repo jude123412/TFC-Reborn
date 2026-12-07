@@ -155,6 +155,7 @@ ServerEvents.tags('item', event => {
     event.add('tfc:usable_on_tool_rack', 'mekanism:meka_tool')
     event.add('tfc:usable_on_tool_rack', 'mekanism:configurator')
     event.add('tfc:usable_on_tool_rack', 'minecraft:trident')
+    event.add('tfc:usable_on_tool_rack', '#create:sandpaper')
 
     // TFC Moss
     event.add('tfc:moss', 'tfc:plant/moss')
