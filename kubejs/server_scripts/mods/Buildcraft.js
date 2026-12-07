@@ -801,622 +801,543 @@ ServerEvents.recipes(event => {
     // Cobblestone Structure Pipe
     event.remove({id: 'buildcrafttransport:structure'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            4,
-            1,
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/cobblestone'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'ACA',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/cobblestone'
+                },
+                C: {
+                    tag: 'forge:cobblestone'
+                }
             },
-            {
-                tag: 'forge:cobblestone'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:structure',
-            count: 8
+            result: {
+                item: 'buildcrafttransport:structure',
+                count: 8
+            },
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:structure', 4),
-        [
-            'GFG',
-            'FGF',
-            'GFG'
-        ],
-        {
-            G: '#forge:cobblestone',
-            F: 'kubejs:pipe_frame/cobblestone'
-        }
-    )
 
     // Wooden Pipe
     event.remove({id: 'buildcrafttransport:wood_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            4,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/wood'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'A A',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/wood'
+                }
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:wood_item',
-            count: 8
+            result: {
+                item: 'buildcrafttransport:wood_item',
+                count: 8
+            },
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:wood_item', 4),
-        [
-            'GFG',
-            'FGF',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/wood'
-        }
-    )
 
     // Cobblestone Pipe
     event.remove({id: 'buildcrafttransport:cobblestone_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            4,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/cobblestone'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'A A',
+                ' A '
+            ],
+            key: {
+                A: { item: 'kubejs:pipe_frame/cobblestone' }
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:cobblestone_item',
-            count: 8
+            result: {
+                item: 'buildcrafttransport:cobblestone_item',
+                count: 8
+            },
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:cobblestone_item', 4),
-        [
-            'GFG',
-            'FGF',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/cobblestone'
-        }
-    )
 
     // Stone Pipe
     event.remove({id: 'buildcrafttransport:stone_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            4,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/stone'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'A A',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/stone'
+                }
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:stone_item',
-            count: 8
+            result: {
+                item: 'buildcrafttransport:stone_item',
+                count: 8
+            },
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:stone_item', 4),
-        [
-            'GFG',
-            'FGF',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/stone'
-        }
-    )
 
     // Quartz Pipe
     event.remove({id: 'buildcrafttransport:quartz_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            4,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/quartz'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'A A',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/quartz'
+                }
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:quartz_item',
-            count: 8
+            result: {
+                item: 'buildcrafttransport:quartz_item',
+                count: 8
+            },
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:quartz_item', 4),
-        [
-            'GFG',
-            'FGF',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/quartz'
-        }
-    )
 
     // Iron Pipe
     event.remove({id: 'buildcrafttransport:iron_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            4,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/iron'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'A A',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/iron'
+                }
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:iron_item',
-            count: 8
+            result: {
+                item: 'buildcrafttransport:iron_item',
+                count: 8
+            },
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:iron_item', 4),
-        [
-            'GFG',
-            'FGF',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/iron'
-        }
-    )
 
     // Gold Pipe
     event.remove({id: 'buildcrafttransport:gold_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            4,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/gold'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'A A',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/gold'
+                }
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:gold_item',
-            count: 8
+            result: {
+                item: 'buildcrafttransport:gold_item',
+                count: 8
+            },
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:gold_item', 4),
-        [
-            'GFG',
-            'FGF',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/gold'
-        }
-    )
 
     // Clay Pipe
     event.remove({id: 'buildcrafttransport:clay_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            4,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/clay'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'A A',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/clay'
+                }
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:clay_item',
-            count: 8
+            result: {
+                item: 'buildcrafttransport:clay_item',
+                count: 8
+            },
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:clay_item', 4),
-        [
-            'GFG',
-            'FGF',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/clay'
-        }
-    )
 
     // Sandstone Pipe
     event.remove({id: 'buildcrafttransport:sandstone_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            4,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/sandstone'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'A A',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/sandstone'
+                }
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:sandstone_item',
-            count: 8
+            result: {
+                item: 'buildcrafttransport:sandstone_item',
+                count: 8
+            },
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:sandstone_item', 4),
-        [
-            'GFG',
-            'FGF',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/sandstone'
-        }
-    )
 
     // Void Pipe
     event.remove({id: 'buildcrafttransport:void_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            2,
-            2,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/obsidian'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'B B',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/obsidian'
+                },
+                B: {
+                    item: 'kubejs:pipe_frame/cobblestone'
+                }
             },
-            {
-                item: 'kubejs:pipe_frame/cobblestone'
+            result: {
+                item: 'buildcrafttransport:void_item',
+                count: 8
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:void_item',
-            count: 8
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:void_item', 4),
-        [
-            'GFG',
-            'PGP',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/obsidian',
-            P: 'kubejs:pipe_frame/cobblestone'  
-        }
-    )
 
     // Obsidian Pipe
     event.remove({id: 'buildcrafttransport:obsidian_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            4,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/obsidian'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'A A',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/obsidian'
+                }
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:obsidian_item',
-            count: 8
+            result: {
+                item: 'buildcrafttransport:obsidian_item',
+                count: 8
+            },
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:obsidian_item', 4),
-        [
-            'GFG',
-            'FGF',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/obsidian'
-        }
-    )
 
     // Diamond Pipe
     event.remove({id: 'buildcrafttransport:diamond_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            4,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/diamond'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'A A',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/diamond'
+                }
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:diamond_item',
-            count: 8
+            result: {
+                item: 'buildcrafttransport:diamond_item',
+                count: 8
+            },
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:diamond_item', 4),
-        [
-            'GFG',
-            'FGF',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/diamond'
-        }
-    )
 
     // Wooden Diamond Pipe
     event.remove({id: 'buildcrafttransport:diamond_wood_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            2,
-            2,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/diamond'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'B B',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/diamond'
+                },
+                B: {
+                    item: 'kubejs:pipe_frame/wood'
+                }
             },
-            {
-                item: 'kubejs:pipe_frame/wood'
+            result: {
+                item: 'buildcrafttransport:diamond_wood_item',
+                count: 8
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:diamond_wood_item',
-            count: 8
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:diamond_wood_item', 4),
-        [
-            'GFG',
-            'PGP',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/diamond',
-            P: 'kubejs:pipe_frame/wood'  
-        }
-    )
 
     // Lazuli Pipe
     event.remove({id: 'buildcrafttransport:lapis_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            4,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/lapis'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'A A',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/lapis'
+                }
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:lapis_item',
-            count: 8
+            result: {
+                item: 'buildcrafttransport:lapis_item',
+                count: 8
+            },
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:lapis_item', 4),
-        [
-            'GFG',
-            'FGF',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/lapis'
-        }
-    )
 
     // Daizuli Pipe
     event.remove({id: 'buildcrafttransport:daizuli_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            2,
-            2,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/diamond'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'B B',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/diamond'
+                },
+                B: {
+                    item: 'kubejs:pipe_frame/lapis'
+                }
             },
-            {
-                item: 'kubejs:pipe_frame/lapis'
+            result: {
+                item: 'buildcrafttransport:daizuli_item',
+                count: 8
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:daizuli_item',
-            count: 8
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:daizuli_item', 4),
-        [
-            'GFG',
-            'PGP',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/diamond',
-            P: 'kubejs:pipe_frame/lapis'  
-        }
-    )
 
     // Emzuli Pipe
     event.remove({id: 'buildcrafttransport:emzuli_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            2,
-            2,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/emerald'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'B B',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/emerald'
+                },
+                B: {
+                    item: 'kubejs:pipe_frame/lapis'
+                }
             },
-            {
-                item: 'kubejs:pipe_frame/lapis'
+            result: {
+                item: 'buildcrafttransport:emzuli_item',
+                count: 8
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:emzuli_item',
-            count: 8
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:emzuli_item', 4),
-        [
-            'GFG',
-            'PGP',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/emerald',
-            P: 'kubejs:pipe_frame/lapis'  
-        }
-    )
 
     // Stripes Pipe
     event.remove({id: 'buildcrafttransport:stripes_item'})
     event.custom({
-        type: 'buildcraftsilicon:assembly',
-        MJ: global.mj(1000),
-        ingredient_counts: [
-            2,
-            2,
-            1
-        ],
-        ingredients: [
-            {
-                item: 'kubejs:pipe_frame/gold'
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'B B',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/gold'
+                },
+                B: {
+                    item: 'kubejs:pipe_frame/cobblestone'
+                }
             },
-            {
-                item: 'kubejs:pipe_frame/cobblestone'
+            result: {
+                item: 'buildcrafttransport:stripes_item',
+                count: 8
             },
-            {
-                tag: 'forge:glass/colorless'
-            }
-        ],
-        result: {
-            item: 'buildcrafttransport:stripes_item',
-            count: 8
+            show_notification: true
         }
     })
-    event.shaped(
-        Item.of('buildcrafttransport:stripes_item', 4),
-        [
-            'GFG',
-            'PGP',
-            'GFG'
-        ],
-        {
-            G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/gold',
-            P: 'kubejs:pipe_frame/cobblestone'  
+
+    // Apiarist's Pipe
+    event.remove({id: 'buildcraftcompat:pipe_item_propolis'})
+    event.custom({
+        type: 'forestry:fabricator',
+        molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            pattern: [
+                ' A ',
+                'ABA',
+                ' A '
+            ],
+            key: {
+                A: {
+                    item: 'kubejs:pipe_frame/diamond'
+                },
+                B: {
+                    tag: 'forestry:propolis'
+                }
+            },
+            result: {
+                item: 'buildcraftcompat:pipe_item_propolis',
+                count: 8
+            },
+            show_notification: true
         }
-    )
+    })
 
     // Power Adaptor
     event.replaceInput(
