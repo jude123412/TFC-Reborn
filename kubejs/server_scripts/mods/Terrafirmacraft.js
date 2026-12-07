@@ -217,7 +217,7 @@ ServerEvents.recipes(event => {
             {
                 item: 'tfc:metal/ingot/wrought_iron'
             }
-        ],
+        ]
     })
     event.custom({
         type: 'immersiveengineering:blast_furnace',
@@ -411,10 +411,11 @@ ServerEvents.recipes(event => {
         "apply_forging_bonus": false
     })
     event.custom({
-        type: 'create:pressing',
+        type: 'vintage:hammering',
+        hammerBlows: 5,
         ingredients: [
             {
-                item: 'create:pulp'
+                    item: 'create:pulp'
             }
         ],
         results: [

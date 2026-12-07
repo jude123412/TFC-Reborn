@@ -1025,11 +1025,11 @@ ServerEvents.recipes(event => {
     // Cardboard
     event.remove({id: 'create:pressing/cardboard'})
     event.custom({
-        type: 'create:pressing',
+        type: 'vintage:hammering',
+        hammerBlows: 5,
         ingredients: [
             {
-                item: 'tfc:unrefined_paper',
-                count: 2
+                    item: 'tfc:unrefined_paper'
             }
         ],
         results: [
@@ -1049,7 +1049,7 @@ ServerEvents.recipes(event => {
         tier: 0,
         rules: [
             'hit_any',
-            'bend_second_last',
+            'hit_any',
             'hit_any'
         ],
         "apply_forging_bonus": false
