@@ -1,0 +1,341 @@
+; BuildCraft Community Edition robot balance
+; Edit values and restart Minecraft/the server to apply.
+
+[meta]
+schema_version = 1
+
+[robot.general]
+; Energy lost per point of incoming damage before equipment modifiers.
+; Default: 26.0; range: 0.0 - 10000.0
+damage_mj_per_hit_point = 26.0
+; Multiplier for energy damage when protected by non-armor equipment.
+; Default: 0.7; range: 0.0 - 10.0
+unarmored_equipment_damage_multiplier = 0.7
+; Base melee damage before equipped weapon bonuses.
+; Default: 2.0; range: 0.0 - 1000.0
+base_attack_damage = 2.0
+; Maximum robot battery capacity in MJ. Reducing it may discard excess stored energy.
+; Default: 1000; range: 25.0 - 1000000.0
+battery_capacity_mj = 1000
+; Fraction of battery reserved for returning to a charger. Actual return estimates may require more.
+; Default: 0.2; range: 0.01 - 0.9
+recharge_reserve_fraction = 0.2
+; Stop the recharge AI this many MJ below full capacity, limited to 5% of the battery.
+; Default: 5; range: 0.0 - 10000.0
+recharge_completion_margin_mj = 5
+; Maximum MJ requested and accepted from a docking station per power transfer.
+; Default: 20.0; range: 0.01 - 10000.0
+max_charge_mj_per_tick = 20.0
+; Base flight speed before the individual board movement speed multiplier.
+; Default: 0.15; range: 0.01 - 1.0
+movement_blocks_per_tick = 0.15
+; Additional fixed energy reserve in MJ for the return trip.
+; Default: 20; range: 0.0 - 10000.0
+return_reserve_mj = 20
+; Maximum liquid cargo per robot in millibuckets. Excess fluid already stored may be drained but no more can be inserted.
+; Default: 4000; range: 1000.0 - 1000000.0
+fluid_capacity_mb = 4000
+; Number of transfer inventory slots. Empty robot inventories before decreasing this value.
+; Default: 4; range: 1.0 - 16.0
+cargo_slots = 4
+; Maximum items per robot cargo slot, also limited by the item stack size.
+; Default: 64; range: 1.0 - 64.0
+cargo_stack_limit = 64
+; Duration of an ordinary sleep cycle in ticks.
+; Default: 600; range: 1.0 - 72000.0
+sleep_ticks = 600
+; Ticks between energy charges while sleeping above the recharge reserve.
+; Default: 10; range: 1.0 - 1200.0
+sleep_energy_interval_ticks = 10
+; Delay before retrying an unsuccessful recharge attempt.
+; Default: 120; range: 1.0 - 72000.0
+recharge_retry_ticks = 120
+; Default search radius in blocks for unmarked block targets.
+; Default: 96; range: 8.0 - 256.0
+block_search_range = 96
+; Fraction of battery charge given to a previously empty robot when its board is integrated.
+; Default: 0.2; range: 0.0 - 1.0
+initial_charge_fraction = 0.2
+
+[robot.picker]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+; Maximum item pickup search radius in blocks.
+; Default: 250.0; range: 8.0 - 256.0
+search_range_blocks = 250.0
+[robot.carrier]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+[robot.fluid_carrier]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+[robot.lumberjack]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+[robot.harvester]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+[robot.miner]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+[robot.planter]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+; Maximum seeds fetched and equipped as a batch.
+; Default: 32; range: 1.0 - 64.0
+seed_batch_size = 32
+[robot.farmer]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+[robot.leave_cutter]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+[robot.butcher]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+; Maximum search radius for this board's entity targets, in blocks.
+; Default: 250.0; range: 8.0 - 256.0
+search_range_blocks = 250.0
+[robot.shovelman]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+[robot.pump]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+[robot.delivery]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+[robot.knight]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+; Maximum search radius for this board's entity targets, in blocks.
+; Default: 250.0; range: 8.0 - 256.0
+search_range_blocks = 250.0
+[robot.bomber]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+; Maximum search radius for valid bombing targets.
+; Default: 100; range: 8.0 - 256.0
+search_range_blocks = 100
+; Height above the selected target used by the bomber.
+; Default: 20; range: 2.0 - 128.0
+flying_height_blocks = 20
+; Fuse duration of TNT placed by the bomber, in ticks.
+; Default: 37; range: 1.0 - 1200.0
+tnt_fuse_ticks = 37
+[robot.stripes]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+
+[robot.builder]
+movement_speed_multiplier = 1.0
+energy_cost_multiplier = 1.0
+; Minimum energy to place a blueprint block using a Builder robot.
+; Default: 0.08; range: 0.0 - 10000.0
+placement_min_mj = 0.08
+; Placement energy per block of distance from the Builder machine.
+; Default: 0.1; range: 0.0 - 1000.0
+placement_mj_per_block = 0.1
+; Minimum energy to excavate a blueprint block.
+; Default: 0.16; range: 0.0 - 10000.0
+breaking_min_mj = 0.16
+; Multiplier for the additional hardness-based excavation cost.
+; Default: 1.0; range: 0.0 - 100.0
+breaking_energy_multiplier = 1.0
+; Maximum additional excavation energy per blueprint block.
+; Default: 100.0; range: 0.0 - 100000.0
+breaking_max_extra_mj = 100.0
+; Maximum number of material items requested for one native construction batch.
+; Default: 128; range: 1.0 - 1024.0
+max_carried_items = 128
+; Maximum squared distance to a Builder machine supplying construction jobs (blocks squared).
+; Default: 12288; range: 64.0 - 65536.0
+source_range_squared = 12288
+; Delay before retrying a failed or unavailable construction job.
+; Default: 40; range: 1.0 - 1200.0
+retry_delay_ticks = 40
+
+[robot.actions]
+; Base energy cost of movement in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.03; range: 0.0 - 1000.0
+movement_mj_per_tick = 0.03
+; Base energy cost of attack in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.16; range: 0.0 - 1000.0
+attack_mj_per_tick = 0.16
+; Base energy cost of break block in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.08; range: 0.0 - 1000.0
+break_block_mj_per_tick = 0.08
+; Base energy cost of pickup in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.15; range: 0.0 - 1000.0
+pickup_mj_per_tick = 0.15
+; Base energy cost of fish in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.02; range: 0.0 - 1000.0
+fish_mj_per_tick = 0.02
+; Base energy cost of station command in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.01; range: 0.0 - 1000.0
+station_command_mj_per_tick = 0.01
+; Base energy cost of station search in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.01; range: 0.0 - 1000.0
+station_search_mj_per_tick = 0.01
+; Base energy cost of block search in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.02; range: 0.0 - 1000.0
+block_search_mj_per_tick = 0.02
+; Base energy cost of entity search in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.02; range: 0.0 - 1000.0
+entity_search_mj_per_tick = 0.02
+; Base energy cost of harvest beehive in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.08; range: 0.0 - 1000.0
+harvest_beehive_mj_per_tick = 0.08
+; Base energy cost of load items in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.08; range: 0.0 - 1000.0
+load_items_mj_per_tick = 0.08
+; Base energy cost of unload items in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.1; range: 0.0 - 1000.0
+unload_items_mj_per_tick = 0.1
+; Base energy cost of load fluids in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.08; range: 0.0 - 1000.0
+load_fluids_mj_per_tick = 0.08
+; Base energy cost of unload fluids in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.1; range: 0.0 - 1000.0
+unload_fluids_mj_per_tick = 0.1
+; Base energy cost of pump in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.05; range: 0.0 - 1000.0
+pump_mj_per_tick = 0.05
+; Base energy cost of shear in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.12; range: 0.0 - 1000.0
+shear_mj_per_tick = 0.12
+; Base energy cost of sleep in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.01; range: 0.0 - 1000.0
+sleep_mj_per_tick = 0.01
+; Base energy cost of stripes in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.15; range: 0.0 - 1000.0
+stripes_mj_per_tick = 0.15
+; Base energy cost of use tool in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.08; range: 0.0 - 1000.0
+use_tool_mj_per_tick = 0.08
+; Base energy cost of logic in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.01; range: 0.0 - 1000.0
+logic_mj_per_tick = 0.01
+; Base energy cost of api task in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.01; range: 0.0 - 1000.0
+api_task_mj_per_tick = 0.01
+; Base energy cost of harvest in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.01; range: 0.0 - 1000.0
+harvest_mj_per_tick = 0.01
+; Base energy cost of plant in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.01; range: 0.0 - 1000.0
+plant_mj_per_tick = 0.01
+; Base energy cost of equip in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.01; range: 0.0 - 1000.0
+equip_mj_per_tick = 0.01
+; Base energy cost of deliver in MJ per active AI tick, before the board energy multiplier. Free waiting/recovery phases remain free.
+; Default: 0.01; range: 0.0 - 1000.0
+deliver_mj_per_tick = 0.01
+; Ticks between melee attacks.
+; Default: 12; range: 1.0 - 1200.0
+attack_delay_ticks = 12
+; Ticks of crop harvesting work before the action.
+; Default: 12; range: 1.0 - 1200.0
+harvest_delay_ticks = 12
+; Ticks of planting work before the action.
+; Default: 12; range: 1.0 - 1200.0
+plant_delay_ticks = 12
+; Ticks before harvesting a beehive.
+; Default: 12; range: 1.0 - 1200.0
+beehive_delay_ticks = 12
+; Ticks before shearing a sheep.
+; Default: 12; range: 1.0 - 1200.0
+shear_delay_ticks = 12
+; Ticks before using an item with the Stripes robot.
+; Default: 12; range: 1.0 - 1200.0
+stripes_delay_ticks = 12
+; Ticks before using a tool on a block.
+; Default: 12; range: 1.0 - 1200.0
+tool_delay_ticks = 12
+; Ticks between item equipment transfers.
+; Default: 10; range: 1.0 - 1200.0
+equip_delay_ticks = 10
+; Ticks between item loading operations.
+; Default: 10; range: 1.0 - 1200.0
+load_items_delay_ticks = 10
+; Ticks between item unloading operations.
+; Default: 10; range: 1.0 - 1200.0
+unload_items_delay_ticks = 10
+; Ticks between fluid loading operations.
+; Default: 10; range: 1.0 - 1200.0
+load_fluids_delay_ticks = 10
+; Initial wait before fluid unloading; after this the robot tries every tick.
+; Default: 10; range: 1.0 - 1200.0
+unload_fluids_initial_delay_ticks = 10
+; Ticks the fisher waits before casting its fishing rod.
+; Default: 12; range: 1.0 - 1200.0
+cast_windup_ticks = 12
+; Scales block-breaking progress per tick after tool speed and block hardness.
+; Default: 1.0; range: 0.01 - 100.0
+breaking_speed_multiplier = 1.0
+; Ticks required before extracting a fluid source block.
+; Default: 40; range: 1.0 - 1200.0
+pump_delay_ticks = 40
+; Maximum liquid volume in millibuckets transferred per load cycle.
+; Default: 1000; range: 1.0 - 1000000.0
+fluid_load_mb_per_cycle = 1000
+; Maximum liquid volume in millibuckets transferred per unload tick after the initial delay.
+; Default: 1000; range: 1.0 - 1000000.0
+fluid_unload_mb_per_tick = 1000
+; Maximum melee attack distance, in blocks.
+; Default: 2.0; range: 0.5 - 6.0
+attack_reach_blocks = 2.0
+
+[robot.fisher]
+; Maximum radius for searching for fishable water.
+; Default: 96; range: 8.0 - 256.0
+search_range_blocks = 96
+; Maximum cast distance from the fishing target, in blocks.
+; Default: 7.0; range: 1.0 - 16.0
+cast_range_blocks = 7.0
+; Scales robot travel speed and route energy estimates, not all work actions.
+; Default: 1.0; range: 0.1 - 10.0
+movement_speed_multiplier = 1.0
+; Scales robot work and travel energy costs. 1 = normal; 2 = double.
+; Default: 1.0; range: 0.01 - 100.0
+energy_cost_multiplier = 1.0
+
+[robot.shepherd]
+; Maximum distance to shear a sheep in blocks.
+; Default: 1.5; range: 0.5 - 6.0
+shear_reach_blocks = 1.5
+; Maximum search radius for this board's entity targets, in blocks.
+; Default: 250.0; range: 8.0 - 256.0
+search_range_blocks = 250.0
+; Scales robot travel speed and route energy estimates, not all work actions.
+; Default: 1.0; range: 0.1 - 10.0
+movement_speed_multiplier = 1.0
+; Scales robot work and travel energy costs. 1 = normal; 2 = double.
+; Default: 1.0; range: 0.01 - 100.0
+energy_cost_multiplier = 1.0
+
+[robot.beekeeper]
+; Maximum glass bottles fetched and equipped as a batch.
+; Default: 16; range: 1.0 - 64.0
+bottle_batch_size = 16
+; Scales robot travel speed and route energy estimates, not all work actions.
+; Default: 1.0; range: 0.1 - 10.0
+movement_speed_multiplier = 1.0
+; Scales robot work and travel energy costs. 1 = normal; 2 = double.
+; Default: 1.0; range: 0.01 - 100.0
+energy_cost_multiplier = 1.0
