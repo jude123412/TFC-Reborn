@@ -794,4 +794,204 @@ ServerEvents.recipes(event => {
             item: 'immersiveengineering:slag_glass'
         }
     })
+
+    // Redstone Engineering Block
+    event.remove({id: 'immersiveengineering:crafting/rs_engineering'})
+    event.custom({
+        type: 'forestry:carpenter',
+        box: [],
+        time: 100,
+        liquid: {
+            Amount: 1000,
+            FluidName: 'immersiveengineering:creosote'
+        },
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'equipment',
+            show_notification: true,
+            pattern: [
+                'SRS',
+                'CGC',
+                'SRS'
+            ],
+            key: {
+                S: {
+                    tag: 'forge:sheetmetals/iron'
+                },
+                R: {
+                    tag: 'forge:dusts/redstone'
+                },
+                C: {
+                    item: 'buildcraftsilicon:redstone_chipset/red'
+                },
+                G: {
+                    tag: 'forge:gears/copper'
+                }
+            },
+            result: {
+                item: 'immersiveengineering:rs_engineering',
+                count: 4
+            }
+        }
+    })
+
+    // Light Engineering Block
+    event.remove({id: 'immersiveengineering:crafting/light_engineering'})
+    event.custom({
+        type: 'forestry:carpenter',
+        box: [],
+        time: 100,
+        liquid: {
+            Amount: 2000,
+            FluidName: 'immersiveengineering:creosote'
+        },
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'equipment',
+            show_notification: true,
+            pattern: [
+                'SRS',
+                'CGC',
+                'SRS'
+            ],
+            key: {
+                S: {
+                    tag: 'forge:sheetmetals/iron'
+                },
+                R: {
+                    item: 'immersiveengineering:component_iron'
+                },
+                C: {
+                    item: 'buildcraftsilicon:redstone_chipset/iron'
+                },
+                G: {
+                    tag: 'forge:gears/copper'
+                }
+            },
+            result: {
+                item: 'immersiveengineering:light_engineering',
+                count: 4
+            }
+        }
+    })
+
+    // Generator Block
+    event.remove({id: 'immersiveengineering:crafting/generator'})
+    event.custom({
+        type: 'forestry:carpenter',
+        box: [],
+        time: 100,
+        liquid: {
+            Amount: 1000,
+            FluidName: 'immersiveengineering:redstone_acid'
+        },
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'equipment',
+            show_notification: true,
+            pattern: [
+                'SRS',
+                'CGC',
+                'SRS'
+            ],
+            key: {
+                S: {
+                    tag: 'forge:sheetmetals/steel'
+                },
+                R: {
+                    item: 'immersiveengineering:coil_mv'
+                },
+                C: {
+                    item: 'buildcraftsilicon:redstone_chipset/gold'
+                },
+                G: {
+                    tag: 'forge:gears/copper'
+                }
+            },
+            result: {
+                item: 'immersiveengineering:generator',
+                count: 4
+            }
+        }
+    })
+
+    // Heavy Engineering Block
+    event.remove({id: 'immersiveengineering:crafting/heavy_engineering'})
+    event.custom({
+        type: 'forestry:carpenter',
+        box: [],
+        time: 100,
+        liquid: {
+            Amount: 4000,
+            FluidName: 'immersiveengineering:creosote'
+        },
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'equipment',
+            show_notification: true,
+            pattern: [
+                'SRS',
+                'CGC',
+                'SRS'
+            ],
+            key: {
+                S: {
+                    tag: 'forge:sheetmetals/iron'
+                },
+                R: {
+                    item: 'immersiveengineering:component_steel'
+                },
+                C: {
+                    item: 'buildcraftsilicon:redstone_chipset/diamond'
+                },
+                G: {
+                    tag: 'forge:gears/electrum'
+                }
+            },
+            result: {
+                item: 'immersiveengineering:heavy_engineering',
+                count: 4
+            }
+        }
+    })
+
+    // Radiator Block
+    event.remove({id: 'immersiveengineering:crafting/radiator'})
+    event.custom({
+        type: 'forestry:carpenter',
+        box: [],
+        time: 100,
+        liquid: {
+            Amount: 4000,
+            FluidName: 'minecraft:water'
+        },
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'equipment',
+            show_notification: true,
+            pattern: [
+                'SRS',
+                'CGC',
+                'SRS'
+            ],
+            key: {
+                S: {
+                    tag: 'forge:sheetmetals/steel'
+                },
+                R: {
+                    tag: 'forge:plates/constantan'
+                },
+                C: {
+                    tag: 'forge:rods/rose_gold'
+                },
+                G: {
+                    item: 'create:fluid_tank'
+                }
+            },
+            result: {
+                item: 'immersiveengineering:radiator',
+                count: 4
+            }
+        }
+    })
 })

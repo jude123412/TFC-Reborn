@@ -121,4 +121,46 @@ ServerEvents.recipes(event => {
             }
         ]
     })
+
+    // Technology Engineering Block
+    event.remove({id: 'immersivetechnology:crafting/technology_engineering'})
+    event.custom({
+        type: 'forestry:carpenter',
+        box: {
+            item: 'immersiveengineering:component_electronic'
+        },
+        time: 100,
+        liquid: {
+            Amount: 4000,
+            FluidName: 'immersiveengineering:creosote'
+        },
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'equipment',
+            show_notification: true,
+            pattern: [
+                'SRS',
+                'CGC',
+                'SRS'
+            ],
+            key: {
+                S: {
+                    tag: 'forge:sheetmetals/steel'
+                },
+                R: {
+                    item: 'create:electron_tube'
+                },
+                C: {
+                    item: 'immersiveengineering:component_steel'
+                },
+                G: {
+                    tag: 'forge:gears/electrum'
+                }
+            },
+            result: {
+                item: 'immersivetechnology:technology_engineering',
+                count: 4
+            }
+        }
+    })
 })
