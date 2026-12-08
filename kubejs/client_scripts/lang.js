@@ -36,6 +36,7 @@ ClientEvents.lang('en_us', event => {
     event.add('item.kubejs.metal.gear.brass', 'Brass Gear')
     event.add('item.kubejs.metal.gear.bronze', 'Bronze Gear')
     event.add('item.kubejs.metal.gear.invar', 'Invar Gear')
+    event.add('item.kubejs.metal.gear.electrum', 'Electrum Gear')
 
     // Metal Half Gears
     event.add('item.kubejs.metal.gear.half.copper', 'Copper Gear Half')
@@ -50,6 +51,7 @@ ClientEvents.lang('en_us', event => {
     event.add('item.kubejs.metal.gear.half.brass', 'Brass Gear Half')
     event.add('item.kubejs.metal.gear.half.bronze', 'Bronze Gear Half')
     event.add('item.kubejs.metal.gear.half.invar', 'Invar Gear Half')
+    event.add('item.kubejs.metal.gear.half.electrum', 'Electrum Gear Half')
 
     // Metal Nuggets
     event.add('item.kubejs.metal.nugget.copper', 'Copper Nugget')

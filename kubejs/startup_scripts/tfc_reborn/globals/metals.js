@@ -123,8 +123,8 @@ global.metals = {
 
         nugget: 'immersiveengineering:nugget_electrum',
         plate: 'kubejs:metal/plate/electrum',
-        gear: null,
-        gear_half: null,
+        gear: 'kubejs:metal/gear/electrum',
+        gear_half: 'kubejs:metal/gear/half/electrum',
         wire: 'kubejs:metal/wire/electrum',
         rod: 'kubejs:metal/rod/electrum',
         dust: null,
