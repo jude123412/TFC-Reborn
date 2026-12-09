@@ -270,6 +270,9 @@ ServerEvents.tags('item', event => {
     // TFC Makes Pink Dye
     event.add('tfc:makes_pink_dye', '#botania:petals/pink')
 
+    // TFC Usable in Sandwich
+    event.add('tfc:foods/usable_in_sandwich', '#tfc:foods/fruits')
+
     // Minecreaft Iron
     event.remove('forge:ingots/cast_iron', 'minecraft:iron_ingot')
     event.add('forge:ingots/wrought_iron', 'minecraft:iron_ingot')
