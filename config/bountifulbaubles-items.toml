@@ -69,7 +69,7 @@
 	#奇异手指 (curious_knuckles)
 	enable_curious_knuckles = true
 	#自动火把 (auto_torch)
-	enable_auto_torch = true
+	enable_auto_torch = false
 	#云朵瓶 (bottled_cloud)
 	enable_bottled_cloud = true
 	#永恒珍珠 (endless_pearl)
