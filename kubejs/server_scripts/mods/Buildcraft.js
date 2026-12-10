@@ -842,7 +842,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:wood_item', 4),
+        Item.of('buildcrafttransport:wood_item', 2),
         [
             'GFG',
             'FGF',
@@ -881,7 +881,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:cobblestone_item', 4),
+        Item.of('buildcrafttransport:cobblestone_item', 2),
         [
             'GFG',
             'FGF',
@@ -922,7 +922,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:stone_item', 4),
+        Item.of('buildcrafttransport:stone_item', 2),
         [
             'GFG',
             'FGF',
@@ -963,7 +963,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:quartz_item', 4),
+        Item.of('buildcrafttransport:quartz_item', 2),
         [
             'GFG',
             'FGF',
@@ -1004,7 +1004,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:iron_item', 4),
+        Item.of('buildcrafttransport:iron_item', 2),
         [
             'GFG',
             'FGF',
@@ -1045,7 +1045,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:gold_item', 4),
+        Item.of('buildcrafttransport:gold_item', 2),
         [
             'GFG',
             'FGF',
@@ -1086,7 +1086,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:clay_item', 4),
+        Item.of('buildcrafttransport:clay_item', 2),
         [
             'GFG',
             'FGF',
@@ -1127,7 +1127,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:sandstone_item', 4),
+        Item.of('buildcrafttransport:sandstone_item', 2),
         [
             'GFG',
             'FGF',
@@ -1171,7 +1171,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:void_item', 4),
+        Item.of('buildcrafttransport:void_item', 2),
         [
             'GFG',
             'PGP',
@@ -1213,7 +1213,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:obsidian_item', 4),
+        Item.of('buildcrafttransport:obsidian_item', 2),
         [
             'GFG',
             'FGF',
@@ -1254,7 +1254,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:diamond_item', 4),
+        Item.of('buildcrafttransport:diamond_item', 2),
         [
             'GFG',
             'FGF',
@@ -1298,7 +1298,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:diamond_wood_item', 4),
+        Item.of('buildcrafttransport:diamond_wood_item', 2),
         [
             'GFG',
             'PGP',
@@ -1340,7 +1340,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:lapis_item', 4),
+        Item.of('buildcrafttransport:lapis_item', 2),
         [
             'GFG',
             'FGF',
@@ -1384,7 +1384,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:daizuli_item', 4),
+        Item.of('buildcrafttransport:daizuli_item', 2),
         [
             'GFG',
             'PGP',
@@ -1429,7 +1429,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:emzuli_item', 4),
+        Item.of('buildcrafttransport:emzuli_item', 2),
         [
             'GFG',
             'PGP',
@@ -1474,7 +1474,7 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcrafttransport:stripes_item', 4),
+        Item.of('buildcrafttransport:stripes_item', 2),
         [
             'GFG',
             'PGP',
@@ -1519,11 +1519,9 @@ ServerEvents.recipes(event => {
         }
     })
     event.shaped(
-        Item.of('buildcraftcompat:pipe_item_propolis', 4),
+        Item.of('buildcraftcompat:pipe_item_propolis', 2),
         [
-            'PPP',
-            'PFP',
-            'PPP'
+            'PFP'
         ],
         {
             F: '#forestry:propolis',
