@@ -1074,9 +1074,9 @@ ServerEvents.recipes(event => {
             event.shaped(
                 Item.of(m.block),
                 [
-                    ' S ',
+                    ' SH',
                     'SPS',
-                    ' SH'
+                    ' S '
                 ],
                 {
                     S: m.sheet,
