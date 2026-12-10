@@ -228,11 +228,27 @@ global.simpleBrickRecipe = function(event, input, output, toRemove) {
         type: 'immersiveengineering:metal_press',
         energy: 6400,
         input: {
-            'base_ingredient': ingredient,
+            base_ingredient: ingredient,
         },
         mold: 'kubejs:mold_brick',
         result: {
             item: output,
+        }
+    })
+
+    // Mekanism MM Stamper Recipe
+    event.custom({
+        type: 'mekmm:stamper',
+        input: {
+            ingredient: ingredient
+        },
+        mold: {
+            ingredient: {
+                item: 'kubejs:mold_brick'
+            }
+        },
+        output: {
+            item: output
         }
     })
 }

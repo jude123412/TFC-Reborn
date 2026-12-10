@@ -16,19 +16,19 @@ TFCEvents.data(event => {
             )
         }
 
-        if (m.ingot != null && (m.ingot.startsWith('kubejs:') || !m.ingot.startsWith('terrafirmacraft:') && !m.ingot.startsWith('firmalife:') && !m.ingot.startsWith('rosia:'))) {
+        if (m.ingot && (m.ingot.startsWith('kubejs:') || !m.ingot.startsWith('terrafirmacraft:') && !m.ingot.startsWith('firmalife:') && !m.ingot.startsWith('rosia:'))) {
             event.itemHeat(m.ingot, m.capacity, m.work, m.weld)
         }
 
-        if (m.double_ingot != null && m.double_ingot.startsWith('kubejs:')) {
+        if (m.double_ingot && m.double_ingot.startsWith('kubejs:')) {
             event.itemHeat(m.double_ingot, m.capacity * 2, m.work, m.weld)
         }
 
-        if (m.sheet != null && m.sheet.startsWith('kubejs:')) {
+        if (m.sheet && m.sheet.startsWith('kubejs:')) {
             event.itemHeat(m.sheet, m.capacity * 2, m.work, m.weld)
         }
 
-        if (m.double_sheet != null && m.double_sheet.startsWith('kubejs:')) {
+        if (m.double_sheet && m.double_sheet.startsWith('kubejs:')) {
             event.itemHeat(m.double_sheet, m.capacity * 4, m.work, m.weld)
             event.itemSize(m.double_sheet, 'large', 'heavy')
         }
@@ -40,7 +40,7 @@ TFCEvents.data(event => {
         }
 
         // Gear
-        if (m.gear != null && m.gear_half != null) {
+        if (m.gear && m.gear_half != null) {
             event.itemHeat(m.gear, m.capacity * 4, m.work, m.weld)
             event.itemHeat(m.gear_half, m.capacity * 2, m.work, m.weld)
             event.itemSize(m.gear, 'large', 'heavy')
@@ -54,19 +54,19 @@ TFCEvents.data(event => {
         }
 
         // Rod
-        if (m.rod != null && m.rod.startsWith('kubejs:')) {
+        if (m.rod && m.rod.startsWith('kubejs:')) {
             event.itemHeat(m.rod, m.capacity / 2, m.work, m.weld)
             event.itemSize(m.rod, 'normal', 'light')
         }
 
         // Nugget
-        if (m.nugget != null && (m.nugget.startsWith('kubejs:') ||!m.nugget.startsWith('terrafirmacraft:') && !m.nugget.startsWith('firmalife:') && !m.nugget.startsWith('rosia:'))) {
+        if (m.nugget && (m.nugget.startsWith('kubejs:') ||!m.nugget.startsWith('terrafirmacraft:') && !m.nugget.startsWith('firmalife:') && !m.nugget.startsWith('rosia:'))) {
             event.itemHeat(m.nugget, m.capacity, m.work, m.weld)
             event.itemSize(m.nugget, 'small', 'light')
         }
 
         // Dust
-        if (m.dust != null && m.dust.startsWith('kubejs:')) {
+        if (m.dust && m.dust.startsWith('kubejs:')) {
             event.itemHeat(m.dust, m.capacity, m.work, m.weld)
             event.itemSize(m.dust, 'normal', 'medium')
         }
@@ -99,7 +99,7 @@ TFCEvents.data(event => {
             event.itemHeat(m.sword, m.capacity * 2, m.work, m.weld)
         }
 
-        if (m.helmet != null && m.chestplate != null && m.greaves != null && m.boots != null) {
+        if (m.helmet && m.chestplate && m.greaves && m.boots != null) {
             event.itemHeat(m.helmet, m.capacity * 6, m.work, m.weld)
             event.itemHeat(m.chestplate, m.capacity * 8, m.work, m.weld)
             event.itemHeat(m.greaves, m.capacity * 6, m.work, m.weld)
@@ -130,26 +130,26 @@ TFCEvents.data(event => {
             event.itemHeat(m.sword_blade, m.capacity * 2, m.work, m.weld)
         }
 
-        if (m.unfinished_helmet != null && m.unfinished_chestplate != null && m.unfinished_greaves != null && m.unfinished_boots != null) {
+        if (m.unfinished_helmet && m.unfinished_chestplate && m.unfinished_greaves && m.unfinished_boots != null) {
             event.itemHeat(m.unfinished_helmet, m.capacity * 4, m.work, m.weld)
             event.itemHeat(m.unfinished_chestplate, m.capacity * 4, m.work, m.weld)
             event.itemHeat(m.unfinished_greaves, m.capacity * 4, m.work, m.weld)
             event.itemHeat(m.unfinished_boots, m.capacity * 2, m.work, m.weld)
         }
 
-        if (m.block != null && m.block.startsWith('kubejs:')) {
+        if (m.block && m.block.startsWith('kubejs:')) {
             event.itemHeat(m.block, m.capacity * 3, m.work, m.weld)
         }
 
-        if (m.slab != null && m.slab.startsWith('kubejs:')) {
+        if (m.slab && m.slab.startsWith('kubejs:')) {
             event.itemHeat(m.block, m.capacity * 1.5, m.work, m.weld)
         }
 
-        if (m.stairs != null && m.stairs.startsWith('kubejs:')) {
+        if (m.stairs && m.stairs.startsWith('kubejs:')) {
             event.itemHeat(m.block, m.capacity * 2, m.work, m.weld)
         }
 
-        if (m.anvil != null && m.anvil.startsWith('kubejs:')) {
+        if (m.anvil && m.anvil.startsWith('kubejs:')) {
             event.itemHeat(m.anvil, 40.0, m.work, m.weld)
         }
     }
@@ -276,7 +276,7 @@ ServerEvents.recipes(event => {
                     .resultFluid(Fluid.of(m.fluid, 100))
             }
 
-            if (m.double_ingot != null && m.ingot != null) {
+            if (m.double_ingot && m.ingot != null) {
                 tfc.welding(
                     TFC.itemStackProvider.of(m.double_ingot).copyHeat(),
                     Ingredient.of(m.ingot),
@@ -294,7 +294,7 @@ ServerEvents.recipes(event => {
                     .useDurability(true)
             }
             
-            if (m.pickaxe != null && m.pickaxe_head != null && m.tool_rod != null) {
+            if (m.pickaxe && m.pickaxe_head && m.tool_rod != null) {
                 event.remove({output: m.pickaxe})
 
                 event.shaped(
@@ -314,7 +314,7 @@ ServerEvents.recipes(event => {
                     .useDurability(true)
             }
 
-            if (m.axe != null && m.axe_head != null && m.tool_rod != null) {
+            if (m.axe && m.axe_head && m.tool_rod != null) {
                 event.remove({output: m.axe})
 
                 event.shaped(
@@ -334,7 +334,7 @@ ServerEvents.recipes(event => {
                     .useDurability(true)
             }
 
-            if (m.shovel != null && m.shovel_head != null && m.tool_rod != null) {
+            if (m.shovel && m.shovel_head && m.tool_rod != null) {
                 event.remove({output: m.shovel})
 
                 event.shaped(
@@ -353,7 +353,7 @@ ServerEvents.recipes(event => {
                     .useDurability(true)
             }
 
-            if (m.hoe != null && m.hoe_head != null && m.tool_rod != null) {
+            if (m.hoe && m.hoe_head && m.tool_rod != null) {
                 event.remove({output: m.hoe})
 
                 event.shaped(
@@ -373,7 +373,7 @@ ServerEvents.recipes(event => {
                     .useDurability(true)
             }
 
-            if (m.sword != null && m.sword_blade != null && m.tool_rod != null) {
+            if (m.sword && m.sword_blade && m.tool_rod != null) {
                 event.remove({output: m.sword})
 
                 event.shaped(
@@ -393,7 +393,7 @@ ServerEvents.recipes(event => {
                     .useDurability(true)
             }
 
-            if (m.shears != null && m.knife_blade != null) {
+            if (m.shears && m.knife_blade != null) {
                 event.remove({output: m.shears})
 
                 tfc.welding(
@@ -408,7 +408,7 @@ ServerEvents.recipes(event => {
                     .useDurability(true)
             }
 
-            if (m.helmet != null && m.unfinished_helmet != null && m.sheet != null) {
+            if (m.helmet && m.unfinished_helmet && m.sheet != null) {
                 event.remove({output: m.helmet})
 
                 tfc.welding(
@@ -423,7 +423,7 @@ ServerEvents.recipes(event => {
                     .useDurability(true)
             }
 
-            if (m.chestplate != null && m.unfinished_chestplate != null && m.double_sheet != null) {
+            if (m.chestplate && m.unfinished_chestplate && m.double_sheet != null) {
                 event.remove({output: m.chestplate})
 
                 tfc.welding(
@@ -438,7 +438,7 @@ ServerEvents.recipes(event => {
                     .useDurability(true)
             }
 
-            if (m.greaves != null && m.unfinished_greaves != null && m.sheet != null) {
+            if (m.greaves && m.unfinished_greaves && m.sheet != null) {
                 event.remove({output: m.greaves})
                 tfc.welding(
                     TFC.itemStackProvider.of(m.greaves).copyHeat(),
@@ -452,7 +452,7 @@ ServerEvents.recipes(event => {
                     .useDurability(true)
             }
 
-            if (m.boots != null && m.unfinished_boots != null && m.sheet != null) {
+            if (m.boots && m.unfinished_boots && m.sheet != null) {
                 event.remove({output: m.boots})
 
                 tfc.welding(
@@ -467,7 +467,7 @@ ServerEvents.recipes(event => {
                     .useDurability(true)
             }
 
-            if (m.pickaxe_head != null && m.ingot != null) {
+            if (m.pickaxe_head && m.ingot != null) {
                 tfc.anvil(
                     TFC.itemStackProvider.of(m.pickaxe_head).copyHeat(),
                     m.ingot,
@@ -482,7 +482,7 @@ ServerEvents.recipes(event => {
                     .resultFluid(Fluid.of(m.fluid, 100))
             }
 
-            if (m.axe_head != null && m.ingot != null) {
+            if (m.axe_head && m.ingot != null) {
                 tfc.anvil(
                     TFC.itemStackProvider.of(m.axe_head).copyHeat(),
                     m.ingot,
@@ -497,7 +497,7 @@ ServerEvents.recipes(event => {
                     .resultFluid(Fluid.of(m.fluid, 100))
             }
 
-            if (m.shovel_head != null && m.ingot != null) {
+            if (m.shovel_head && m.ingot != null) {
                tfc.anvil(
                     TFC.itemStackProvider.of(m.shovel_head).copyHeat(),
                     m.ingot,
@@ -511,7 +511,7 @@ ServerEvents.recipes(event => {
                     .resultFluid(Fluid.of(m.fluid, 100))
             }
 
-            if (m.hoe_head != null && m.ingot != null) {
+            if (m.hoe_head && m.ingot != null) {
                 tfc.anvil(
                     TFC.itemStackProvider.of(m.hoe_head).copyHeat(),
                     m.ingot,
@@ -526,7 +526,7 @@ ServerEvents.recipes(event => {
                     .resultFluid(Fluid.of(m.fluid, 100))
             }
 
-            if (m.sword_blade != null && m.double_ingot != null) {
+            if (m.sword_blade && m.double_ingot != null) {
                 tfc.anvil(
                     TFC.itemStackProvider.of(m.sword_blade).copyHeat(),
                     m.double_ingot,
@@ -541,7 +541,7 @@ ServerEvents.recipes(event => {
                     .resultFluid(Fluid.of(m.fluid, 200))
             }
 
-            if (m.knife_blade != null && m.ingot != null) {
+            if (m.knife_blade && m.ingot != null) {
                 tfc.anvil(
                     TFC.itemStackProvider.of(m.knife_blade).copyHeat(),
                     m.ingot,
@@ -556,7 +556,7 @@ ServerEvents.recipes(event => {
                     .resultFluid(Fluid.of(m.fluid, 100))
             }
 
-            if (m.unfinished_helmet != null && m.double_sheet != null) {
+            if (m.unfinished_helmet && m.double_sheet != null) {
                 tfc.anvil(
                     TFC.itemStackProvider.of(m.unfinished_helmet).copyHeat(),
                     m.double_sheet,
@@ -571,7 +571,7 @@ ServerEvents.recipes(event => {
                     .resultFluid(Fluid.of(m.fluid, 400))
             }
 
-            if (m.unfinished_chestplate != null && m.double_sheet != null) {
+            if (m.unfinished_chestplate && m.double_sheet != null) {
                 tfc.anvil(
                     TFC.itemStackProvider.of(m.unfinished_chestplate).copyHeat(),
                     m.double_sheet,
@@ -586,7 +586,7 @@ ServerEvents.recipes(event => {
                     .resultFluid(Fluid.of(m.fluid, 400))
             }
 
-            if (m.unfinished_greaves != null && m.double_sheet != null) {
+            if (m.unfinished_greaves && m.double_sheet != null) {
                 tfc.anvil(
                     TFC.itemStackProvider.of(m.unfinished_greaves).copyHeat(),
                     m.double_sheet,
@@ -601,7 +601,7 @@ ServerEvents.recipes(event => {
                     .resultFluid(Fluid.of(m.fluid, 400))
             }
 
-            if (m.unfinished_boots != null && m.sheet != null) {
+            if (m.unfinished_boots && m.sheet != null) {
                 tfc.anvil(
                     TFC.itemStackProvider.of(m.unfinished_boots).copyHeat(),
                     m.sheet,
@@ -622,7 +622,7 @@ ServerEvents.recipes(event => {
         let m = global.metals[metal]
 
         // Sheets
-        if (m.sheet != null && m.double_ingot != null && m.fluid != null) {
+        if (m.sheet && m.double_ingot && m.fluid != null) {
             event.remove({output: m.sheet})
             
             tfc.anvil(
@@ -676,6 +676,23 @@ ServerEvents.recipes(event => {
                     item: m.sheet
                 }
             })
+
+            event.custom({
+                type: 'mekmm:stamper',
+                input: {
+                    ingredient: {
+                        item: m.double_ingot
+                    }
+                },
+                mold: {
+                    ingredient: {
+                        item: 'tfc_ie_addon:mold_sheet'
+                    }
+                },
+                output: {
+                    item: m.sheet
+                }
+            })
             
             if (m.sheet.startsWith('kubejs:')) {
                 tfc.heating(m.sheet, m.melt)
@@ -684,7 +701,7 @@ ServerEvents.recipes(event => {
         }
         
         // Plates
-        if (m.plate != null && m.ingot != null && m.fluid != null) {
+        if (m.plate && m.ingot && m.fluid != null) {
             tfc.anvil(
                 TFC.itemStackProvider.of(m.plate).copyHeat(),
                 m.ingot,
@@ -738,12 +755,29 @@ ServerEvents.recipes(event => {
                 }
             })
 
+            event.custom({
+                type: 'mekmm:stamper',
+                input: {
+                    ingredient: {
+                        item: m.ingot
+                    }
+                },
+                mold: {
+                    ingredient: {
+                        item: 'immersiveengineering:mold_plate'
+                    }
+                },
+                output: {
+                    item: m.plate
+                }
+            })
+
             tfc.heating(m.plate, m.melt)
                 .resultFluid(Fluid.of(m.fluid, 100))
         }
 
         // Gears
-        if (m.gear != null && m.gear_half != null && m.ingot != null && m.double_ingot != null && m.fluid != null) {
+        if (m.gear && m.gear_half && m.ingot && m.double_ingot && m.fluid != null) {
             event.remove({output: m.gear})
 
             tfc.anvil(
@@ -783,7 +817,7 @@ ServerEvents.recipes(event => {
                 .resultFluid(Fluid.of(m.fluid, 200))
         }
 
-        if(m.wire != null && m.ingot != null && m.fluid != null) {
+        if(m.wire && m.ingot && m.fluid != null) {
             event.custom({
                 type: 'tfc:anvil',
                 input: {
@@ -817,12 +851,61 @@ ServerEvents.recipes(event => {
                 }
             })
 
+            event.custom({
+                type: 'mekmm:rolling_mill',
+                input: {
+                    ingredient: {
+                        item: m.ingot
+                    }
+                },
+                output: {
+                    item: m.wire,
+                    count: 4
+                }
+            })
+
+            event.custom({
+                type: 'mekmm:stamper',
+                input: {
+                    ingredient: {
+                        item: m.ingot
+                    }
+                },
+                mold: {
+                    ingredient: {
+                        item: 'immersiveengineering:mold_wire'
+                    }
+                },
+                output: {
+                    item: m.wire,
+                    count: 4
+                }
+            })
+
             tfc.heating(m.wire, m.melt)
                 .resultFluid(Fluid.of(m.fluid, 25))
         }
 
-        if (m.rod != null && m.ingot != null && m.fluid != null) {
+        if (m.rod && m.ingot && m.fluid != null) {
             event.remove({output: m.rod})
+
+            event.custom({
+                type: 'tfc:anvil',
+                input: {
+                    item: m.ingot
+                },
+                result: {
+                    item: m.rod,
+                    count: 2
+                },
+                tier: m.tier,
+                rules: [
+                    'bend_last',
+                    'draw_second_last',
+                    'draw_third_last'
+                ],
+                "apply_forging_bonus": false
+            })
 
             event.custom({
                 type: 'createaddition:rolling',
@@ -882,21 +965,20 @@ ServerEvents.recipes(event => {
             })
 
             event.custom({
-                type: 'tfc:anvil',
+                type: 'mekmm:stamper',
                 input: {
-                    item: m.ingot
+                    ingredient: {
+                        item: m.ingot
+                    }
                 },
-                result: {
-                    item: m.rod,
-                    count: 2
+                mold: {
+                    ingredient: {
+                        item: 'immersiveengineering:mold_rod'
+                    }
                 },
-                tier: m.tier,
-                rules: [
-                    'bend_last',
-                    'draw_second_last',
-                    'draw_third_last'
-                ],
-                "apply_forging_bonus": false
+                output: {
+                    item: m.rod
+                }
             })
 
             if (m.rod.startsWith('kubejs:')) {
@@ -906,7 +988,7 @@ ServerEvents.recipes(event => {
         }
 
         // Nuggets
-        if (m.nugget != null && m.ingot != null  && m.fluid != null) {
+        if (m.nugget && m.ingot  && m.fluid != null) {
             tfc.heating(m.nugget, m.melt)
                 .resultFluid(Fluid.of(m.fluid, 10))
 
@@ -920,7 +1002,7 @@ ServerEvents.recipes(event => {
         }
 
         // Dusts
-        if (m.dust != null && m.ingot != null && m.fluid != null) {
+        if (m.dust && m.ingot && m.fluid != null) {
             event.custom({
                 type: 'railcraft:crusher',
                 ingredient: {
@@ -965,7 +1047,7 @@ ServerEvents.recipes(event => {
         }
 
         // Double Sheets
-        if (m.double_sheet != null && m.sheet != null && m.fluid != null) {
+        if (m.double_sheet && m.sheet && m.fluid != null) {
             tfc.welding(
                 TFC.itemStackProvider.of(m.double_sheet).copyHeat(),
                 Ingredient.of(m.sheet),
@@ -980,7 +1062,7 @@ ServerEvents.recipes(event => {
         }
 
         // Metal Plated Blocks
-        if (m.block != null && m.sheet != null && m.fluid != null) {
+        if (m.block && m.sheet && m.fluid != null) {
             let blocks = Ingredient.of(`#forge:storage_blocks/${metal}`).itemIds
 
             if (blocks.length > 1) {
@@ -1008,7 +1090,7 @@ ServerEvents.recipes(event => {
         }
 
         // Metal Plated Slabs
-        if (m.slab != null && m.block != null && m.fluid != null) {
+        if (m.slab && m.block && m.fluid != null) {
             event.shaped(
                 Item.of(m.slab, 6),
                 [
@@ -1024,7 +1106,7 @@ ServerEvents.recipes(event => {
         }
 
         // Metal Plated Slabs
-        if (m.stairs != null && m.block != null && m.fluid != null) {
+        if (m.stairs && m.block && m.fluid != null) {
             event.shaped(
                 Item.of(m.stairs, 8),
                 [
@@ -1041,7 +1123,7 @@ ServerEvents.recipes(event => {
                 .resultFluid(Fluid.of(m.fluid, 600))
         }
 
-        if (m.anvil != null && m.double_ingot != null && m.fluid != null) {
+        if (m.anvil && m.double_ingot && m.fluid != null) {
             event.shaped(
                 Item.of(m.anvil),
                 [

@@ -1,0 +1,28 @@
+ServerEvents.recipes(event => {
+
+    // Recipe Removal
+    event.remove({id: 'mekmm:compat/immersiveengineering/rolling_mill/lead_wire'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/rolling_mill/copper_wire'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/rolling_mill/aluminum_wire'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/rolling_mill/steel_wire'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/nickel_plate'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/silver_plate'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/gold_plate'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/constantan_plate'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/copper_plate'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/steel_plate'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/lead_plate'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/uranium_plate'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/aluminum_plate'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/iron_plate'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/electrum_plate'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/steel_stick'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/iron_stick'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/aluminum_stick'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/lead_wire'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/aluminum_wire'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/electrum_wire'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/steel_wire'})
+    event.remove({id: 'mekmm:compat/immersiveengineering/stamper/copper_wire'})
+
+})
