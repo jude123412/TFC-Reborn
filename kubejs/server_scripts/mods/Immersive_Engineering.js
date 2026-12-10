@@ -375,6 +375,17 @@ ServerEvents.recipes(event => {
         },
         time: 1800
     })
+    event.custom({
+        type: 'immersiveengineering:coke_oven',
+        creosote: 250,
+        input: {
+            item: 'tfc:ore/lignite'
+        },
+        result: {
+            item: 'kubejs:coal_coke'
+        },
+        time: 1800
+    })
 
     // Charcoal
     event.remove({id: 'immersiveengineering:cokeoven/charcoal'})
