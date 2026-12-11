@@ -302,4 +302,10 @@ StartupEvents.registry('item', event => {
         .texture('kubejs:item/metal_press/mold_brick')
         .translationKey('kubejs:item/mold_brick')
         .tag('tfc_ie_addon:molds')
+    
+    // IE Metal Press Mold: Brick
+    event.create('kubejs:mold_pipe_frame')
+        .texture('kubejs:item/metal_press/mold_pipe_frame')
+        .translationKey('kubejs:item/mold_pipe_frame')
+        .tag('tfc_ie_addon:molds')
 })

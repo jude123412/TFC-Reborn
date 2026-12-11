@@ -327,6 +327,7 @@ ClientEvents.lang('en_us', event => {
 
     // Metal Press Molds
     event.add('item.kubejs.mold_brick', 'Metal Press Mold: Brick')
+    event.add('item.kubejs.mold_pipe_frame', 'Metal Press Mold: Pipe Frame')
     
     // Metal Buckets
     event.add('item.kubejs.metal.andesite_alloy_bucket', 'Andesite Alloy Bucket')

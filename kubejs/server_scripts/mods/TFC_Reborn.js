@@ -366,6 +366,20 @@ ServerEvents.recipes(event => {
             count: 8
         }
     })
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 1600,
+        input: {
+            'base_ingredient': {
+                tag: 'minecraft:logs'
+            }
+        },
+        mold: 'kubejs:mold_pipe_frame',
+        result: {
+            item: 'kubejs:pipe_frame/wood',
+            count: 8
+        }
+    })
 
     // Cobblestone Pipe Frame
     event.custom({
@@ -382,6 +396,20 @@ ServerEvents.recipes(event => {
         ingredient: {
             tag: 'bsa:rock/loose'
         },
+        result: {
+            item: 'kubejs:pipe_frame/cobblestone',
+            count: 8
+        }
+    })
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 1600,
+        input: {
+            'base_ingredient': {
+                tag: 'bsa:rock/loose'
+            }
+        },
+        mold: 'kubejs:mold_pipe_frame',
         result: {
             item: 'kubejs:pipe_frame/cobblestone',
             count: 8
@@ -420,6 +448,20 @@ ServerEvents.recipes(event => {
             count: 8
         }
     })
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 1600,
+        input: {
+            'base_ingredient': {
+                tag: 'kubejs:knapping/quartz'
+            }
+        },
+        mold: 'kubejs:mold_pipe_frame',
+        result: {
+            item: 'kubejs:pipe_frame/quartz',
+            count: 8
+        }
+    })
 
     // Iron Pipe Frame
     event.custom({
@@ -438,6 +480,20 @@ ServerEvents.recipes(event => {
             'hit_last'
         ],
         "apply_forging_bonus": false
+    })
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 1600,
+        input: {
+            'base_ingredient': {
+                tag: 'forge:double_ingots/wrought_iron'
+            }
+        },
+        mold: 'kubejs:mold_pipe_frame',
+        result: {
+            item: 'kubejs:pipe_frame/iron',
+            count: 8
+        }
     })
     tfc.heating('kubejs:pipe_frame/iron', 1535)
         .resultFluid(Fluid.of('tfc:metal/cast_iron', 25))
@@ -460,6 +516,20 @@ ServerEvents.recipes(event => {
         ],
         "apply_forging_bonus": false
     })
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 1600,
+        input: {
+            'base_ingredient': {
+                tag: 'forge:double_ingots/gold'
+            }
+        },
+        mold: 'kubejs:mold_pipe_frame',
+        result: {
+            item: 'kubejs:pipe_frame/gold',
+            count: 8
+        }
+    })
     tfc.heating('kubejs:pipe_frame/gold', 1060)
         .resultFluid(Fluid.of('tfc:metal/gold', 25))
 
@@ -474,6 +544,20 @@ ServerEvents.recipes(event => {
             'X X X',
             ' X X '
         ],
+        result: {
+            item: 'kubejs:pipe_frame/clay',
+            count: 8
+        }
+    })
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 1600,
+        input: {
+            'base_ingredient': {
+                tag: 'forge:storage_blocks/clay'
+            }
+        },
+        mold: 'kubejs:mold_pipe_frame',
         result: {
             item: 'kubejs:pipe_frame/clay',
             count: 8
@@ -500,6 +584,20 @@ ServerEvents.recipes(event => {
             count: 8
         }
     })
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 1600,
+        input: {
+            'base_ingredient': {
+                tag: 'kubejs:knapping/sandstone'
+            }
+        },
+        mold: 'kubejs:mold_pipe_frame',
+        result: {
+            item: 'kubejs:pipe_frame/sandstone',
+            count: 8
+        }
+    })
 
     // Obsidian Pipe Frame
     event.custom({
@@ -516,6 +614,20 @@ ServerEvents.recipes(event => {
         ingredient: {
             tag: 'bsa:knapping/obsidian'
         },
+        result: {
+            item: 'kubejs:pipe_frame/obsidian',
+            count: 8
+        }
+    })
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 1600,
+        input: {
+            'base_ingredient': {
+                tag: 'bsa:knapping/obsidian'
+            }
+        },
+        mold: 'kubejs:mold_pipe_frame',
         result: {
             item: 'kubejs:pipe_frame/obsidian',
             count: 8
@@ -542,6 +654,20 @@ ServerEvents.recipes(event => {
             count: 8
         }
     })
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 1600,
+        input: {
+            'base_ingredient': {
+                tag: 'bsa:knapping/diamond'
+            }
+        },
+        mold: 'kubejs:mold_pipe_frame',
+        result: {
+            item: 'kubejs:pipe_frame/diamond',
+            count: 8
+        }
+    })
 
     // Lapis Pipe Frame
     event.custom({
@@ -563,6 +689,20 @@ ServerEvents.recipes(event => {
             count: 8
         }
     })
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 1600,
+        input: {
+            'base_ingredient': {
+                tag: 'kubejs:knapping/lapis'
+            }
+        },
+        mold: 'kubejs:mold_pipe_frame',
+        result: {
+            item: 'kubejs:pipe_frame/lapis',
+            count: 8
+        }
+    })
 
     // Emerald Pipe Frame
     event.custom({
@@ -579,6 +719,20 @@ ServerEvents.recipes(event => {
         ingredient: {
             tag: 'bsa:knapping/emerald'
         },
+        result: {
+            item: 'kubejs:pipe_frame/emerald',
+            count: 8
+        }
+    })
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 1600,
+        input: {
+            'base_ingredient': {
+                tag: 'bsa:knapping/emerald'
+            }
+        },
+        mold: 'kubejs:mold_pipe_frame',
         result: {
             item: 'kubejs:pipe_frame/emerald',
             count: 8
@@ -1068,6 +1222,26 @@ ServerEvents.recipes(event => {
         category: 'molds',
         result: {
             item: 'kubejs:mold_brick'
+        }
+    })
+
+    // Metal Press Mold: Pipe Frame
+    event.custom({
+        type: 'immersiveengineering:blueprint',
+        inputs: [
+            {
+                count: 3,
+                base_ingredient: {
+                    tag: 'forge:plates/steel'
+                }
+            },
+            {
+                item: 'immersiveengineering:wirecutter'
+            }
+        ],
+        category: 'molds',
+        result: {
+            item: 'kubejs:mold_pipe_frame'
         }
     })
 })
