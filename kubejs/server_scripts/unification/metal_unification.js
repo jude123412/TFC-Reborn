@@ -676,23 +676,6 @@ ServerEvents.recipes(event => {
                     item: m.sheet
                 }
             })
-
-            event.custom({
-                type: 'mekmm:stamper',
-                input: {
-                    ingredient: {
-                        item: m.double_ingot
-                    }
-                },
-                mold: {
-                    ingredient: {
-                        item: 'tfc_ie_addon:mold_sheet'
-                    }
-                },
-                output: {
-                    item: m.sheet
-                }
-            })
             
             if (m.sheet.startsWith('kubejs:')) {
                 tfc.heating(m.sheet, m.melt)
@@ -750,23 +733,6 @@ ServerEvents.recipes(event => {
                         item: m.ingot
                     }
                 ],
-                output: {
-                    item: m.plate
-                }
-            })
-
-            event.custom({
-                type: 'mekmm:stamper',
-                input: {
-                    ingredient: {
-                        item: m.ingot
-                    }
-                },
-                mold: {
-                    ingredient: {
-                        item: 'immersiveengineering:mold_plate'
-                    }
-                },
                 output: {
                     item: m.plate
                 }
@@ -851,37 +817,6 @@ ServerEvents.recipes(event => {
                 }
             })
 
-            event.custom({
-                type: 'mekmm:rolling_mill',
-                input: {
-                    ingredient: {
-                        item: m.ingot
-                    }
-                },
-                output: {
-                    item: m.wire,
-                    count: 4
-                }
-            })
-
-            event.custom({
-                type: 'mekmm:stamper',
-                input: {
-                    ingredient: {
-                        item: m.ingot
-                    }
-                },
-                mold: {
-                    ingredient: {
-                        item: 'immersiveengineering:mold_wire'
-                    }
-                },
-                output: {
-                    item: m.wire,
-                    count: 4
-                }
-            })
-
             tfc.heating(m.wire, m.melt)
                 .resultFluid(Fluid.of(m.fluid, 25))
         }
@@ -960,23 +895,6 @@ ServerEvents.recipes(event => {
                 ],
                 result: {
                     count: 6,
-                    item: m.rod
-                }
-            })
-
-            event.custom({
-                type: 'mekmm:stamper',
-                input: {
-                    ingredient: {
-                        item: m.ingot
-                    }
-                },
-                mold: {
-                    ingredient: {
-                        item: 'immersiveengineering:mold_rod'
-                    }
-                },
-                output: {
                     item: m.rod
                 }
             })

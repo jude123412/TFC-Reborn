@@ -235,20 +235,4 @@ global.simpleBrickRecipe = function(event, input, output, toRemove) {
             item: output,
         }
     })
-
-    // Mekanism MM Stamper Recipe
-    event.custom({
-        type: 'mekmm:stamper',
-        input: {
-            ingredient: ingredient
-        },
-        mold: {
-            ingredient: {
-                item: 'kubejs:mold_brick'
-            }
-        },
-        output: {
-            item: output
-        }
-    })
 }
