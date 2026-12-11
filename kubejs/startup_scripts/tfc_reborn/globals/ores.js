@@ -557,7 +557,7 @@ global.ores = {
         ore_metal: null,
 
         ore_gem_primary_output_count: 4, 
-        ore_secondary_powder: null,
+        ore_secondary_powder: 'tfc:powder/diamond',
         ore_sand: null
     },
     sulfur: {
