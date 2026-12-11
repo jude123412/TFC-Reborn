@@ -44,7 +44,7 @@ ServerEvents.recipes(event => {
         'forestry:bee_comb_simmering',
         [
             {
-                item: 'forestry:refactory_wax',
+                item: 'forestry:refractory_wax',
                 chance: 1.00
             },
             {
@@ -132,7 +132,7 @@ ServerEvents.recipes(event => {
                 chance: 1.00
             },
             {
-                item: 'forestry:centrifuge/silky_comb',
+                item: 'forestry:propolis_silky',
                 chance: 0.80
             }
         ],
@@ -151,7 +151,7 @@ ServerEvents.recipes(event => {
                 chance: 1.00
             },
             {
-                item: 'forestry:centrifuge/parched_comb',
+                item: 'forestry:honey_drop',
                 chance: 0.90
             }
         ],
@@ -241,6 +241,10 @@ ServerEvents.recipes(event => {
             {
                 item: 'forestry:honey_drop',
                 chance: 0.70
+            },
+            {
+                item: 'tfc:plant/moss',
+                chance: 0.30
             }
         ],
         [
@@ -309,7 +313,7 @@ ServerEvents.recipes(event => {
             },
             {
                 item: 'forestry:amber',
-                chance: 0.90
+                chance: 0.50
             }
         ],
         [
