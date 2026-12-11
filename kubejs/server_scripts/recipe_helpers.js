@@ -236,3 +236,66 @@ global.simpleBrickRecipe = function(event, input, output, toRemove) {
         }
     })
 }
+
+/**
+ * Creates matching Forestry and Vintage centrifuge recipes.
+ *
+ * Removes conflicting recipes, then creates:
+ * - A Forestry centrifuge recipe.
+ * - A Vintage centrifugation recipe.
+ *
+ * Supports both item IDs and tags as inputs.
+ *
+ * Example:
+ * global.simpleCentrifugeRecipe(
+ *  event,
+ *  'forestry:bee_comb_sculken',
+ *  [
+ *      { item: 'forestry:beeswax', chance: 1.00 },
+ *      { item: 'forestry:experience_drop', chance: 0.90 },
+ *      { item: 'minecraft:sculk', chance: 0.30 },
+ *      { item: 'minecraft:sculk_vein', chance: 0.20 }
+ *  ],
+ *  [
+ *      'forestry:centrifuge/sculken_comb'
+ *  ]
+ * )
+ *
+ * @param {Internal.RecipesEventJS} event Recipe event.
+ * @param {string} input Item ID or tag (prefixed with '#').
+ * @param {object[]} outputs Output items with their associated chances.
+ * @param {string[]} toRemove Recipe IDs to remove before generating recipes.
+ */
+global.simpeCentrifugeRecipe = function(event, input, outputs, toRemove) {
+
+    // First Recipe Removal
+    if (toRemove) {
+        for (let recipe of toRemove) {
+            event.remove({id: recipe})
+        }
+    }
+
+    // Separate Tags
+    let ingredient = input.startsWith('#') ? {
+        tag: input.substring(1)
+    } : {
+        item: input
+    }
+
+    // Forestry Centrifuge
+    event.custom({
+        type: 'forestry:centrifuge',
+        input: ingredient,
+        products: outputs,
+        time: 20
+    })
+
+    // Vintage Centrifuge
+    event.custom({
+        type: 'vintage:centrifugation',
+        ingredients: [
+            ingredient
+        ],
+        results: outputs
+    })
+}
