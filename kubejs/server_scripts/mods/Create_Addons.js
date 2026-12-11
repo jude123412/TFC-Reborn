@@ -92,6 +92,8 @@ ServerEvents.recipes(event => {
     event.remove({id: 'steampowered:brass_flywheel'})
     event.remove({id: 'steampowered:furnace_engine'})
     event.remove({id: 'steampowered:alternator'})
+    event.remove({id: 'vintage:centrifugation/honey_comb'})
+    event.remove({id: 'vintage:centrifugation/mud'})
 
     // Recipe Removal by output
     event.remove({output: 'createdieselgenerators:wood_chip'})
