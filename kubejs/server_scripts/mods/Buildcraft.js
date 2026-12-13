@@ -1487,44 +1487,12 @@ ServerEvents.recipes(event => {
 
     // Apiarist's Pipe
     event.remove({id: 'buildcraftcompat:pipe_item_propolis'})
-    event.custom({
-        type: 'forestry:fabricator',
-        molten: {
-            Amount: 500,
-            FluidName: 'forestry:glass'
-        },
-        plan: [],
-        recipe: {
-            type: 'minecraft:crafting_shaped',
-            pattern: [
-                ' A ',
-                'ABA',
-                ' A '
-            ],
-            key: {
-                A: {
-                    item: 'kubejs:pipe_frame/diamond'
-                },
-                B: {
-                    tag: 'forestry:propolis'
-                }
-            },
-            result: {
-                item: 'buildcraftcompat:pipe_item_propolis',
-                count: 8
-            },
-            show_notification: true
-        }
-    })
-    event.shaped(
-        Item.of('buildcraftcompat:pipe_item_propolis', 2),
+    event.shapeless(
+        Item.of('buildcraftcompat:pipe_item_propolis'),
         [
-            'PFP'
-        ],
-        {
-            F: '#forestry:propolis',
-            P: 'buildcrafttransport:diamond_item'
-        }  
+            'buildcrafttransport:diamond_item',
+            '#forestry:propolis'
+        ]
     )
 
     // Wooden Fluid Pipe
