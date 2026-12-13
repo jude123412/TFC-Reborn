@@ -248,6 +248,7 @@ ServerEvents.recipes(event => {
     event.remove({id: 'create:milling/pink_petals'})
     event.remove({id: 'create:milling/pink_tulip'})
     event.remove({id: 'create:milling/peony'})
+    event.remove({id: 'create:milling/saddle'})
 
     // Copper Backtank
     event.replaceInput(

@@ -108,4 +108,5 @@ LootJS.modifiers((event) => {
         .replaceLoot('minecraft:spruce_sapling', 'tfc:wood/sapling/spruce', true)
         .replaceLoot('minecraft:fern', 'tfc:plant/sword_fern', true)
         .replaceLoot('minecraft:large_fern', 'tfc:plant/king_fern', true)
+        .replaceLoot('minecraft:candle', 'tfc:candle', true)
 })

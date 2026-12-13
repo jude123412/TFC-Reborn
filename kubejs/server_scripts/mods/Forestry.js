@@ -55,6 +55,7 @@ ServerEvents.recipes(event => {
     event.remove({id: 'forestry:torch_from_wax'})
     event.remove({id: 'forestry:bottled_honey_drops'})
     event.remove({id: 'forestry:honey_drop_block'})
+    event.remove({id: 'forestry:carpenter/candles'})
 
     // Scoop
     event.remove({id: 'forestry:scoop'})

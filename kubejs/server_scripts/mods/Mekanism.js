@@ -1,5 +1,8 @@
 ServerEvents.recipes(event => {
 
+    // RegEx Recipe Removal
+    event.remove({id: /mekanism:painting\/candle\/.*/})
+
     event.remove({id: 'mekanism:processing/coal/to_dust'})
     event.remove({id: 'mekanism:crystallizing/salt'})
     event.remove({id: 'mekanism:enriching/salt'})

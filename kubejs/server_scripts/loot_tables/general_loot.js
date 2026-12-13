@@ -7,6 +7,10 @@ LootJS.modifiers((event) => {
         .replaceLoot('minecraft:wheat', 'tfc:food/wheat', true)
         .replaceLoot('minecraft:wheat_seeds', 'tfc:seeds/wheat', true)
         .replaceLoot('minecraft:beetroot_seeds', 'tfc:seeds/beet', true)
+        .replaceLoot('minecraft:red_candle', 'tfc:candle/red', true)
+        .replaceLoot('minecraft:green_candle', 'tfc:candle/green', true)
+        .replaceLoot('minecraft:purple_candle', 'tfc:candle/purple', true)
+        .replaceLoot('minecraft:brown_candle', 'tfc:candle/brown', true)
 
     // Matches any loot table that contains 'entities' in its path (vanilla and modded)
     event.addLootTableModifier(/.*:entities\/.*/)
@@ -87,4 +91,9 @@ LootJS.modifiers((event) => {
         .replaceLoot('minecraft:wheat', 'tfc:food/wheat', true)
         .replaceLoot('minecraft:cactus', 'tfc:plant/barrel_cactus', true)
         .replaceLoot('minecraft:dead_bush', 'tfc:plant/barrel_cactus', true)
+        .replaceLoot('minecraft:candle', 'tfc:candle', true)
+        .replaceLoot('minecraft:red_candle', 'tfc:candle/red', true)
+        .replaceLoot('minecraft:green_candle', 'tfc:candle/green', true)
+        .replaceLoot('minecraft:purple_candle', 'tfc:candle/purple', true)
+        .replaceLoot('minecraft:brown_candle', 'tfc:candle/brown', true)
 });

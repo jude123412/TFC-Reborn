@@ -73,6 +73,7 @@ ServerEvents.recipes(event => {
     event.remove({id: 'immersivetechnology:advanced_coke_oven/coke_block'})
     event.remove({id: 'immersivetechnology:advanced_coke_oven/charcoal'})
     event.remove({id: 'immersivetechnology:advanced_coke_oven/coke'})
+    event.remove({id: 'immersivepetroleum:candle'})
 
     // Distilled Water
     event.remove({id: 'immersivetechnology:distiller/water'})
