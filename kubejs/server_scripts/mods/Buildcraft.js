@@ -787,25 +787,14 @@ ServerEvents.recipes(event => {
     event.remove({id: 'buildcraftenergy:residue_to_pipe_sealant'})
     event.remove({id: 'buildcrafttransport:waterproof'})
     event.remove({id: 'buildcrafttransport:residue_to_waterproof'})
-    event.custom({
-        type: 'tfc:barrel_sealed',
-        input_item: {
-            ingredient: {
-                tag: 'forge:dusts/charcoal'
-            }
-        },
-        input_fluid: {
-            ingredient: {
-                tag: 'forge:crude_oil'
-            },
-            amount: 100
-        },
-        output_item: {
-            item: 'buildcrafttransport:waterproof',
-            count: 1
-        },
-        duration: 8000
-    }).id('pipe_sealant')
+    event.shapeless(
+        Item.of('buildcrafttransport:waterproof', 2),
+        [
+            '#forge:slimeballs',
+            '#forge:dusts/lime',
+            '#forge:dusts/wood'
+        ]
+    )
 
     // Cobblestone Structure Pipe
     event.remove({id: 'buildcrafttransport:structure'})

@@ -534,7 +534,6 @@ ClientEvents.lang('en_us', event => {
     event.add('tfc.recipe.barrel.minecraft.treated_wood_lumber', 'Treated Wood Lumber')
     event.add('tfc.recipe.barrel.minecraft.treated_wood_stick', 'Treated Wood Stick')
     event.add('tfc.recipe.barrel.minecraft.redstone_board_etching', 'Redstone Board Etching')
-    event.add('tfc.recipe.barrel.minecraft.pipe_sealant', 'Pipe Sealant')
     event.add('tfc.recipe.barrel.minecraft.nitrate_solution', 'Nitrate Solution')
     event.add('tfc.recipe.barrel.minecraft.nitrated_blasting_bixture', 'Nitrated Blasting Mixture')
     event.add('tfc.recipe.barrel.minecraft.raw_alabaster', 'Raw Alabaster')
