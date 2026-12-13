@@ -1538,6 +1538,127 @@ ServerEvents.recipes(event => {
         }  
     )
 
+    // Wooden Fluid Pipe
+    event.remove({id: 'buildcrafttransport:wood_fluid'})
+    event.shapeless(
+        Item.of('buildcrafttransport:wood_fluid'),
+        [
+            'buildcrafttransport:wood_item',
+            '#forge:ingots/rubber',
+            'buildcrafttransport:waterproof'
+        ]
+    )
+
+    // Cobblestone Fluid Pipe
+    event.remove({id: 'buildcrafttransport:cobblestone_fluid'})
+    event.shapeless(
+        Item.of('buildcrafttransport:cobblestone_fluid'),
+        [
+            'buildcrafttransport:cobblestone_item',
+            '#forge:ingots/rubber',
+            'buildcrafttransport:waterproof'
+        ]
+    )
+
+    // Stone Fluid Pipe
+    event.remove({id: 'buildcrafttransport:stone_fluid'})
+    event.shapeless(
+        Item.of('buildcrafttransport:stone_fluid'),
+        [
+            'buildcrafttransport:stone_item',
+            '#forge:ingots/rubber',
+            'buildcrafttransport:waterproof'
+        ]
+    )
+
+    // Quartz Fluid Pipe
+    event.remove({id: 'buildcrafttransport:quartz_fluid'})
+    event.shapeless(
+        Item.of('buildcrafttransport:quartz_fluid'),
+        [
+            'buildcrafttransport:quartz_item',
+            '#forge:ingots/rubber',
+            'buildcrafttransport:waterproof'
+        ]
+    )
+
+    // Golden Fluid Pipe
+    event.remove({id: 'buildcrafttransport:gold_fluid'})
+    event.shapeless(
+        Item.of('buildcrafttransport:gold_fluid'),
+        [
+            'buildcrafttransport:gold_item',
+            '#forge:ingots/rubber',
+            'buildcrafttransport:waterproof'
+        ]
+    )
+
+    // Iron Fluid Pipe
+    event.remove({id: 'buildcrafttransport:iron_fluid'})
+    event.shapeless(
+        Item.of('buildcrafttransport:iron_fluid'),
+        [
+            'buildcrafttransport:iron_item',
+            '#forge:ingots/rubber',
+            'buildcrafttransport:waterproof'
+        ]
+    )
+
+    // Clay Fluid Pipe
+    event.remove({id: 'buildcrafttransport:clay_fluid'})
+    event.shapeless(
+        Item.of('buildcrafttransport:clay_fluid'),
+        [
+            'buildcrafttransport:clay_item',
+            '#forge:ingots/rubber',
+            'buildcrafttransport:waterproof'
+        ]
+    )
+
+    // Sandstone Fluid Pipe
+    event.remove({id: 'buildcrafttransport:sandstone_fluid'})
+    event.shapeless(
+        Item.of('buildcrafttransport:sandstone_fluid'),
+        [
+            'buildcrafttransport:sandstone_item',
+            '#forge:ingots/rubber',
+            'buildcrafttransport:waterproof'
+        ]
+    )
+
+    // Void Fluid Pipe
+    event.remove({id: 'buildcrafttransport:void_fluid'})
+    event.shapeless(
+        Item.of('buildcrafttransport:void_fluid'),
+        [
+            'buildcrafttransport:void_item',
+            '#forge:ingots/rubber',
+            'buildcrafttransport:waterproof'
+        ]
+    )
+
+    // Diamond Fluid Pipe
+    event.remove({id: 'buildcrafttransport:diamond_fluid'})
+    event.shapeless(
+        Item.of('buildcrafttransport:diamond_fluid'),
+        [
+            'buildcrafttransport:diamond_item',
+            '#forge:ingots/rubber',
+            'buildcrafttransport:waterproof'
+        ]
+    )
+
+    // Wooden Diamond Fluid Pipe
+    event.remove({id: 'buildcrafttransport:diamond_wood_fluid'})
+    event.shapeless(
+        Item.of('buildcrafttransport:diamond_wood_fluid'),
+        [
+            'buildcrafttransport:diamond_wood_fluid',
+            '#forge:ingots/rubber',
+            'buildcrafttransport:waterproof'
+        ]
+    )
+
     // Power Adaptor
     event.replaceInput(
         {id: 'buildcrafttransport:plug_power_adaptor'},
