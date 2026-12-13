@@ -1298,6 +1298,41 @@ ServerEvents.recipes(event => {
             }
         }
     })
+    event.custom({
+        type: 'forestry:fabricator',
+          molten: {
+            Amount: 1000,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'misc',
+            show_notification: true,
+            pattern: [
+                'RNR',
+                'PCP',
+                'RNR'
+            ],
+            key: {
+                R: {
+                    tag: 'forge:rods/copper'
+                },
+                N: {
+                    tag: 'forge:plates/nickel'
+                },
+                P: {
+                    tag: 'forge:sheets/wrought_iron'
+                },
+                C: {
+                    item: 'kubejs:ceramic/ceramic_plate'
+                }
+            },
+            result: {
+                item: 'kubejs:lv_capacitor_bank'
+            }
+        }
+    })
 
     // MV MLCC Capacitor Block
     event.custom({
@@ -1332,6 +1367,41 @@ ServerEvents.recipes(event => {
             }
         }
     })
+    event.custom({
+        type: 'forestry:fabricator',
+          molten: {
+            Amount: 1000,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'misc',
+            show_notification: true,
+            pattern: [
+                'RNR',
+                'PCP',
+                'RNR'
+            ],
+            key: {
+                R: {
+                    tag: 'forge:rods/gold'
+                },
+                N: {
+                    tag: 'forge:plates/nickel'
+                },
+                P: {
+                    tag: 'forge:sheets/steel'
+                },
+                C: {
+                    item: 'kubejs:ceramic/ceramic_plate'
+                }
+            },
+            result: {
+                item: 'kubejs:mv_capacitor_bank'
+            }
+        }
+    })
 
     // HV MLCC Capacitor Block
     event.custom({
@@ -1359,6 +1429,41 @@ ServerEvents.recipes(event => {
                 },
                 S: {
                     item: 'kubejs:mv_capacitor_bank'
+                }
+            },
+            result: {
+                item: 'kubejs:hv_capacitor_bank'
+            }
+        }
+    })
+    event.custom({
+        type: 'forestry:fabricator',
+          molten: {
+            Amount: 1000,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'misc',
+            show_notification: true,
+            pattern: [
+                'RNR',
+                'PCP',
+                'RNR'
+            ],
+            key: {
+                R: {
+                    tag: 'forge:rods/electrum'
+                },
+                N: {
+                    tag: 'forge:plates/nickel'
+                },
+                P: {
+                    tag: 'forge:sheets/black_steel'
+                },
+                C: {
+                    item: 'kubejs:ceramic/ceramic_plate'
                 }
             },
             result: {

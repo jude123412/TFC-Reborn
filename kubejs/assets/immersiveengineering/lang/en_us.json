@@ -1,3 +1,7 @@
 {
-    "item.immersiveengineering.sawblade":"Steel Sawblade"
+    "item.immersiveengineering.sawblade":"Steel Sawblade",
+    "block.immersiveengineering.capacitor_lv":"LV Capacitor",
+    "block.immersiveengineering.capacitor_mv":"MV Capacitor",
+    "block.immersiveengineering.capacitor_hv":"HV Capacitor",
+    "block.immersiveengineering.capacitor_creative":"Creative Capacitor"
 }

@@ -1006,4 +1006,55 @@ ServerEvents.recipes(event => {
             }
         }
     })
+
+    // LV Capacitor
+    event.remove({id: 'immersiveengineering:crafting/capacitor_lv'})
+    event.shaped(
+        Item.of('immersiveengineering:capacitor_lv'),
+        [
+            'TPT',
+            'ICI',
+            'TPT'
+        ],
+        {
+            T: '#forge:treated_wood',
+            P: '#forge:plates/lead',
+            I: '#forge:ingots/any_bronze',
+            C: 'kubejs:lv_capacitor_bank'
+        }
+    )
+
+    // MV Capacitor
+    event.remove({id: 'immersiveengineering:crafting/capacitor_mv'})
+    event.shaped(
+        Item.of('immersiveengineering:capacitor_mv'),
+        [
+            'TPT',
+            'ICI',
+            'TPT'
+        ],
+        {
+            T: '#forge:treated_wood',
+            P: '#forge:plates/gold',
+            I: '#forge:ingots/wrought_iron',
+            C: 'kubejs:mv_capacitor_bank'
+        }
+    )
+
+    // HV Capacitor
+    event.remove({id: 'immersiveengineering:crafting/capacitor_hv'})
+    event.shaped(
+        Item.of('immersiveengineering:capacitor_hv'),
+        [
+            'TPT',
+            'ICI',
+            'TPT'
+        ],
+        {
+            T: '#forge:treated_wood',
+            P: '#forge:plates/electrum',
+            I: '#forge:ingots/steel',
+            C: 'kubejs:hv_capacitor_bank'
+        }
+    )
 })
