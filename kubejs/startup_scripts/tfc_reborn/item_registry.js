@@ -308,4 +308,34 @@ StartupEvents.registry('item', event => {
         .texture('kubejs:item/metal_press/mold_pipe_frame')
         .translationKey('kubejs:item/mold_pipe_frame')
         .tag('tfc_ie_addon:molds')
+    
+    // Unfired Ceramic Plate
+    event.create('kubejs:ceramic/unfired_ceramic_plate')
+        .texture('kubejs:item/ceramic/unfired_ceramic_plate')
+        .translationKey('kubejs:item/ceramic/unfired_ceramic_plate')
+
+    // Ceramic Plate
+    event.create('kubejs:ceramic/ceramic_plate')
+        .texture('kubejs:item/ceramic_plate')
+        .translationKey('kubejs:item/ceramic_plate')
+
+    // Capacitor Block
+    event.create('kubejs:capacitor_block')
+        .texture('kubejs:item/capacitor_block')
+        .translationKey('kubejs:item/capacitor_block')
+
+    // LV Capacitor Bank
+    event.create('kubejs:lv_capacitor_bank')
+        .texture('kubejs:item/lv_capacitor_bank')
+        .translationKey('kubejs:item/lv_capacitor_bank')
+    
+    // MV Capacitor Bank
+    event.create('kubejs:mv_capacitor_bank')
+        .texture('kubejs:item/mv_capacitor_bank')
+        .translationKey('kubejs:item/mv_capacitor_bank')
+    
+    // HV Capacitor Bank
+    event.create('kubejs:hv_capacitor_bank')
+        .texture('kubejs:item/hv_capacitor_bank')
+        .translationKey('kubejs:item/hv_capacitor_bank')
 })

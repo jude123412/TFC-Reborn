@@ -12,11 +12,12 @@ TFCEvents.data(event => {
     // Right Elytra Wing
     event.itemHeat('kubejs:elytra/right_wing', 8.332, 910, 1200)
 
-    // Unfired Refactory Brick
+    // Unfired Refactory Ceramics
     event.itemHeat('kubejs:ceramic/unfired_refactory_brick', 0.8, null, null)
 
-    // Unfired Ceramic Insulator
+    // Unfired Ceramics
     event.itemHeat('kubejs:insulator/unfired_ceramic', 2.332, null, null)
+    event.itemHeat('kubejs:ceramic/unfired_ceramic_plate', 2.332, null, null)
 
     // Pipe Frame
     event.itemHeat('kubejs:pipe_frame/cobblestone', 2.857, null, null)
@@ -1207,6 +1208,162 @@ ServerEvents.recipes(event => {
         category: 'molds',
         result: {
             item: 'kubejs:mold_pipe_frame'
+        }
+    })
+
+    // Unfired Ceramic Plate
+    global.simplePlateRecipe(
+        event,
+        'minecraft:clay_ball',
+        'kubejs:ceramic/unfired_ceramic_plate'
+    )
+
+    // Ceramic Plate
+    event.custom({
+        type: 'tfc:heating',
+        ingredient: {
+            item: 'kubejs:ceramic/unfired_ceramic_plate'
+        },
+        result_item: {
+            item: 'kubejs:ceramic/ceramic_plate'
+        },
+        temperature: 1399
+    })
+
+    // MLCC Capacitor Block
+    event.custom({
+        type: 'forestry:carpenter',
+        box: [],
+        time: 100,
+        liquid: {
+            Amount: 1000,
+            FluidName: 'immersiveengineering:redstone_acid'
+        },
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'equipment',
+            show_notification: true,
+            pattern: [
+                'SPS',
+                'CCC',
+                'SPS'
+            ],
+            key: {
+                S: {
+                    tag: 'forge:rods/zinc'
+                },
+                P: {
+                    tag: 'forge:plates/nickel'
+                },
+                C: {
+                    item: 'kubejs:ceramic/ceramic_plate'
+                }
+            },
+            result: {
+                item: 'kubejs:capacitor_block'
+            }
+        }
+    })
+
+    // LV MLCC Capacitor Block
+    event.custom({
+        type: 'forestry:fabricator',
+          molten: {
+            Amount: 1000,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'misc',
+            show_notification: true,
+            pattern: [
+                'R R',
+                'PSP',
+                'R R'
+            ],
+            key: {
+                R: {
+                    tag: 'forge:rods/copper'
+                },
+                P: {
+                    tag: 'forge:sheets/any_bronze'
+                },
+                S: {
+                    item: 'kubejs:capacitor_block'
+                }
+            },
+            result: {
+                item: 'kubejs:lv_capacitor_bank'
+            }
+        }
+    })
+
+    // MV MLCC Capacitor Block
+    event.custom({
+        type: 'forestry:fabricator',
+          molten: {
+            Amount: 1000,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'misc',
+            show_notification: true,
+            pattern: [
+                'R R',
+                'PSP',
+                'R R'
+            ],
+            key: {
+                R: {
+                    tag: 'forge:rods/gold'
+                },
+                P: {
+                    tag: 'forge:sheets/wrought_iron'
+                },
+                S: {
+                    item: 'kubejs:lv_capacitor_bank'
+                }
+            },
+            result: {
+                item: 'kubejs:mv_capacitor_bank'
+            }
+        }
+    })
+
+    // HV MLCC Capacitor Block
+    event.custom({
+        type: 'forestry:fabricator',
+          molten: {
+            Amount: 1000,
+            FluidName: 'forestry:glass'
+        },
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'misc',
+            show_notification: true,
+            pattern: [
+                'R R',
+                'PSP',
+                'R R'
+            ],
+            key: {
+                R: {
+                    tag: 'forge:rods/electrum'
+                },
+                P: {
+                    tag: 'forge:sheets/steel'
+                },
+                S: {
+                    item: 'kubejs:mv_capacitor_bank'
+                }
+            },
+            result: {
+                item: 'kubejs:hv_capacitor_bank'
+            }
         }
     })
 })

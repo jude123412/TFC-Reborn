@@ -193,10 +193,16 @@ ClientEvents.lang('en_us', event => {
     event.add('item.kubejs.illegal_gun_parts', 'Illegal Gun Parts')
     event.add('item.kubejs.unfinished_engine_core', 'Unfinished Engine Core')
     event.add('item.kubejs.pipette_tube', 'Pipette Tube')
+    event.add('item.kubejs.capacitor_block', 'MLCC Capacitor Block')
+    event.add('item.kubejs.lv_capacitor_bank', 'LV MLCC Capacitor Bank')
+    event.add('item.kubejs.mv_capacitor_bank', 'MV MLCC Capacitor Bank')
+    event.add('item.kubejs.hv_capacitor_bank', 'HV MLCC Capacitor Bank')
 
     // Ceramics
     event.add('item.kubejs.ceramic.unfired_refactory_brick', 'Unfired Refactory Brick')
     event.add('item.kubejs.ceramic.refactory_brick', 'Refactory Brick')
+    event.add('item.kubejs.ceramic.unfired_ceramic_plate', 'Unfired Ceramic Plate')
+    event.add('item.kubejs.ceramic.ceramic_plate', 'Ceramic Plate')
 
     // Ore Powders
     event.add('item.kubejs.powder.chromite', 'Chromite Powder')

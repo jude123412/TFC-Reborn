@@ -299,3 +299,78 @@ global.simpeCentrifugeRecipe = function(event, input, outputs, toRemove) {
         results: outputs
     })
 }
+
+/**
+ * Creates standard plate processing recipes for supported mods.
+ *
+ * Generates matching plate recipes for:
+ * - Create Pressing
+ * - Railcraft Rolling Machine
+ * - Immersive Engineering Metal Press
+ * - Rosia Rolling Machine
+ *
+ * Accepts either an item ID or a tag (prefixed with '#') as input
+ * and automatically converts it into the appropriate ingredient format
+ * for each recipe type.
+ */
+global.simplePlateRecipe = function(event, input, output) {
+
+    // Separate Tags
+    let ingredient = input.startsWith('#') ? {
+        tag: input.substring(1)
+    } : {
+        item: input
+    }
+
+    // Create Pressing
+    event.custom({
+        type: 'create:pressing',
+        ingredients: [
+            ingredient
+        ],
+        results: [
+            {
+                item: output
+            }
+        ]
+    })
+
+    // Railcraft Rolling
+    event.custom({
+        type: 'railcraft:rolling',
+        key: {
+            A: ingredient
+        },
+        pattern: [
+            "AA"
+        ],
+        result: {
+            count: 2,
+            item: output
+        }
+    })
+
+    // IE Metal Press
+    event.custom({
+        type: "immersiveengineering:metal_press",
+        energy: 1600,
+        input: {
+            base_ingredient: ingredient
+        },
+        mold: "immersiveengineering:mold_plate",
+        result: {
+            item: output
+        }
+    })
+
+    // Rosia Rolling Machine
+    event.custom({
+        type: 'rosia:rolling_machine',
+        ingredients:[
+            ingredient
+        ],
+        output: {
+            item: output
+        }
+    })
+}
