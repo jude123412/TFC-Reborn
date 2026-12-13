@@ -294,20 +294,29 @@ ServerEvents.recipes(event => {
 
     // Wooden Gear
     event.remove({id: 'buildcraftcore:gears/gear_wood'})
-    event.custom({
-        type: 'tfc:knapping',
-        knapping_type: 'kubejs:lumber',
-        outside_slot_required: false,
-        pattern: [
-            ' X X ',
-            'XXXXX',
-            ' X X ',
-            'XXXXX',
-            ' X X '
+    event.shaped(
+        Item.of('buildcraftcore:gears/gear_wood'), 
+        [
+            'SLS',
+            'LKL',
+            'SLS'
         ],
-        ingredient: {
-            tag: 'tfc:lumber'
+        {
+            S: '#forge:rods/wooden',
+            L: '#tfc:lumber',
+            K: '#tfc:knives'
+        }
+    )
+    event.custom({
+        type: 'immersiveengineering:metal_press',
+        energy: 1600,
+        input: {
+            'base_ingredient': {
+                tag: 'tfc:lumber'
+            },
+            count: 4
         },
+        mold: 'immersiveengineering:mold_gear',
         result: {
             item: 'buildcraftcore:gears/gear_wood'
         }

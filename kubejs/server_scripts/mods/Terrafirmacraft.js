@@ -656,24 +656,18 @@ ServerEvents.recipes(event => {
 
     // Wooden Bucket
     event.remove({id: 'tfc:crafting/wooden_bucket'})
-    event.custom({
-        type: 'tfc:knapping',
-        knapping_type: 'kubejs:lumber',
-        outside_slot_required: false,
-        pattern: [
-            'X   X',
-            'X   X',
-            'X   X',
-            'XX XX',
-            ' XXX '
+    event.shaped(
+        Item.of('tfc:wooden_bucket'), 
+        [
+            'L L',
+            'LKL',
+            ' L '
         ],
-        ingredient: {
-            tag: 'tfc:lumber'
-        },
-        result: {
-            item: 'tfc:wooden_bucket'
+        {
+            L: '#tfc:lumber',
+            K: '#tfc:knives'
         }
-    })
+    )
 
     // Weak Red Steel Ingot
     event.custom({

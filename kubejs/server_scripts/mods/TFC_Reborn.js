@@ -82,19 +82,6 @@ TFCEvents.data(event => {
         'kubejs:refactory_clay',
         'kubejs:refactory_clay'
     )
-
-    // Lumber Knapping
-    event.knappingType(
-        '#tfc:lumber',
-        16,
-        16,
-        'minecraft:block.wood.break',
-        false,
-        false,
-        true,
-        'tfc:wood/lumber/oak',
-        'kubejs:lumber'
-    )
 })
 
 ServerEvents.recipes(event => {
@@ -347,25 +334,18 @@ ServerEvents.recipes(event => {
     })
 
     // Wooden Pipe Frame
-    event.custom({
-        type: 'tfc:knapping',
-        knapping_type: 'kubejs:lumber',
-        outside_slot_required: false,
-        pattern: [
-            ' X X ',
-            'X X X',
-            ' X X ',
-            'X X X',
-            ' X X '
+    event.shaped(
+        Item.of('kubejs:pipe_frame/wood', 8), 
+        [
+            'L L',
+            ' P ',
+            'L L'
         ],
-        ingredient: {
-            tag: 'tfc:lumber'
-        },
-        result: {
-            item: 'kubejs:pipe_frame/wood',
-            count: 8
+        {
+            L: '#tfc:lumber',
+            P: '#minecraft:planks'
         }
-    })
+    )
     event.custom({
         type: 'immersiveengineering:metal_press',
         energy: 1600,
@@ -859,25 +839,17 @@ ServerEvents.recipes(event => {
     })
 
     // Wooden Board
-    event.custom({
-        type: 'tfc:knapping',
-        knapping_type: 'kubejs:lumber',
-        outside_slot_required: false,
-        pattern: [
-            'XXX  ',
-            'XX   ',
-            '     ',
-            'XXX  ',
-            'XX   '
+    event.shaped(
+        Item.of('kubejs:wooden_board'), 
+        [
+            'LLL',
+            'LLK'
         ],
-        ingredient: {
-            tag: 'tfc:lumber'
-        },
-        result: {
-            item: 'kubejs:wooden_board',
-            count: 4
+        {
+            L: '#tfc:lumber',
+            K: '#tfc:knives'
         }
-    })
+    )
 
     // Laser Core
     event.custom({
@@ -1096,24 +1068,17 @@ ServerEvents.recipes(event => {
     )
 
     // Rough Gun Stock
-    event.custom({
-        type: 'tfc:knapping',
-        knapping_type: 'kubejs:lumber',
-        outside_slot_required: false,
-        pattern: [
-            'XXXXX',
-            'XXXXX',
-            ' XXX ',
-            '  XXX',
-            '   XX'
+    event.shaped(
+        Item.of('kubejs:rough_gun_stock'), 
+        [
+            'LLL',
+            'KLL'
         ],
-        ingredient: {
-            tag: 'tfc:lumber'
-        },
-        result: {
-            item: 'kubejs:rough_gun_stock'
+        {
+            L: '#tfc:lumber',
+            K: '#tfc:knives'
         }
-    })
+    )
 
     // Gun Stock
     event.custom({
