@@ -70,6 +70,9 @@ ServerEvents.recipes(event => {
     event.remove({id: 'tfc_ie_addon:arc_furnace/alloy_black_bronze'})
     event.remove({id: 'tfc_ie_addon:arc_furnace/alloy_weak_steel'})
     event.remove({id: 'immersivepetroleum:arcfurnace/steel'})
+    event.remove({id: 'immersivetechnology:advanced_coke_oven/coke_block'})
+    event.remove({id: 'immersivetechnology:advanced_coke_oven/charcoal'})
+    event.remove({id: 'immersivetechnology:advanced_coke_oven/coke'})
 
     // Distilled Water
     event.remove({id: 'immersivetechnology:distiller/water'})
