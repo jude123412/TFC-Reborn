@@ -965,7 +965,7 @@ ServerEvents.recipes(event => {
         '#forge:plates/uranium'
     )
 
-    // Advanced Motor Extension
+    // Heater
     event.remove({id: 'create_new_age:shaped/heater'})
     event.shaped(
         Item.of('create_new_age:heater'), 
@@ -985,25 +985,8 @@ ServerEvents.recipes(event => {
     // Stirling Engine
     event.replaceInput(
         {id: 'create_new_age:shaped/stirling_engine'},
-        'create_new_age:thorium',
+        '#forge:storage_blocks/copper',
         '#forge:double_ingots/copper'
-    )
-
-    // Advanced Motor Extension
-    event.remove({id: 'create_new_age:shaped/heater'})
-    event.shaped(
-        Item.of('create_new_age:heater'), 
-        [
-            'PPP',
-            'RPR',
-            'HOH'
-        ],
-        {
-            P: '#forge:plates/copper',
-            R: '#forge:rods/copper',
-            H: 'create_new_age:heat_pipe',
-            O: 'create_new_age:overcharged_iron'
-        }
     )
 
     // Reactor Casing
