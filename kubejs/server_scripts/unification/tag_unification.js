@@ -367,6 +367,16 @@ ServerEvents.tags('item', event => {
     // Forestry Comb
     event.add('forestry:combs', new RegExp(/mobees:bee_comb.*/))
 
+    // Mobees Alpine Hive Grounds
+    event.add('mobees:hive_grounds/alpine', 'minecraft:snow')
+
+    // Mobees Alpine Hive Grounds
+    event.add('mobees:hive_grounds/alpine', 'minecraft:snow')
+
+    // Mobees Rocky Hive Grounds
+    event.add('mobees:hive_grounds/rocky', '#forge:stone')
+    event.add('mobees:hive_grounds/rocky_cave_replaceable', '#forge:stone')
+
     // Remove these to stop them showing up
     // in railcraft loot tables
     event.removeAll('railcraft:ingot_chest_loot')
