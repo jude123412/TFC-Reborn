@@ -94,13 +94,35 @@ ServerEvents.recipes(event => {
     event.remove({id: 'steampowered:alternator'})
     event.remove({id: 'vintage:centrifugation/honey_comb'})
     event.remove({id: 'vintage:centrifugation/mud'})
+    event.remove({id: 'createaddition:mechanical_crafting/electric_motor'})
+    event.remove({id: 'createaddition:mechanical_crafting/alternator'})
+    event.remove({id: 'create_new_age:shaped/electrical_connector'})
+    event.remove({id: 'create_new_age:shaped/electrical_connector_mirrored'})
+    event.remove({id: 'create_new_age:shaped/copper_wire_block'})
+    event.remove({id: 'create_new_age:shaped/overcharged_iron_wire_block'})
+    event.remove({id: 'create_new_age:shaped/overcharged_golden_wire_block'})
+    event.remove({id: 'create_new_age:shaped/overcharged_diamond_wire_block'})
+    event.remove({id: 'create_new_age:shaped/street_light'})
+    event.remove({id: 'create_new_age:shaped/lamp_post'})
+    event.remove({id: 'create_new_age:shapeless/copper_wire'})
+    event.remove({id: 'create_new_age:cutting/copper_wire'})
+    event.remove({id: 'create_new_age:shapeless/overcharged_iron_wire'})
+    event.remove({id: 'create_new_age:cutting/overcharged_iron_wire'})
+    event.remove({id: 'create_new_age:shapeless/overcharged_golden_wire'})
+    event.remove({id: 'create_new_age:cutting/overcharged_golden_wire'})
+    event.remove({id: 'create_new_age:shapeless/overcharged_diamond_wire'})
+    event.remove({id: 'create_new_age:sequenced_assembly/overcharged_diamond_wire'})
+    event.remove({id: 'create_new_age:pressing/overcharged_iron_sheet'})
+    event.remove({id: 'create_new_age:energising/overcharged_iron_sheet'})
+    event.remove({id: 'create_new_age:pressing/overcharged_golden_sheet'})
+    event.remove({id: 'create_new_age:energising/overcharged_golden_sheet'})
 
     // Recipe Removal by output
     event.remove({output: 'createdieselgenerators:wood_chip'})
 
     // Recipe Removal by type
-    event.remove({ type: 'vintage:coiling' })
-    event.remove({ type: 'createaddition:rolling' })
+    event.remove({type: 'vintage:coiling'})
+    event.remove({type: 'createaddition:rolling'})
 
     
     // Diesel Engine
@@ -310,72 +332,6 @@ ServerEvents.recipes(event => {
         processingTime: 120
     })
 
-    // Electric Motor
-    event.remove({id: 'createaddition:mechanical_crafting/electric_motor'})
-    event.custom({
-        type: 'create:mechanical_crafting',
-        pattern: [
-            '  S  ',
-            ' PCP ',
-            'PCRCP',
-            ' PCP ',
-            '  F  '
-        ],
-        key: {
-            S: {
-                item: 'create:shaft'
-            },
-            P: {
-                tag: 'forge:plates/brass'
-            },
-            C: {
-                item: 'rosia:copper_coil'
-            },
-            R: {
-                tag: 'forge:motor_rf'
-            },
-            F: {
-                item: 'createaddition:capacitor'
-            }
-        },
-        result: {
-            item: 'createaddition:electric_motor'
-        }
-    })
-
-    // Alternator
-    event.remove({id: 'createaddition:mechanical_crafting/alternator'})
-    event.custom({
-        type: 'create:mechanical_crafting',
-        pattern: [
-            '  F  ',
-            ' PCP ',
-            'PCRCP',
-            ' PCP ',
-            '  S  '
-        ],
-        key: {
-            F: {
-                item: 'createaddition:capacitor'
-            },
-            P: {
-                tag: 'forge:plates/wrought_iron'
-            },
-            C: {
-                item: 'rosia:copper_coil'
-            },
-            R: {
-                tag: 'forge:motor_rf'
-            },
-            S: {
-                item: 'create:shaft'
-            }
-        },
-        result: {
-            item: 'createaddition:alternator'
-        }
-    })
-
     // Cake Base
     event.remove({id: 'createaddition:compacting/cake_base'})
     event.custom({
@@ -430,33 +386,38 @@ ServerEvents.recipes(event => {
     event.remove({id: 'createaddition:crafting/capacitor_1'})
     event.remove({id: 'createaddition:crafting/capacitor_2'})
     event.custom({
-        type: 'minecraft:crafting_shaped',
-        key: {
-            G: {
-                tag: 'tfc:fireclay/carbon'
-            },
-            R: {
-                type: 'immersiveengineering:fluid',
-                amount: 1000,
-                tag: 'forge:redstone_acid'
-            },
-            P: {
-                tag: 'forge:plates/aluminum'
-            },
-            J: {
-                item: 'tfc:empty_jar'
-            },
-            S: {
-                tag: 'forge:rods/zinc'
-            }
+        type: 'forestry:fabricator',
+          molten: {
+            Amount: 500,
+            FluidName: 'forestry:glass'
         },
-        pattern: [
-            'GRG',
-            'PJP',
-            'SGS'
-        ],
-        result: {
-            item: 'createaddition:capacitor'
+        plan: [],
+        recipe: {
+            type: 'minecraft:crafting_shaped',
+            category: 'misc',
+            show_notification: true,
+            pattern: [
+                ' G ',
+                'NCN',
+                'SGS'
+            ],
+            key: {
+                G: {
+                    tag: 'tfc:fireclay/carbon'
+                },
+                N: {
+                    tag: 'forge:plates/nickel'
+                },
+                C: {
+                    item: 'kubejs:ceramic/ceramic_plate'
+                },
+                S: {
+                    tag: 'forge:rods/zinc'
+                }
+            },
+            result: {
+                item: 'createaddition:capacitor'
+            }
         }
     })
 
@@ -740,5 +701,452 @@ ServerEvents.recipes(event => {
                 item: 'create:shaft'
             }
         }
+    })
+
+    // Basic Energiser
+    event.remove({id: 'create_new_age:shapeless/basic_energiser'})
+    event.shaped(
+        Item.of('create_new_age:basic_energiser'), 
+        [
+            'ICI',
+            ' L '
+        ],
+        {
+            I: '#forge:plates/copper',
+            C: 'create:andesite_casing',
+            L: 'minecraft:lightning_rod'
+        }
+    )
+
+    // Advanced Energiser
+    event.remove({id: 'create_new_age:shaped/advanced_energiser'})
+    event.shaped(
+        Item.of('create_new_age:advanced_energiser'), 
+        [
+            'ICI',
+            ' L '
+        ],
+        {
+            I: 'create_new_age:overcharged_gold',
+            C: 'create_new_age:basic_energiser',
+            L: 'minecraft:lightning_rod'
+        }
+    )
+
+    // Reinforced Energiser
+    event.remove({id: 'create_new_age:shaped/reinforced_energiser'})
+    event.shaped(
+        Item.of('create_new_age:reinforced_energiser'), 
+        [
+            'ICI',
+            ' L '
+        ],
+        {
+            I: 'create_new_age:overcharged_diamond',
+            C: 'create_new_age:advanced_energiser',
+            L: 'minecraft:lightning_rod'
+        }
+    )
+
+    // Generator Coil
+    event.remove({id: 'create_new_age:shaped/generator_coil'})
+    event.custom({
+        type: 'create:mechanical_crafting',
+        acceptMirrored: false,
+        result: {
+            item: 'create_new_age:generator_coil'
+        },
+        pattern: [
+            ' SAS ',
+            'SCCCS',
+            'ACBCA',
+            'SCCCS',
+            ' SAS '
+        ],
+        key: {
+            S: {
+                tag: 'forge:sheets/wrought_iron'
+            },
+            C: {
+                item: 'immersiveengineering:coil_lv'
+            },
+            B: {
+                item: 'create:shaft'
+            },
+            A: {
+                tag: 'forge:ingots/andesite_alloy'
+            }
+        }
+    })
+
+    // Magnetite Block
+    event.shaped(
+        Item.of('create_new_age:magnetite_block', 3), 
+        [
+            'RMR',
+            'RMR',
+            'RMR'
+        ],
+        {
+            R: '#forge:plates/wrought_iron',
+            M: '#artisanal:powders/iron'
+        }
+    )
+
+    // Redstone Magnet
+    event.remove({id: 'create_new_age:shaped/redstone_magnet'})
+    event.shaped(
+        Item.of('create_new_age:redstone_magnet', 3), 
+        [
+            'RMR',
+            'RMR',
+            'RMR'
+        ],
+        {
+            R: '#forge:dusts/redstone',
+            M: 'create_new_age:magnetite_block'
+        }
+    )
+
+    // Layered Magnet
+    event.remove({id: 'create_new_age:shaped/layered_magnet'})
+    event.shaped(
+        Item.of('create_new_age:layered_magnet', 3), 
+        [
+            'GMG',
+            'IMI',
+            'GMG'
+        ],
+        {
+            G: 'create_new_age:overcharged_gold',
+            M: 'create_new_age:redstone_magnet',
+            I: 'create_new_age:overcharged_iron'
+        }
+    )
+
+    // Fluxuated Magnet
+    event.remove({id: 'create_new_age:shaped/fluxuated_magnetite'})
+    event.shaped(
+        Item.of('create_new_age:fluxuated_magnetite', 3), 
+        [
+            'GMG',
+            'IMI',
+            'GMG'
+        ],
+        {
+            G: 'create_new_age:overcharged_gold',
+            M: 'create_new_age:layered_magnet',
+            I: 'create_new_age:overcharged_diamond'
+        }
+    )
+
+    // Netherite Magnet
+    event.remove({id: 'create_new_age:shaped/netherite_magnet'})
+    event.shaped(
+        Item.of('create_new_age:netherite_magnet', 3), 
+        [
+            'GMG',
+            'IMI',
+            'GMG'
+        ],
+        {
+            G: 'minecraft:netherite_scrap',
+            M: 'create_new_age:fluxuated_magnetite',
+            I: 'create_new_age:overcharged_diamond'
+        }
+    )
+
+    // Carbon Brushes
+    event.remove({id: 'create_new_age:shaped/carbon_brushes'})
+    event.shaped(
+        Item.of('create_new_age:carbon_brushes'), 
+        [
+            'ACA',
+            'SWS',
+            'ACA'
+        ],
+        {
+            A: '#forge:ingots/andesite_alloy',
+            C: 'railcraft:carbon_electrode',
+            S: 'vintage:iron_spring',
+            W: 'immersiveengineering:coil_lv'
+        }
+    )
+
+    // Basic Motor
+    event.remove({id: 'create_new_age:shaped/basic_motor'})
+    event.shaped(
+        Item.of('create_new_age:basic_motor'), 
+        [
+            'A A',
+            'MCS',
+            'A A'
+        ],
+        {
+            A: '#forge:ingots/andesite_alloy',
+            M: 'create_new_age:magnetite_block',
+            C: 'immersiveengineering:coil_lv',
+            S: 'create:shaft'
+        }
+    )
+
+    // Advanced Motor
+    event.remove({id: 'create_new_age:shaped/advanced_motor'})
+    event.shaped(
+        Item.of('create_new_age:advanced_motor'), 
+        [
+            'A A',
+            'MCS',
+            'A A'
+        ],
+        {
+            A: '#forge:ingots/andesite_alloy',
+            M: 'create_new_age:layered_magnet',
+            C: 'immersiveengineering:coil_mv',
+            S: 'create:shaft'
+        }
+    )
+
+    // Reinforced Motor
+    event.remove({id: 'create_new_age:mechanical_crafting/reinforced_motor'})
+    event.shaped(
+        Item.of('create_new_age:reinforced_motor'), 
+        [
+            'A A',
+            'MCS',
+            'A A'
+        ],
+        {
+            A: '#forge:ingots/andesite_alloy',
+            M: 'create_new_age:fluxuated_magnetite',
+            C: 'immersiveengineering:coil_hv',
+            S: 'create:shaft'
+        }
+    )
+
+    // Basic Motor Extension
+    event.remove({id: 'create_new_age:shaped/basic_motor_extension'})
+    event.shaped(
+        Item.of('create_new_age:basic_motor_extension'), 
+        [
+            'OAO',
+            'CWC',
+            'OAO'
+        ],
+        {
+            O: 'create_new_age:overcharged_iron',
+            A: '#forge:ingots/andesite_alloy',
+            C: 'create_new_age:copper_circuit',
+            W: 'immersiveengineering:coil_lv'
+        }
+    )
+
+    // Advanced Motor Extension
+    event.remove({id: 'create_new_age:mechanical_crafting/advanced_motor_extension'})
+    event.shaped(
+        Item.of('create_new_age:advanced_motor_extension'), 
+        [
+            'OAO',
+            'CWC',
+            'OAO'
+        ],
+        {
+            O: 'create_new_age:overcharged_gold',
+            A: '#forge:ingots/andesite_alloy',
+            C: 'create_new_age:copper_circuit',
+            W: 'immersiveengineering:coil_mv'
+        }
+    )
+
+    // Heat Pump
+    event.replaceInput(
+        {id: 'create_new_age:shaped/heat_pump'},
+        'create_new_age:thorium',
+        '#forge:plates/uranium'
+    )
+
+    // Advanced Motor Extension
+    event.remove({id: 'create_new_age:shaped/heater'})
+    event.shaped(
+        Item.of('create_new_age:heater'), 
+        [
+            'PPP',
+            'RPR',
+            'HOH'
+        ],
+        {
+            P: '#forge:plates/copper',
+            R: '#forge:rods/copper',
+            H: 'create_new_age:heat_pipe',
+            O: 'create_new_age:overcharged_iron'
+        }
+    )
+
+    // Stirling Engine
+    event.replaceInput(
+        {id: 'create_new_age:shaped/stirling_engine'},
+        'create_new_age:thorium',
+        '#forge:double_ingots/copper'
+    )
+
+    // Advanced Motor Extension
+    event.remove({id: 'create_new_age:shaped/heater'})
+    event.shaped(
+        Item.of('create_new_age:heater'), 
+        [
+            'PPP',
+            'RPR',
+            'HOH'
+        ],
+        {
+            P: '#forge:plates/copper',
+            R: '#forge:rods/copper',
+            H: 'create_new_age:heat_pipe',
+            O: 'create_new_age:overcharged_iron'
+        }
+    )
+
+    // Reactor Casing
+    event.remove({id: 'create_new_age:sequenced_assembly/reactor_casing'})
+    event.custom({
+        type: 'create:sequenced_assembly',
+        ingredient: {
+            item: 'minecraft:bricks'
+        },
+        loops: 1,
+        results: [
+            {
+                item: 'create_new_age:reactor_casing'
+            }
+        ],
+        sequence: [
+            {
+                type: 'create_new_age:energising',
+                energy_needed: 500,
+                ingredients: [
+                    {
+                        item: 'create_new_age:incomplete_reactor_casing'
+                    }
+                ],
+                results: [
+                    {
+                        item: 'create_new_age:incomplete_reactor_casing'
+                    }
+                ]
+            },
+            {
+                type: 'create:deploying',
+                ingredients: [
+                    {
+                        item: 'create_new_age:incomplete_reactor_casing'
+                    },
+                    {
+                        tag: 'forge:plates/lead'
+                    }
+                ],
+                results: [
+                    {
+                        item: 'create_new_age:incomplete_reactor_casing'
+                    }
+                ]
+            },
+            {
+                type: 'create:pressing',
+                ingredients: [
+                    {
+                        item: 'create_new_age:incomplete_reactor_casing'
+                    }
+                ],
+                results: [
+                    {
+                        item: 'create_new_age:incomplete_reactor_casing'
+                    }
+                ]
+            }
+        ],
+        transitionalItem: {
+            item: 'create_new_age:incomplete_reactor_casing'
+        }
+    })
+
+    // Nuclear Fuel
+    event.remove({id: 'create_new_age:sequenced_assembly/nuclear_fuel'})
+    event.custom({
+        type: 'create:sequenced_assembly',
+        ingredient: {
+            tag: 'forge:ingots/uranium'
+        },
+        loops: 1,
+        results: [
+            {
+                item: 'create_new_age:nuclear_fuel'
+            }
+        ],
+        sequence: [
+            {
+                type: 'create:pressing',
+                ingredients: [
+                    {
+                        item: 'create_new_age:incomplete_fuel'
+                    }
+                ],
+                results: [
+                    {
+                        item: 'create_new_age:incomplete_fuel'
+                    }
+                ]
+            },
+            {
+                type: 'create:deploying',
+                ingredients: [
+                    {
+                        item: 'create_new_age:incomplete_fuel'
+                    },
+                    {
+                        tag: 'forge:plates/iron'
+                    }
+                ],
+                results: [
+                    {
+                        item: 'create_new_age:incomplete_fuel'
+                    }
+                ]
+            },
+            {
+                type: 'create:pressing',
+                ingredients: [
+                    {
+                        item: 'create_new_age:incomplete_fuel'
+                    }
+                ],
+                results: [
+                    {
+                        item: 'create_new_age:incomplete_fuel'
+                    }
+                ]
+            }
+        ],
+        transitionalItem: {
+            item: 'create_new_age:incomplete_fuel'
+        }
+    })
+
+    
+    event.remove({id: 'create_new_age:deploying/copper_circuit'})
+    event.custom({
+        type: 'create:deploying',
+        ingredients: [
+            {
+                item: 'create_new_age:blank_circuit'
+            },
+            {
+                item: 'immersiveengineering:wirecoil_copper'
+            }
+        ],
+        results: [
+            {
+                item: 'create_new_age:copper_circuit'
+            }
+        ]
     })
 })

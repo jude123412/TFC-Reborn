@@ -438,7 +438,7 @@ ServerEvents.recipes(event => {
         ],
         {
             C: '#tfc:fireclay/carbon',
-            B: 'kubejs:refactory_brick',
+            B: 'kubejs:ceramic/refactory_brick',
             F: '#tfc:starts_fires_with_durability'
         }
     )
@@ -800,7 +800,7 @@ ServerEvents.recipes(event => {
         type: 'railcraft:rolling',
         key: {
             A: {
-                tag: 'minecraft:coals'
+                tag: 'tfc:fireclay/carbon'
             }
         },
         pattern: [
@@ -812,6 +812,18 @@ ServerEvents.recipes(event => {
             item: 'railcraft:carbon_electrode'
         }
     })
+    event.shaped(
+        Item.of('railcraft:carbon_electrode'), 
+        [
+            'CGC',
+            'CGC',
+            'CGC'
+        ],
+        {
+            C: '#tfc:fireclay/carbon',
+            G: '#forge:slimeballs'
+        }
+    )
 
     // Item Loader
     event.replaceInput(

@@ -899,49 +899,49 @@ ServerEvents.recipes(event => {
           sequence: [
             {
                 type: 'create:deploying',
-                    ingredients: [
-                        {
-                        item: 'create:incomplete_precision_mechanism'
-                        },
-                        {
-                        item: 'create:cogwheel'
-                        }
-                    ],
-                    results: [
-                        {
-                        item: 'create:incomplete_precision_mechanism'
-                        }
-                    ]
-                },
-                {
-                    type: 'create:deploying',
-                    ingredients: [
-                        {
-                        item: 'create:incomplete_precision_mechanism'
-                        },
-                        {
-                        item: 'tfc:metal/rod/gold'
-                        }
-                    ],
-                    results: [
-                        {
-                        item: 'create:incomplete_precision_mechanism'
-                        }
-                    ]
-                },
-                {
-                type: 'create:deploying',
                 ingredients: [
                     {
-                    item: 'create:incomplete_precision_mechanism'
+                        item: 'create:incomplete_precision_mechanism'
                     },
                     {
-                    item: 'tfc:brass_mechanisms'
+                        item: 'create:cogwheel'
                     }
                 ],
                 results: [
                     {
-                    item: 'create:incomplete_precision_mechanism'
+                        item: 'create:incomplete_precision_mechanism'
+                    }
+                ]
+            },
+            {
+                type: 'create:deploying',
+                ingredients: [
+                    {
+                        item: 'create:incomplete_precision_mechanism'
+                    },
+                    {
+                        item: 'tfc:metal/rod/gold'
+                    }
+                ],
+                results: [
+                    {
+                        item: 'create:incomplete_precision_mechanism'
+                    }
+                ]
+            },
+            {
+                type: 'create:deploying',
+                ingredients: [
+                    {
+                        item: 'create:incomplete_precision_mechanism'
+                    },
+                    {
+                        item: 'tfc:brass_mechanisms'
+                    }
+                ],
+                results: [
+                    {
+                        item: 'create:incomplete_precision_mechanism'
                     }
                 ]
             }
