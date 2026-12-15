@@ -1,0 +1,199 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_1_dawn_of_stone"
+	group: ""
+	icon: "tfc:rock/loose/quartzite"
+	id: "3955C70852529556"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Ready?"]
+			id: "6D800865E6346150"
+			rewards: [{
+				id: "1DD39303ECECCB0A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "11D06831A4CBD2B9"
+				title: "I hope your ready"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D800865E6346150"]
+			dependency_requirement: "all_started"
+			description: ["Collect some Sticks \\& some Stones. If you have trouble finding them, try looking on the ground."]
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "minecraft:stick"
+			}
+			id: "524A2A58BEA8FC09"
+			rewards: [{
+				id: "54B48A28EF52C154"
+				item: "tfc:plant/dandelion"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "4331A0F9D2C0A264"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:rods/wooden"
+						}
+					}
+					title: "Any Stick"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "55FD2E4569BFE715"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "bsa:rock/loose"
+						}
+					}
+					match_nbt: false
+					only_from_crafting: false
+					title: "Any Rock"
+					type: "item"
+				}
+			]
+			title: "Sticks \\& Stones, Literally"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["524A2A58BEA8FC09"]
+			description: ["Making your first tools couldn't be any more simple, Simply take the rocks you collected then smash them together to Knap your first tool heads."]
+			id: "0BB6BFC650391F89"
+			rewards: [{
+				id: "55297BFABA7C6FD2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "38C9C00B7A749331"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "tfc:stone/axe_head/igneous_extrusive"
+								}
+								{
+									Count: 1b
+									id: "tfc:stone/axe_head/igneous_intrusive"
+								}
+								{
+									Count: 1b
+									id: "tfc:stone/axe_head/metamorphic"
+								}
+								{
+									Count: 1b
+									id: "tfc:stone/axe_head/sedimentary"
+								}
+							]
+						}
+					}
+					title: "Any Stone Axe Head"
+					type: "item"
+				}
+				{
+					id: "19465F00D277244A"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "tfc:stone/shovel_head/igneous_extrusive"
+								}
+								{
+									Count: 1b
+									id: "tfc:stone/shovel_head/igneous_intrusive"
+								}
+								{
+									Count: 1b
+									id: "tfc:stone/shovel_head/metamorphic"
+								}
+								{
+									Count: 1b
+									id: "tfc:stone/shovel_head/sedimentary"
+								}
+							]
+						}
+					}
+					title: "Any Stone Axe Head"
+					type: "item"
+				}
+				{
+					id: "4F7B10647FFBDBD3"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "tfc:stone/knife_head/igneous_extrusive"
+								}
+								{
+									Count: 1b
+									id: "tfc:stone/knife_head/igneous_intrusive"
+								}
+								{
+									Count: 1b
+									id: "tfc:stone/knife_head/metamorphic"
+								}
+								{
+									Count: 1b
+									id: "tfc:stone/knife_head/sedimentary"
+								}
+							]
+						}
+					}
+					title: "Any Stone Knife Blade"
+					type: "item"
+				}
+			]
+			title: "Your first tools"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0BB6BFC650391F89"]
+			description: ["Using your newly made knife you can collect straw if you cut down some grass."]
+			id: "764AC59BA81E0704"
+			tasks: [{
+				count: 4L
+				id: "38EF7B2A62FB6487"
+				item: "tfc:straw"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+	]
+	title: "Chapter 1: Dawn of Stone \\& Bronze"
+}

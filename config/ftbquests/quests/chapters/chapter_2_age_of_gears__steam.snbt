@@ -1,0 +1,12 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_2_age_of_gears__steam"
+	group: ""
+	icon: "create:large_cogwheel"
+	id: "6B8ED8FE46E002B4"
+	order_index: 1
+	quest_links: [ ]
+	quests: [ ]
+	title: "Chapter 2: Age of Gears \\& Steam"
+}

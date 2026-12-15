@@ -1,0 +1,16 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_5_beyond_the_timeline"
+	group: ""
+	icon: {
+		Count: 1
+		id: "tempad:tempad"
+		tag: { }
+	}
+	id: "0E7677A62AB8CB1E"
+	order_index: 4
+	quest_links: [ ]
+	quests: [ ]
+	title: "Chapter 5: Beyond the Timeline"
+}
