@@ -1,0 +1,38 @@
+{
+	id: "326E2D22CEF474C4"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			item: {
+				Count: 1
+				id: "tfc:stone/axe/igneous_extrusive"
+				tag: {
+					Damage: 0
+					"tfc:forging_bonus": 4
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "tfc:stone/knife/igneous_extrusive"
+				tag: {
+					Damage: 0
+					"tfc:forging_bonus": 4
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "tfc:stone/shovel/igneous_extrusive"
+				tag: {
+					Damage: 0
+					"tfc:forging_bonus": 4
+				}
+			}
+		}
+	]
+	title: "Perfect Stone Tool"
+}

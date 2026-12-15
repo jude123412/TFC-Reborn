@@ -76,8 +76,8 @@
 				}
 			]
 			title: "Sticks \\& Stones, Literally"
-			x: 2.0d
-			y: 0.0d
+			x: 1.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["524A2A58BEA8FC09"]
@@ -183,16 +183,176 @@
 		}
 		{
 			dependencies: ["0BB6BFC650391F89"]
-			description: ["Using your newly made knife you can collect straw if you cut down some grass."]
+			description: ["Using your newly made stone tools you can now collect straw from grass and cut down trees."]
+			icon: "tfc:straw"
 			id: "764AC59BA81E0704"
-			tasks: [{
-				count: 4L
-				id: "38EF7B2A62FB6487"
-				item: "tfc:straw"
-				type: "item"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "639BF055EA46A1DD"
+				table_id: 3633891576858834116L
+				type: "choice"
 			}]
+			tasks: [
+				{
+					count: 8L
+					id: "38EF7B2A62FB6487"
+					item: "tfc:straw"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "385E64DCE66B6C9B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:logs"
+						}
+					}
+					title: "Any Logs"
+					type: "item"
+				}
+			]
+			title: "Pit Kiln Prep"
 			x: 6.0d
 			y: -1.0d
+		}
+		{
+			dependencies: ["0BB6BFC650391F89"]
+			description: ["During exploration you may have come across some exotic flowers. These flowers in question are Clay Indicators and if you excavate directly beneath then you will find clay."]
+			id: "0224CA3C8AA40DEC"
+			rewards: [{
+				count: 16
+				id: "123AC31D433A095D"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			tasks: [{
+				id: "19022B8C2BC08A41"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:clay_indicators"
+					}
+				}
+				title: "Any Clay Indicator"
+				type: "item"
+			}]
+			title: "Searchin for Clay"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"764AC59BA81E0704"
+				"0224CA3C8AA40DEC"
+			]
+			description: ["There are many things you can make with clay, some of which will be necessary to make your first metal tools."]
+			id: "22DAD0B3D3A30B07"
+			tasks: [{
+				id: "70A1415B44AECD53"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:unfired_pottery"
+					}
+				}
+				title: "Any #tfc:unfired_pottery"
+				type: "item"
+			}]
+			title: "Molding your clay"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["22DAD0B3D3A30B07"]
+			id: "0212C3CCC9F849A7"
+			tasks: [
+				{
+					id: "42C584F84F3EFDFC"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/vessel"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "2459A6461E96ECC3"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/pickaxe_head_mold"
+					}
+					type: "item"
+				}
+			]
+			title: "Firing Pottery"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0224CA3C8AA40DEC"]
+			id: "74F0F74C4F254A1E"
+			tasks: [{
+				id: "1F202806DDBD9A8B"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								ForgeCaps: {
+									"tfc:item_heat": {
+										heat: 0.0f
+										ticks: 0L
+									}
+								}
+								id: "tfc:ore/small_tetrahedrite"
+							}
+							{
+								Count: 1b
+								ForgeCaps: {
+									"tfc:item_heat": {
+										heat: 0.0f
+										ticks: 0L
+									}
+								}
+								id: "tfc:ore/small_native_copper"
+							}
+							{
+								Count: 1b
+								ForgeCaps: {
+									"tfc:item_heat": {
+										heat: 0.0f
+										ticks: 0L
+									}
+								}
+								id: "tfc:ore/small_malachite"
+							}
+						]
+					}
+				}
+				title: "Any Copper Bearing Rock"
+				type: "item"
+			}]
+			title: "A strange looking rock"
+			x: 8.0d
+			y: 3.0d
 		}
 	]
 	title: "Chapter 1: Dawn of Stone \\& Bronze"
