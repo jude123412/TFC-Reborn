@@ -24,5 +24,6 @@
   "showCharts": true,
   "showConfigConditionalBlocks": false,
   "dimensions": [],
-  "dimensionIcons": {}
+  "dimensionIcons": {},
+  "disableTooltipScrolling": false
 }

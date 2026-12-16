@@ -184,5 +184,6 @@
     "whitelist": false
   },
   "showEntitiesWithoutLoot": false,
-  "showCharts": true
+  "showCharts": true,
+  "disableTooltipScrolling": false
 }
