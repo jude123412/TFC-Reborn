@@ -195,7 +195,7 @@ ServerEvents.recipes(event => {
     event.shapeless(
         Item.of('createdieselgenerators:chip_wood_block'),
         [
-            '9x kubejs:powder/wood'
+            '9x tfcreborn:powder/wood'
         ]
     )
 
@@ -409,7 +409,7 @@ ServerEvents.recipes(event => {
                     tag: 'forge:plates/nickel'
                 },
                 C: {
-                    item: 'kubejs:ceramic/ceramic_plate'
+                    item: 'tfcreborn:ceramic/ceramic_plate'
                 },
                 S: {
                     tag: 'forge:rods/zinc'

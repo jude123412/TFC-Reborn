@@ -193,7 +193,7 @@ ServerEvents.recipes(event => {
             item: 'tfc:metal/ingot/wrought_iron'
         },
         slag: {
-            item: 'kubejs:slag'
+            item: 'tfcreborn:slag'
         },
         time: 1200
     })
@@ -220,7 +220,7 @@ ServerEvents.recipes(event => {
             }
         ],
         slag: {
-            item: 'kubejs:slag'
+            item: 'tfcreborn:slag'
         },
         secondaries: [],
         time: 100
@@ -250,7 +250,7 @@ ServerEvents.recipes(event => {
             item: 'tfc:metal/ingot/steel'
         },
         slag: {
-            item: 'kubejs:slag'
+            item: 'tfcreborn:slag'
         },
         time: 1200
     })
@@ -277,7 +277,7 @@ ServerEvents.recipes(event => {
             }
         ],
         slag: {
-            item: 'kubejs:slag'
+            item: 'tfcreborn:slag'
         },
         secondaries: [],
         time: 100
@@ -397,13 +397,13 @@ ServerEvents.recipes(event => {
     event.shapeless(
         Item.of('tfc:powder/flux', 2),
         [
-            'kubejs:quicklime',
+            'tfcreborn:quicklime',
             '#tfc:hammers'
         ]
     ).damageIngredient('#tfc:hammers')
     tfc.quern(
         Item.of('tfc:powder/flux', 2),
-        'kubejs:quicklime'
+        'tfcreborn:quicklime'
     )
     event.custom({
         type: 'create:milling',
@@ -424,7 +424,7 @@ ServerEvents.recipes(event => {
         type: 'create:milling',
         ingredients: [
             {
-                item: 'kubejs:quicklime'
+                item: 'tfcreborn:quicklime'
             }
         ],
         processingTime: 200,
@@ -453,7 +453,7 @@ ServerEvents.recipes(event => {
     event.custom({
         type: 'railcraft:crusher',
         ingredient: {
-            item: 'kubejs:quicklime'
+            item: 'tfcreborn:quicklime'
         },
         outputs: [
             {
@@ -469,7 +469,7 @@ ServerEvents.recipes(event => {
         type: "immersiveengineering:crusher",
         energy: 3000,
         input: {
-            item: 'kubejs:quicklime'
+            item: 'tfcreborn:quicklime'
         },
         result: {
             item: 'tfc:powder/flux',
@@ -493,7 +493,7 @@ ServerEvents.recipes(event => {
         type: 'mekanism:crushing',
         input: {
             ingredient: {
-                item: 'kubejs:quicklime'
+                item: 'tfcreborn:quicklime'
             }
         },
         output: {
@@ -578,7 +578,7 @@ ServerEvents.recipes(event => {
             'RR'
         ],
         {
-            R: 'kubejs:sandstone/loose/brown'
+            R: 'tfcreborn:sandstone/loose/brown'
         }
     )
 
@@ -590,7 +590,7 @@ ServerEvents.recipes(event => {
             'RR'
         ],
         {
-            R: 'kubejs:sandstone/loose/white'
+            R: 'tfcreborn:sandstone/loose/white'
         }
     )
 
@@ -602,7 +602,7 @@ ServerEvents.recipes(event => {
             'RR'
         ],
         {
-            R: 'kubejs:sandstone/loose/black'
+            R: 'tfcreborn:sandstone/loose/black'
         }
     )
 
@@ -614,7 +614,7 @@ ServerEvents.recipes(event => {
             'RR'
         ],
         {
-            R: 'kubejs:sandstone/loose/red'
+            R: 'tfcreborn:sandstone/loose/red'
         }
     )
 
@@ -626,7 +626,7 @@ ServerEvents.recipes(event => {
             'RR'
         ],
         {
-            R: 'kubejs:sandstone/loose/yellow'
+            R: 'tfcreborn:sandstone/loose/yellow'
         }
     )
 
@@ -638,7 +638,7 @@ ServerEvents.recipes(event => {
             'RR'
         ],
         {
-            R: 'kubejs:sandstone/loose/green'
+            R: 'tfcreborn:sandstone/loose/green'
         }
     )
 
@@ -650,7 +650,7 @@ ServerEvents.recipes(event => {
             'RR'
         ],
         {
-            R: 'kubejs:sandstone/loose/pink'
+            R: 'tfcreborn:sandstone/loose/pink'
         }
     )
 
@@ -894,7 +894,7 @@ ServerEvents.recipes(event => {
             item: 'tfc:metal/ingot/pig_iron'
         },
         slag: {
-            item: 'kubejs:slag'
+            item: 'tfcreborn:slag'
         },
         time: 1200
     })
@@ -921,7 +921,7 @@ ServerEvents.recipes(event => {
             }
         ],
         slag: {
-            item: 'kubejs:slag'
+            item: 'tfcreborn:slag'
         },
         secondaries: [],
         time: 100
@@ -943,7 +943,7 @@ ServerEvents.recipes(event => {
         'tfc:fire_clay',
         'tfc:ceramic/unfired_fire_brick',
         [
-            'kubejs:kjs/tfc_ceramic_unfired_fire_brick'
+            'tfcreborn:kjs/tfc_ceramic_unfired_fire_brick'
         ]
     )
 
@@ -972,7 +972,7 @@ ServerEvents.recipes(event => {
     // Alabaster Brick
     global.simpleBrickRecipe(
         event,
-        'kubejs:powder/gypsum',
+        'tfcreborn:powder/gypsum',
         'tfc:alabaster_brick',
         [
             'tfc:crafting/alabaster_brick'

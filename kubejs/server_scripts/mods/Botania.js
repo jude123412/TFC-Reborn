@@ -444,21 +444,21 @@ ServerEvents.recipes(event => {
     event.replaceInput(
         {id: 'botania:drum_wild'},
         '#botania:livingwood_logs',
-        'kubejs:wood/lumber/livingwood'
+        'tfcreborn:wood/lumber/livingwood'
     )
 
     // Drum of the Gathering
     event.replaceInput(
         {id: 'botania:drum_gathering'},
         '#botania:dreamwood_logs',
-        'kubejs:wood/lumber/dreamwood'
+        'tfcreborn:wood/lumber/dreamwood'
     )
 
     // Drum of the Canopy
     event.replaceInput(
         {id: 'botania:drum_canopy'},
         '#botania:livingwood_logs',
-        'kubejs:wood/lumber/livingwood'
+        'tfcreborn:wood/lumber/livingwood'
     )
 
     // Mana Fluxfield
@@ -618,7 +618,7 @@ ServerEvents.recipes(event => {
             'table_pour'
         ],
         batch: {
-            item: 'kubejs:mana_glass_batch'
+            item: 'tfcreborn:mana_glass_batch'
         },
         result: {
             item: 'botania:mana_glass_pane'
@@ -633,7 +633,7 @@ ServerEvents.recipes(event => {
             'table_pour'
         ],
         batch: {
-            item: 'kubejs:alf_glass_batch'
+            item: 'tfcreborn:alf_glass_batch'
         },
         result: {
             item: 'botania:elf_glass_pane'
@@ -719,7 +719,7 @@ ServerEvents.recipes(event => {
         'botania:manaweave_cloth',
         '12x botania:mana_string',
         12,
-        'kubejs:block/manaweave_cloth'
+        'tfcreborn:block/manaweave_cloth'
     )
 
     // Smokey Quartz
@@ -1114,7 +1114,7 @@ ServerEvents.recipes(event => {
     event.replaceInput(
         {id: 'botania:ender_dagger'},
         'botania:manasteel_ingot',
-        'kubejs:metal/knife_blade/manasteel'
+        'tfcreborn:metal/knife_blade/manasteel'
     )
 
     // Vitreous Pickaxe
@@ -1159,10 +1159,10 @@ ServerEvents.recipes(event => {
             'bend_last'
         ]
     ).tier(4)
-    tfc.heating('botania:thorn_chakram', 1535).resultFluid(Fluid.of('kubejs:metal/terrasteel', 100))
+    tfc.heating('botania:thorn_chakram', 1535).resultFluid(Fluid.of('tfcreborn:metal/terrasteel', 100))
 
     // Flare Chakram
-    tfc.heating('botania:flare_chakram', 1535).resultFluid(Fluid.of('kubejs:metal/terrasteel', 100))
+    tfc.heating('botania:flare_chakram', 1535).resultFluid(Fluid.of('tfcreborn:metal/terrasteel', 100))
 
     // Mana Mirror
     event.remove({id: 'botania:mana_mirror'})
@@ -1418,7 +1418,7 @@ ServerEvents.recipes(event => {
             'saw'
         ],
         batch: {
-            item: 'kubejs:mana_glass_batch'
+            item: 'tfcreborn:mana_glass_batch'
         },
         result: {
             item: 'botania:vial'
@@ -1437,7 +1437,7 @@ ServerEvents.recipes(event => {
             'saw'
         ],
         batch: {
-            item: 'kubejs:alf_glass_batch'
+            item: 'tfcreborn:alf_glass_batch'
         },
         result: {
             item: 'botania:flask'
@@ -1452,7 +1452,7 @@ ServerEvents.recipes(event => {
             'basin_pour'
         ],
         batch: {
-            item: 'kubejs:mana_glass_batch'
+            item: 'tfcreborn:mana_glass_batch'
         },
         result: {
             item: 'botania:mana_glass'
@@ -1467,7 +1467,7 @@ ServerEvents.recipes(event => {
             'basin_pour'
         ],
         batch: {
-            item: 'kubejs:alf_glass_batch'
+            item: 'tfcreborn:alf_glass_batch'
         },
         result: {
             item: 'botania:elf_glass'

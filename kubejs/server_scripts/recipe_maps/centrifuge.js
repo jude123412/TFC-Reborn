@@ -189,7 +189,7 @@ ServerEvents.recipes(event => {
                 chance: 0.90
             },
             {
-                item: 'kubejs:powder/nitrated_blasting_mixture',
+                item: 'tfcreborn:powder/nitrated_blasting_mixture',
                 chance: 0.40
             },
             {

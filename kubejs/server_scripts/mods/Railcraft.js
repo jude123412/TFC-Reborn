@@ -438,7 +438,7 @@ ServerEvents.recipes(event => {
         ],
         {
             C: '#tfc:fireclay/carbon',
-            B: 'kubejs:ceramic/refactory_brick',
+            B: 'tfcreborn:ceramic/refactory_brick',
             F: '#tfc:starts_fires_with_durability'
         }
     )
@@ -702,14 +702,14 @@ ServerEvents.recipes(event => {
             {
                 probability: 1.00,
                 result: {
-                    item: 'kubejs:slag'
+                    item: 'tfcreborn:slag'
                 },
                 count: 4
             },
             {
                 probability: 0.50,
                 result: {
-                    item: 'kubejs:slag'
+                    item: 'tfcreborn:slag'
                 },
                 count: 2
             }
@@ -739,14 +739,14 @@ ServerEvents.recipes(event => {
             {
                 probability: 1.00,
                 result: {
-                    item: 'kubejs:slag'
+                    item: 'tfcreborn:slag'
                 },
                 count: 4
             },
             {
                 probability: 0.50,
                 result: {
-                    item: 'kubejs:slag'
+                    item: 'tfcreborn:slag'
                 },
                 count: 2
             }
@@ -1046,7 +1046,7 @@ ServerEvents.recipes(event => {
             'S'
         ],
         {
-            H: 'kubejs:metal/spike_maul_head/iron',
+            H: 'tfcreborn:metal/spike_maul_head/iron',
             S: '#forge:rods/wooden',
         }
     )
@@ -1063,7 +1063,7 @@ ServerEvents.recipes(event => {
             'S'
         ],
         {
-            H: 'kubejs:metal/spike_maul_head/steel',
+            H: 'tfcreborn:metal/spike_maul_head/steel',
             S: '#forge:rods/wooden',
         }
     )
@@ -1080,7 +1080,7 @@ ServerEvents.recipes(event => {
             'S'
         ],
         {
-            H: 'kubejs:metal/spike_maul_head/diamond',
+            H: 'tfcreborn:metal/spike_maul_head/diamond',
             S: '#forge:rods/wooden',
         }
     )
@@ -1097,7 +1097,7 @@ ServerEvents.recipes(event => {
             'S'
         ],
         {
-            H: 'kubejs:metal/unfinished_crowbar/iron',
+            H: 'tfcreborn:metal/unfinished_crowbar/iron',
             S: '#forge:dyes/red',
         }
     )
@@ -1114,7 +1114,7 @@ ServerEvents.recipes(event => {
             'S'
         ],
         {
-            H: 'kubejs:metal/unfinished_crowbar/steel',
+            H: 'tfcreborn:metal/unfinished_crowbar/steel',
             S: '#forge:dyes/red',
         }
     )
@@ -1131,7 +1131,7 @@ ServerEvents.recipes(event => {
             'S'
         ],
         {
-            H: 'kubejs:metal/unfinished_crowbar/diamond',
+            H: 'tfcreborn:metal/unfinished_crowbar/diamond',
             S: '#forge:dyes/blue',
         }
     )

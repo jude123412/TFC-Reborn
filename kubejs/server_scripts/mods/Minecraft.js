@@ -83,8 +83,8 @@ ServerEvents.recipes(event => {
     // Elytra
     tfc.welding(
         TFC.itemStackProvider.of('minecraft:elytra'),
-        Ingredient.of('kubejs:elytra/left_wing'),
-        Ingredient.of('kubejs:elytra/right_wing'),
+        Ingredient.of('tfcreborn:elytra/left_wing'),
+        Ingredient.of('tfcreborn:elytra/right_wing'),
         3
     )
 
@@ -616,7 +616,7 @@ ServerEvents.recipes(event => {
             'NPN'
         ],
         {
-            N: 'kubejs:powder/nitrated_blasting_mixture',
+            N: 'tfcreborn:powder/nitrated_blasting_mixture',
             S: '#bsa:bindings/strong',
             P: '#forge:paper'
         }

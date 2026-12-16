@@ -58,7 +58,7 @@ ServerEvents.recipes(event => {
                 1,
                 [
                     {
-                        item: 'kubejs:powder/wood',
+                        item: 'tfcreborn:powder/wood',
                         chance: 0.11
                     }
                 ]
@@ -170,14 +170,14 @@ ServerEvents.recipes(event => {
             create.cutting(
                 [
                     Item.of(t.support, 3),
-                    'kubejs:powder/wood'
+                    'tfcreborn:powder/wood'
                 ],
                 t.stripped_log
             )
             create.cutting(
                 [
                     Item.of(t.support, 3),
-                    'kubejs:powder/wood'
+                    'tfcreborn:powder/wood'
                 ],
                 t.stripped_wood
             )
@@ -192,7 +192,7 @@ ServerEvents.recipes(event => {
                     },
                     {
                         output: {
-                            item: 'kubejs:powder/wood'
+                            item: 'tfcreborn:powder/wood'
                         },
                         stripping: false
                     }
@@ -222,7 +222,7 @@ ServerEvents.recipes(event => {
                     },
                     {
                         output: {
-                            item: 'kubejs:powder/wood'
+                            item: 'tfcreborn:powder/wood'
                         },
                         stripping: false
                     }
@@ -254,7 +254,7 @@ ServerEvents.recipes(event => {
                 },
                 secondaryChance: 1.0,
                 secondaryOutput: {
-                    item: 'kubejs:powder/wood'
+                    item: 'tfcreborn:powder/wood'
                 }
             })
             event.custom({
@@ -270,7 +270,7 @@ ServerEvents.recipes(event => {
                 },
                 secondaryChance: 1.0,
                 secondaryOutput: {
-                    item: 'kubejs:powder/wood'
+                    item: 'tfcreborn:powder/wood'
                 }
             })
         }
@@ -282,7 +282,7 @@ ServerEvents.recipes(event => {
                 BlockPredicate.of(t.stripped_log)
             ).post([ 
                 Post.drop_item(Item.of(t.lumber, 4)),
-                Post.drop_item(Item.of('kubejs:powder/wood')),
+                Post.drop_item(Item.of('tfcreborn:powder/wood')),
                 Post.place('minecraft:air'),
                 Post.damage_item()
             ])
@@ -291,14 +291,14 @@ ServerEvents.recipes(event => {
                 BlockPredicate.of(t.stripped_wood)
             ).post([ 
                 Post.drop_item(Item.of(t.lumber, 4)),
-                Post.drop_item(Item.of('kubejs:powder/wood')),
+                Post.drop_item(Item.of('tfcreborn:powder/wood')),
                 Post.place('minecraft:air'),
                 Post.damage_item()
             ])
             create.cutting(
                 [
                     Item.of(t.lumber, 4),
-                    'kubejs:powder/wood'
+                    'tfcreborn:powder/wood'
                 ],
                 t.support
             )
@@ -307,7 +307,7 @@ ServerEvents.recipes(event => {
                 secondaries: [
                     {
                         output: {
-                            item: 'kubejs:powder/wood'
+                            item: 'tfcreborn:powder/wood'
                         },
                         stripping: false
                     }
@@ -336,7 +336,7 @@ ServerEvents.recipes(event => {
                 },
                 secondaryChance: 1.0,
                 secondaryOutput: {
-                    item: 'kubejs:powder/wood'
+                    item: 'tfcreborn:powder/wood'
                 }
             })
         }

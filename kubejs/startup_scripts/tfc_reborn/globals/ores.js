@@ -11,22 +11,22 @@ global.ores = {
         normal_ore_piece: 'firmalife:ore/normal_chromite',
         rich_ore_piece: 'firmalife:ore/rich_chromite',
 
-        ore_powder: 'kubejs:powder/chromite',
-        ore_refined_powder: 'kubejs:refined/chromite',
-        ore_roasted_powder: 'kubejs:roasted/chromite',
-        ore_pellet: 'kubejs:pellet/chromite',
-        ore_compressed_powder: 'kubejs:compressed/chromite',
-        ore_roasted_brick: 'kubejs:roasted_brick/chromite',
+        ore_powder: 'tfcreborn:powder/chromite',
+        ore_refined_powder: 'tfcreborn:refined/chromite',
+        ore_roasted_powder: 'tfcreborn:roasted/chromite',
+        ore_pellet: 'tfcreborn:pellet/chromite',
+        ore_compressed_powder: 'tfcreborn:compressed/chromite',
+        ore_roasted_brick: 'tfcreborn:roasted_brick/chromite',
         ore_cut_gem: null,
         gem_ore_piece: null,
         
         ore_slurry_color: 0xB4B0A7,
-        ore_slurry: 'kubejs:slurry/chromite',
+        ore_slurry: 'tfcreborn:slurry/chromite',
         ore_metal: 'chromium',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/sphalerite',
-        ore_sand: 'kubejs:ore_sand/chromite'
+        ore_sand: 'tfcreborn:ore_sand/chromite'
     },
     bauxite: {
         ore_gem: null,
@@ -41,20 +41,20 @@ global.ores = {
         gem_ore_piece: null,
 
         ore_powder: 'tfc_ie_addon:powder/bauxite',
-        ore_refined_powder: 'kubejs:refined/bauxite',
-        ore_roasted_powder: 'kubejs:roasted/bauxite',
-        ore_pellet: 'kubejs:pellet/bauxite',
-        ore_compressed_powder: 'kubejs:compressed/bauxite',
-        ore_roasted_brick: 'kubejs:roasted_brick/bauxite',
+        ore_refined_powder: 'tfcreborn:refined/bauxite',
+        ore_roasted_powder: 'tfcreborn:roasted/bauxite',
+        ore_pellet: 'tfcreborn:pellet/bauxite',
+        ore_compressed_powder: 'tfcreborn:compressed/bauxite',
+        ore_roasted_brick: 'tfcreborn:roasted_brick/bauxite',
         ore_cut_gem: null,
         
         ore_slurry_color: 0xCF6659,
-        ore_slurry: 'kubejs:slurry/bauxite',
+        ore_slurry: 'tfcreborn:slurry/bauxite',
         ore_metal: 'aluminum',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/hematite',
-        ore_sand: 'kubejs:ore_sand/bauxite'
+        ore_sand: 'tfcreborn:ore_sand/bauxite'
     },
     galena: {
         ore_gem: null,
@@ -69,20 +69,20 @@ global.ores = {
         gem_ore_piece: null,
 
         ore_powder: 'tfc_ie_addon:powder/galena',
-        ore_refined_powder: 'kubejs:refined/galena',
-        ore_roasted_powder: 'kubejs:roasted/galena',
-        ore_pellet: 'kubejs:pellet/galena',
-        ore_compressed_powder: 'kubejs:compressed/galena',
-        ore_roasted_brick: 'kubejs:roasted_brick/galena',
+        ore_refined_powder: 'tfcreborn:refined/galena',
+        ore_roasted_powder: 'tfcreborn:roasted/galena',
+        ore_pellet: 'tfcreborn:pellet/galena',
+        ore_compressed_powder: 'tfcreborn:compressed/galena',
+        ore_roasted_brick: 'tfcreborn:roasted_brick/galena',
         ore_cut_gem: null,
         
         ore_slurry_color: 0x756B7B,
-        ore_slurry: 'kubejs:slurry/galena',
+        ore_slurry: 'tfcreborn:slurry/galena',
         ore_metal: 'lead',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/native_silver',
-        ore_sand: 'kubejs:ore_sand/galena'
+        ore_sand: 'tfcreborn:ore_sand/galena'
     },
     uraninite: {
         ore_gem: null,
@@ -97,20 +97,20 @@ global.ores = {
         gem_ore_piece: null,
 
         ore_powder: 'tfc_ie_addon:powder/uraninite',
-        ore_refined_powder: 'kubejs:refined/uraninite',
-        ore_roasted_powder: 'kubejs:roasted/uraninite',
-        ore_pellet: 'kubejs:pellet/uraninite',
-        ore_compressed_powder: 'kubejs:compressed/uraninite',
-        ore_roasted_brick: 'kubejs:roasted_brick/uraninite',
+        ore_refined_powder: 'tfcreborn:refined/uraninite',
+        ore_roasted_powder: 'tfcreborn:roasted/uraninite',
+        ore_pellet: 'tfcreborn:pellet/uraninite',
+        ore_compressed_powder: 'tfcreborn:compressed/uraninite',
+        ore_roasted_brick: 'tfcreborn:roasted_brick/uraninite',
         ore_cut_gem: null,
         
         ore_slurry_color: 0x719059,
-        ore_slurry: 'kubejs:slurry/uraninite',
+        ore_slurry: 'tfcreborn:slurry/uraninite',
         ore_metal: 'uranium',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc_ie_addon:powder/galena',
-        ore_sand: 'kubejs:ore_sand/uraninite'
+        ore_sand: 'tfcreborn:ore_sand/uraninite'
     },
     native_copper: {
         ore_gem: null,
@@ -127,18 +127,18 @@ global.ores = {
         ore_powder: 'tfc:powder/native_copper',
         ore_refined_powder: 'tfcoreprocessing:refined/native_copper',
         ore_roasted_powder: 'tfcoreprocessing:roasted/native_copper',
-        ore_pellet: 'kubejs:pellet/native_copper',
+        ore_pellet: 'tfcreborn:pellet/native_copper',
         ore_compressed_powder: 'tfcoreprocessing:compressed/native_copper',
         ore_roasted_brick: 'tfcoreprocessing:roasted_brick/native_copper',
         ore_cut_gem: null,
         
         ore_slurry_color: 0xD98050,
-        ore_slurry: 'kubejs:slurry/native_copper',
+        ore_slurry: 'tfcreborn:slurry/native_copper',
         ore_metal: 'copper',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/native_gold',
-        ore_sand: 'kubejs:ore_sand/native_copper'
+        ore_sand: 'tfcreborn:ore_sand/native_copper'
     },
     native_gold: {
         ore_gem: null,
@@ -155,18 +155,18 @@ global.ores = {
         ore_powder: 'tfc:powder/native_gold',
         ore_refined_powder: 'tfcoreprocessing:refined/native_gold',
         ore_roasted_powder: 'tfcoreprocessing:roasted/native_gold',
-        ore_pellet: 'kubejs:pellet/native_gold',
+        ore_pellet: 'tfcreborn:pellet/native_gold',
         ore_compressed_powder: 'tfcoreprocessing:compressed/native_gold',
         ore_roasted_brick: 'tfcoreprocessing:roasted_brick/native_gold',
         ore_cut_gem: null,
         
         ore_slurry_color: 0xDBA81D,
-        ore_slurry: 'kubejs:slurry/native_gold',
+        ore_slurry: 'tfcreborn:slurry/native_gold',
         ore_metal: 'gold',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/native_silver',
-        ore_sand: 'kubejs:ore_sand/native_gold'
+        ore_sand: 'tfcreborn:ore_sand/native_gold'
     },
     hematite: {
         ore_gem: null,
@@ -183,18 +183,18 @@ global.ores = {
         ore_powder: 'tfc:powder/hematite',
         ore_refined_powder: 'tfcoreprocessing:refined/hematite',
         ore_roasted_powder: 'tfcoreprocessing:roasted/hematite',
-        ore_pellet: 'kubejs:pellet/hematite',
+        ore_pellet: 'tfcreborn:pellet/hematite',
         ore_compressed_powder: 'tfcoreprocessing:compressed/hematite',
         ore_roasted_brick: 'tfcoreprocessing:roasted_brick/hematite',
         ore_cut_gem: null,
         
         ore_slurry_color: 0x974E50,
-        ore_slurry: 'kubejs:slurry/hematite',
+        ore_slurry: 'tfcreborn:slurry/hematite',
         ore_metal: 'cast_iron',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/garnierite',
-        ore_sand: 'kubejs:ore_sand/hematite'
+        ore_sand: 'tfcreborn:ore_sand/hematite'
     },
     native_silver: {
         ore_gem: null,
@@ -211,18 +211,18 @@ global.ores = {
         ore_powder: 'tfc:powder/native_silver',
         ore_refined_powder: 'tfcoreprocessing:refined/native_silver',
         ore_roasted_powder: 'tfcoreprocessing:roasted/native_silver',
-        ore_pellet: 'kubejs:pellet/native_silver',
+        ore_pellet: 'tfcreborn:pellet/native_silver',
         ore_compressed_powder: 'tfcoreprocessing:compressed/native_silver',
         ore_roasted_brick: 'tfcoreprocessing:roasted_brick/native_silver',
         ore_cut_gem: null,
         
         ore_slurry_color: 0xBEC3D3,
-        ore_slurry: 'kubejs:slurry/native_silver',
+        ore_slurry: 'tfcreborn:slurry/native_silver',
         ore_metal: 'silver',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/native_gold',
-        ore_sand: 'kubejs:ore_sand/native_silver'
+        ore_sand: 'tfcreborn:ore_sand/native_silver'
     },
     cassiterite: {
         ore_gem: null,
@@ -239,18 +239,18 @@ global.ores = {
         ore_powder: 'tfc:powder/cassiterite',
         ore_refined_powder: 'tfcoreprocessing:refined/cassiterite',
         ore_roasted_powder: 'tfcoreprocessing:roasted/cassiterite',
-        ore_pellet: 'kubejs:pellet/cassiterite',
+        ore_pellet: 'tfcreborn:pellet/cassiterite',
         ore_compressed_powder: 'tfcoreprocessing:compressed/cassiterite',
         ore_roasted_brick: 'tfcoreprocessing:roasted_brick/cassiterite',
         ore_cut_gem: null,
         
         ore_slurry_color: 0x837D69,
-        ore_slurry: 'kubejs:slurry/cassiterite',
+        ore_slurry: 'tfcreborn:slurry/cassiterite',
         ore_metal: 'tin',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/hematite',
-        ore_sand: 'kubejs:ore_sand/cassiterite'
+        ore_sand: 'tfcreborn:ore_sand/cassiterite'
     },
     bismuthinite: {
         ore_gem: null,
@@ -267,18 +267,18 @@ global.ores = {
         ore_powder: 'tfc:powder/bismuthinite',
         ore_refined_powder: 'tfcoreprocessing:refined/bismuthinite',
         ore_roasted_powder: 'tfcoreprocessing:roasted/bismuthinite',
-        ore_pellet: 'kubejs:pellet/bismuthinite',
+        ore_pellet: 'tfcreborn:pellet/bismuthinite',
         ore_compressed_powder: 'tfcoreprocessing:compressed/bismuthinite',
         ore_roasted_brick: 'tfcoreprocessing:roasted_brick/bismuthinite',
         ore_cut_gem: null,
         
         ore_slurry_color: 0x407D41,
-        ore_slurry: 'kubejs:slurry/bismuthinite',
+        ore_slurry: 'tfcreborn:slurry/bismuthinite',
         ore_metal: 'bismuth',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/native_silver',
-        ore_sand: 'kubejs:ore_sand/bismuthinite'
+        ore_sand: 'tfcreborn:ore_sand/bismuthinite'
     },
     garnierite: {
         ore_gem: null,
@@ -295,18 +295,18 @@ global.ores = {
         ore_powder: 'tfc:powder/garnierite',
         ore_refined_powder: 'tfcoreprocessing:refined/garnierite',
         ore_roasted_powder: 'tfcoreprocessing:roasted/garnierite',
-        ore_pellet: 'kubejs:pellet/garnierite',
+        ore_pellet: 'tfcreborn:pellet/garnierite',
         ore_compressed_powder: 'tfcoreprocessing:compressed/garnierite',
         ore_roasted_brick: 'tfcoreprocessing:roasted_brick/garnierite',
         ore_cut_gem: null,
         
         ore_slurry_color: 0x254B2B,
-        ore_slurry: 'kubejs:slurry/garnierite',
+        ore_slurry: 'tfcreborn:slurry/garnierite',
         ore_metal: 'nickel',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/magnetite',
-        ore_sand: 'kubejs:ore_sand/garnierite'
+        ore_sand: 'tfcreborn:ore_sand/garnierite'
     },
     malachite: {
         ore_gem: null,
@@ -323,18 +323,18 @@ global.ores = {
         ore_powder: 'tfc:powder/malachite',
         ore_refined_powder: 'tfcoreprocessing:refined/malachite',
         ore_roasted_powder: 'tfcoreprocessing:roasted/malachite',
-        ore_pellet: 'kubejs:pellet/malachite',
+        ore_pellet: 'tfcreborn:pellet/malachite',
         ore_compressed_powder: 'tfcoreprocessing:compressed/malachite',
         ore_roasted_brick: 'tfcoreprocessing:roasted_brick/malachite',
         ore_cut_gem: null,
         
         ore_slurry_color: 0x4B756F,
-        ore_slurry: 'kubejs:slurry/malachite',
+        ore_slurry: 'tfcreborn:slurry/malachite',
         ore_metal: 'copper',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/native_gold',
-        ore_sand: 'kubejs:ore_sand/malachite'
+        ore_sand: 'tfcreborn:ore_sand/malachite'
     },
     magnetite: {
         ore_gem: null,
@@ -351,18 +351,18 @@ global.ores = {
         ore_powder: 'tfc:powder/magnetite',
         ore_refined_powder: 'tfcoreprocessing:refined/magnetite',
         ore_roasted_powder: 'tfcoreprocessing:roasted/magnetite',
-        ore_pellet: 'kubejs:pellet/magnetite',
+        ore_pellet: 'tfcreborn:pellet/magnetite',
         ore_compressed_powder: 'tfcoreprocessing:compressed/magnetite',
         ore_roasted_brick: 'tfcoreprocessing:roasted_brick/magnetite',
         ore_cut_gem: null,
         
         ore_slurry_color: 0x7D8080,
-        ore_slurry: 'kubejs:slurry/magnetite',
+        ore_slurry: 'tfcreborn:slurry/magnetite',
         ore_metal: 'cast_iron',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/garnierite',
-        ore_sand: 'kubejs:ore_sand/magnetite'
+        ore_sand: 'tfcreborn:ore_sand/magnetite'
     },
     limonite: {
         ore_gem: null,
@@ -379,18 +379,18 @@ global.ores = {
         ore_powder: 'tfc:powder/limonite',
         ore_refined_powder: 'tfcoreprocessing:refined/limonite',
         ore_roasted_powder: 'tfcoreprocessing:roasted/limonite',
-        ore_pellet: 'kubejs:pellet/limonite',
+        ore_pellet: 'tfcreborn:pellet/limonite',
         ore_compressed_powder: 'tfcoreprocessing:compressed/limonite',
         ore_roasted_brick: 'tfcoreprocessing:roasted_brick/limonite',
         ore_cut_gem: null,
         
         ore_slurry_color: 0x8D6737,
-        ore_slurry: 'kubejs:slurry/limonite',
+        ore_slurry: 'tfcreborn:slurry/limonite',
         ore_metal: 'cast_iron',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/garnierite',
-        ore_sand: 'kubejs:ore_sand/limonite'
+        ore_sand: 'tfcreborn:ore_sand/limonite'
     },
     sphalerite: {
         ore_gem: null,
@@ -407,18 +407,18 @@ global.ores = {
         ore_powder: 'tfc:powder/sphalerite',
         ore_refined_powder: 'tfcoreprocessing:refined/sphalerite',
         ore_roasted_powder: 'tfcoreprocessing:roasted/sphalerite',
-        ore_pellet: 'kubejs:pellet/sphalerite',
+        ore_pellet: 'tfcreborn:pellet/sphalerite',
         ore_compressed_powder: 'tfcoreprocessing:compressed/sphalerite',
         ore_roasted_brick: 'tfcoreprocessing:roasted_brick/sphalerite',
         ore_cut_gem: null,
         
         ore_slurry_color: 0x706F6C,
-        ore_slurry: 'kubejs:slurry/sphalerite',
+        ore_slurry: 'tfcreborn:slurry/sphalerite',
         ore_metal: 'zinc',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/hematite',
-        ore_sand: 'kubejs:ore_sand/sphalerite'
+        ore_sand: 'tfcreborn:ore_sand/sphalerite'
     },
     tetrahedrite: {
         ore_gem: null,
@@ -435,18 +435,18 @@ global.ores = {
         ore_powder: 'tfc:powder/tetrahedrite',
         ore_refined_powder: 'tfcoreprocessing:refined/tetrahedrite',
         ore_roasted_powder: 'tfcoreprocessing:roasted/tetrahedrite',
-        ore_pellet: 'kubejs:pellet/tetrahedrite',
+        ore_pellet: 'tfcreborn:pellet/tetrahedrite',
         ore_compressed_powder: 'tfcoreprocessing:compressed/tetrahedrite',
         ore_roasted_brick: 'tfcoreprocessing:roasted_brick/tetrahedrite',
         ore_cut_gem: null,
         
         ore_slurry_color: 0x838482,
-        ore_slurry: 'kubejs:slurry/tetrahedrite',
+        ore_slurry: 'tfcreborn:slurry/tetrahedrite',
         ore_metal: 'copper',
 
         ore_gem_primary_output_count: null,
         ore_secondary_powder: 'tfc:powder/native_silver',
-        ore_sand: 'kubejs:ore_sand/tetrahedrite'
+        ore_sand: 'tfcreborn:ore_sand/tetrahedrite'
     },
     bituminous_coal: {
         ore_gem: 'tfc:ore/bituminous_coal',
@@ -460,7 +460,7 @@ global.ores = {
         rich_ore_piece: null,
         gem_ore_piece: 'tfc:ore/bituminous_coal',
 
-        ore_powder: 'kubejs:powder/coal',
+        ore_powder: 'tfcreborn:powder/coal',
         ore_refined_powder: null,
         ore_roasted_powder: null,
         ore_pellet: null,
@@ -488,7 +488,7 @@ global.ores = {
         rich_ore_piece: null,
         gem_ore_piece: 'tfc:ore/lignite',
 
-        ore_powder: 'kubejs:powder/coal',
+        ore_powder: 'tfcreborn:powder/coal',
         ore_refined_powder: null,
         ore_roasted_powder: null,
         ore_pellet: null,
@@ -516,7 +516,7 @@ global.ores = {
         rich_ore_piece: null,
         gem_ore_piece: 'tfc:ore/gypsum',
 
-        ore_powder: 'kubejs:powder/gypsum',
+        ore_powder: 'tfcreborn:powder/gypsum',
         ore_refined_powder: null,
         ore_roasted_powder: null,
         ore_pellet: null,
@@ -1009,7 +1009,7 @@ global.ores = {
         ore_sand: null
     },
     apatite: {
-        ore_gem: 'kubejs:ore/apatite',
+        ore_gem: 'tfcreborn:ore/apatite',
         ore_poor: null,
         ore_normal: null,
         ore_rich: null,
@@ -1018,9 +1018,9 @@ global.ores = {
         poor_ore_piece: null,
         normal_ore_piece: null,
         rich_ore_piece: null,
-        gem_ore_piece: 'kubejs:ore/apatite',
+        gem_ore_piece: 'tfcreborn:ore/apatite',
 
-        ore_powder: 'kubejs:powder/apatite',
+        ore_powder: 'tfcreborn:powder/apatite',
         ore_refined_powder: null,
         ore_roasted_powder: null,
         ore_pellet: null,

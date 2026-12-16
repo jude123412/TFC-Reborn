@@ -12,23 +12,23 @@ TFCEvents.data(event => {
                 m.double_ingot,
                 m.sheet,
                 m.tier,
-                `kubejs:${metal}`
+                `tfcreborn:${metal}`
             )
         }
 
-        if (m.ingot && (m.ingot.startsWith('kubejs:') || !m.ingot.startsWith('terrafirmacraft:') && !m.ingot.startsWith('firmalife:') && !m.ingot.startsWith('rosia:'))) {
+        if (m.ingot && (m.ingot.startsWith('tfcreborn:') || !m.ingot.startsWith('terrafirmacraft:') && !m.ingot.startsWith('firmalife:') && !m.ingot.startsWith('rosia:'))) {
             event.itemHeat(m.ingot, m.capacity, m.work, m.weld)
         }
 
-        if (m.double_ingot && m.double_ingot.startsWith('kubejs:')) {
+        if (m.double_ingot && m.double_ingot.startsWith('tfcreborn:')) {
             event.itemHeat(m.double_ingot, m.capacity * 2, m.work, m.weld)
         }
 
-        if (m.sheet && m.sheet.startsWith('kubejs:')) {
+        if (m.sheet && m.sheet.startsWith('tfcreborn:')) {
             event.itemHeat(m.sheet, m.capacity * 2, m.work, m.weld)
         }
 
-        if (m.double_sheet && m.double_sheet.startsWith('kubejs:')) {
+        if (m.double_sheet && m.double_sheet.startsWith('tfcreborn:')) {
             event.itemHeat(m.double_sheet, m.capacity * 4, m.work, m.weld)
             event.itemSize(m.double_sheet, 'large', 'heavy')
         }
@@ -54,19 +54,19 @@ TFCEvents.data(event => {
         }
 
         // Rod
-        if (m.rod && m.rod.startsWith('kubejs:')) {
+        if (m.rod && m.rod.startsWith('tfcreborn:')) {
             event.itemHeat(m.rod, m.capacity / 2, m.work, m.weld)
             event.itemSize(m.rod, 'normal', 'light')
         }
 
         // Nugget
-        if (m.nugget && (m.nugget.startsWith('kubejs:') ||!m.nugget.startsWith('terrafirmacraft:') && !m.nugget.startsWith('firmalife:') && !m.nugget.startsWith('rosia:'))) {
+        if (m.nugget && (m.nugget.startsWith('tfcreborn:') ||!m.nugget.startsWith('terrafirmacraft:') && !m.nugget.startsWith('firmalife:') && !m.nugget.startsWith('rosia:'))) {
             event.itemHeat(m.nugget, m.capacity, m.work, m.weld)
             event.itemSize(m.nugget, 'small', 'light')
         }
 
         // Dust
-        if (m.dust && m.dust.startsWith('kubejs:')) {
+        if (m.dust && m.dust.startsWith('tfcreborn:')) {
             event.itemHeat(m.dust, m.capacity, m.work, m.weld)
             event.itemSize(m.dust, 'normal', 'medium')
         }
@@ -137,19 +137,19 @@ TFCEvents.data(event => {
             event.itemHeat(m.unfinished_boots, m.capacity * 2, m.work, m.weld)
         }
 
-        if (m.block && m.block.startsWith('kubejs:')) {
+        if (m.block && m.block.startsWith('tfcreborn:')) {
             event.itemHeat(m.block, m.capacity * 3, m.work, m.weld)
         }
 
-        if (m.slab && m.slab.startsWith('kubejs:')) {
+        if (m.slab && m.slab.startsWith('tfcreborn:')) {
             event.itemHeat(m.block, m.capacity * 1.5, m.work, m.weld)
         }
 
-        if (m.stairs && m.stairs.startsWith('kubejs:')) {
+        if (m.stairs && m.stairs.startsWith('tfcreborn:')) {
             event.itemHeat(m.block, m.capacity * 2, m.work, m.weld)
         }
 
-        if (m.anvil && m.anvil.startsWith('kubejs:')) {
+        if (m.anvil && m.anvil.startsWith('tfcreborn:')) {
             event.itemHeat(m.anvil, 40.0, m.work, m.weld)
         }
     }
@@ -698,7 +698,7 @@ ServerEvents.recipes(event => {
                 }
             })
             
-            if (m.sheet.startsWith('kubejs:')) {
+            if (m.sheet.startsWith('tfcreborn:')) {
                 tfc.heating(m.sheet, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 200))
             }
@@ -920,7 +920,7 @@ ServerEvents.recipes(event => {
                 }
             })
 
-            if (m.rod.startsWith('kubejs:')) {
+            if (m.rod.startsWith('tfcreborn:')) {
                 tfc.heating(m.rod, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 50))
             }
@@ -994,7 +994,7 @@ ServerEvents.recipes(event => {
                 m.tier - 1
             )
 
-            if (m.double_sheet.startsWith('kubejs:')) {
+            if (m.double_sheet.startsWith('tfcreborn:')) {
                 tfc.heating(m.double_sheet, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 400))
             }

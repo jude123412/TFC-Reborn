@@ -1,7 +1,7 @@
 JEIKubeJSEvents.registerCategories(event => {
 
     // Railcraft Fluid Boiler Fuel
-    event.create('kubejs:railcraft_fluid_boiler', cat => cat
+    event.create('tfcreborn:railcraft_fluid_boiler', cat => cat
         .title(Text.of('Fluid Boiler Fuels'))
         .icon('railcraft:fluid_fueled_firebox')
         .size(90, 50)
@@ -14,8 +14,8 @@ JEIKubeJSEvents.registerCategories(event => {
     )
 
     // TFC Ore Veins
-    event.create('kubejs:tfc_ore_veins', cat => cat
-        .title(Text.translate('jei.kubejs.tfc_ore_veins.category'))
+    event.create('tfcreborn:tfc_ore_veins', cat => cat
+        .title(Text.translate('jei.tfcreborn.tfc_ore_veins.category'))
         .icon('tfc:metal/propick/copper')
         .catalyst('tfc:metal/propick/copper')
         .catalyst('tfc:metal/propick/bronze')
@@ -52,7 +52,7 @@ JEIKubeJSEvents.registerCategories(event => {
         .inputSlot('rock16', 130, 92)
         .text('title', 3, 0)
         .text('range', 38, 54)
-        .label(3, 54, Text.translate('jei.kubejs.tfc_ore_veins.height'))
-        .label(3, 64, Text.translate('jei.kubejs.tfc_ore_veins.stone'))
+        .label(3, 54, Text.translate('jei.tfcreborn.tfc_ore_veins.height'))
+        .label(3, 64, Text.translate('jei.tfcreborn.tfc_ore_veins.stone'))
     )
 })

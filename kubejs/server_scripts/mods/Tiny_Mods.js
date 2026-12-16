@@ -134,8 +134,8 @@ ServerEvents.recipes(event => {
         ],
         {
             R: '#forge:rods/wrought_iron',
-            P: 'kubejs:illegal_gun_parts',
-            S: 'kubejs:gun_stock',
+            P: 'tfcreborn:illegal_gun_parts',
+            S: 'tfcreborn:gun_stock',
             G: '#forge:slimeballs'
         }
     )
@@ -157,8 +157,8 @@ ServerEvents.recipes(event => {
         ],
         {
             R: '#forge:rods/copper',
-            P: 'kubejs:illegal_gun_parts',
-            S: 'kubejs:gun_stock',
+            P: 'tfcreborn:illegal_gun_parts',
+            S: 'tfcreborn:gun_stock',
             G: '#forge:slimeballs'
         }
     )
@@ -173,8 +173,8 @@ ServerEvents.recipes(event => {
         ],
         {
             R: '#forge:rods/wrought_iron',
-            P: 'kubejs:illegal_gun_parts',
-            S: 'kubejs:gun_stock',
+            P: 'tfcreborn:illegal_gun_parts',
+            S: 'tfcreborn:gun_stock',
             G: '#forge:slimeballs'
         }
     )

@@ -1,8 +1,8 @@
 JEIKubeJSEvents.registerRecipes(event => {
 
     // Surface Chromium Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.surface_chromite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.surface_chromite'))
         .text('range', '40 - 130')
         .slot('ore1', 'firmalife:ore/small_chromite')
         .slot('ore2', 'firmalife:ore/poor_chromite')
@@ -21,8 +21,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Chromium Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.chromite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.chromite'))
         .text('range', '-64 - 20')
         .slot('ore1', 'firmalife:ore/small_chromite')
         .slot('ore2', 'firmalife:ore/poor_chromite')
@@ -40,8 +40,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Bauxite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.bauxite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.bauxite'))
         .text('range', '-64 - 100')
         .slot('ore1', 'tfc_ie_addon:ore/small_bauxite')
         .slot('ore2', 'tfc_ie_addon:ore/poor_bauxite')
@@ -63,8 +63,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Galena Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.galena'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.galena'))
         .text('range', '-64 - 75')
         .slot('ore1', 'tfc_ie_addon:ore/small_galena')
         .slot('ore2', 'tfc_ie_addon:ore/poor_galena')
@@ -86,8 +86,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Uraninite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.uraninite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.uraninite'))
         .text('range', '-64 - 20')
         .slot('ore1', 'tfc_ie_addon:ore/small_uraninite')
         .slot('ore2', 'tfc_ie_addon:ore/poor_uraninite')
@@ -106,8 +106,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Native Copper Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.native_copper'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.native_copper'))
         .text('range', '40 - 130')
         .slot('ore1', 'tfc:ore/small_native_copper')
         .slot('ore2', 'tfc:ore/poor_native_copper')
@@ -119,8 +119,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Native Gold Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.native_gold'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.native_gold'))
         .text('range', '-64 - 70')
         .slot('ore1', 'tfc:ore/small_native_gold')
         .slot('ore2', 'tfc:ore/poor_native_gold')
@@ -136,8 +136,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Hematite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.hematite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.hematite'))
         .text('range', '10 - 90')
         .slot('ore1', 'tfc:ore/small_hematite')
         .slot('ore2', 'tfc:ore/poor_hematite')
@@ -150,8 +150,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Surface Native Silver Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.surface_native_silver'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.surface_native_silver'))
         .text('range', '90 - 180')
         .slot('ore1', 'tfc:ore/small_native_silver')
         .slot('ore2', 'tfc:ore/poor_native_silver')
@@ -162,8 +162,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Native Silver Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.native_silver'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.native_silver'))
         .text('range', '-64 - 20')
         .slot('ore1', 'tfc:ore/small_native_silver')
         .slot('ore2', 'tfc:ore/poor_native_silver')
@@ -176,8 +176,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Cassiterite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.cassiterite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.cassiterite'))
         .text('range', '80 - 180')
         .slot('ore1', 'tfc:ore/small_cassiterite')
         .slot('ore2', 'tfc:ore/poor_cassiterite')
@@ -189,8 +189,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Surface Bismuthinite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.surface_bismuthinite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.surface_bismuthinite'))
         .text('range', '40 - 130')
         .slot('ore1', 'tfc:ore/small_bismuthinite')
         .slot('ore2', 'tfc:ore/poor_bismuthinite')
@@ -206,8 +206,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Bismuthinite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.bismuthinite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.bismuthinite'))
         .text('range', '-64 - 20')
         .slot('ore1', 'tfc:ore/small_bismuthinite')
         .slot('ore2', 'tfc:ore/poor_bismuthinite')
@@ -219,8 +219,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Garnierite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.garnierite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.garnierite'))
         .text('range', '-64 - 0')
         .slot('ore1', 'tfc:ore/small_garnierite')
         .slot('ore2', 'tfc:ore/poor_garnierite')
@@ -232,8 +232,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Malachite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.malachite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.malachite'))
         .text('range', '-30 - 130')
         .slot('ore1', 'tfc:ore/small_malachite')
         .slot('ore2', 'tfc:ore/poor_malachite')
@@ -246,8 +246,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )  
 
     // Magnetite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.magnetite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.magnetite'))
         .text('range', '10 - 90')
         .slot('ore1', 'tfc:ore/small_magnetite')
         .slot('ore2', 'tfc:ore/poor_magnetite')
@@ -263,8 +263,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
   
     // Limonite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.limonite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.limonite'))
         .text('range', '10 - 90')
         .slot('ore1', 'tfc:ore/small_limonite')
         .slot('ore2', 'tfc:ore/poor_limonite')
@@ -280,8 +280,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Surface Sphalerite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.surface_sphalerite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.surface_sphalerite'))
         .text('range', '40 - 130')
         .slot('ore1', 'tfc:ore/small_sphalerite')
         .slot('ore2', 'tfc:ore/poor_sphalerite')
@@ -294,8 +294,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Sphalerite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.sphalerite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.sphalerite'))
         .text('range', '-64 - 20')
         .slot('ore1', 'tfc:ore/small_sphalerite')
         .slot('ore2', 'tfc:ore/poor_sphalerite')
@@ -307,8 +307,8 @@ JEIKubeJSEvents.registerRecipes(event => {
     )
 
     // Tetrahedrite Vein
-    event.add('kubejs:tfc_ore_veins', r => r
-        .text('title', Text.translate('jei.kubejs.tfc_ore_veins.tetrahedrite'))
+    event.add('tfcreborn:tfc_ore_veins', r => r
+        .text('title', Text.translate('jei.tfcreborn.tfc_ore_veins.tetrahedrite'))
         .text('range', '-30 - 170')
         .slot('ore1', 'tfc:ore/small_tetrahedrite')
         .slot('ore2', 'tfc:ore/poor_tetrahedrite')

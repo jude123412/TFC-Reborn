@@ -136,7 +136,7 @@ ServerEvents.recipes(event => {
             C: '#forge:chests/wooden',
             L: 'buildcraftcore:marker_volume',
             R: 'buildcraftsilicon:redstone_chipset/iron',
-            F: 'kubejs:precision_machine_frame',
+            F: 'tfcreborn:precision_machine_frame',
             G: 'buildcraftcore:gears/gear_gold',
             T: '#tfc:workbenches'
             
@@ -156,7 +156,7 @@ ServerEvents.recipes(event => {
             C: '#forge:chests/wooden',
             L: 'buildcraftcore:marker_volume',
             R: 'buildcraftsilicon:redstone_chipset/iron',
-            F: 'kubejs:precision_machine_frame',
+            F: 'tfcreborn:precision_machine_frame',
             G: 'buildcraftcore:gears/gear_diamond',
             T: '#tfc:workbenches'
         }
@@ -175,7 +175,7 @@ ServerEvents.recipes(event => {
             C: 'buildcraftbuilders:blueprint',
             L: 'buildcraftcore:marker_volume',
             R: 'buildcraftsilicon:redstone_chipset/iron',
-            F: 'kubejs:precision_machine_frame',
+            F: 'tfcreborn:precision_machine_frame',
             G: 'buildcraftcore:gears/gear_diamond',
             T: '#tfc:workbenches'
         }
@@ -194,7 +194,7 @@ ServerEvents.recipes(event => {
             I: '#forge:ingots/wrought_iron',
             G: 'buildcraftcore:gears/gear_iron',
             B: '#tfc:bookshelves',
-            F: 'kubejs:precision_machine_frame'
+            F: 'tfcreborn:precision_machine_frame'
         }
     )
 
@@ -211,7 +211,7 @@ ServerEvents.recipes(event => {
             I: '#forge:ingots/wrought_iron',
             G: 'buildcraftcore:gears/gear_iron',
             B: '#forge:ingots/brick',
-            F: 'kubejs:precision_machine_frame'
+            F: 'tfcreborn:precision_machine_frame'
         }
     )
 
@@ -274,7 +274,7 @@ ServerEvents.recipes(event => {
         ],
         {
             W: '#forge:smooth_stone',
-            C: 'kubejs:engine_core',
+            C: 'tfcreborn:engine_core',
             G: 'buildcraftcore:gears/gear_stone',
             B: 'buildcraftsilicon:redstone_chipset/red'
         }
@@ -433,7 +433,7 @@ ServerEvents.recipes(event => {
             G: 'buildcraftcore:gears/gear_iron',
             R: '#forge:storage_blocks/redstone',
             C: 'buildcraftsilicon:redstone_chipset/iron',
-            P: 'kubejs:precision_machine_frame',
+            P: 'tfcreborn:precision_machine_frame',
             D: 'immersiveengineering:drillhead_steel'
         }
     )
@@ -466,7 +466,7 @@ ServerEvents.recipes(event => {
             I: '#forge:ingots/wrought_iron',
             G: 'buildcraftcore:gears/gear_diamond',
             B: 'buildcraftcore:gears/gear_gold',
-            F: 'kubejs:precision_machine_frame',
+            F: 'tfcreborn:precision_machine_frame',
             C: 'minecraft:map'
         }
     )
@@ -484,7 +484,7 @@ ServerEvents.recipes(event => {
             I: '#forge:ingots/wrought_iron',
             C: '#tfc:workbenches',
             B: 'buildcraftcore:gears/gear_gold',
-            F: 'kubejs:precision_machine_frame',
+            F: 'tfcreborn:precision_machine_frame',
             G: '#forge:chests/wooden'
         }
     )
@@ -502,7 +502,7 @@ ServerEvents.recipes(event => {
         type: 'tfc:barrel_sealed',
         input_item: {
             ingredient: {
-                item: 'kubejs:wooden_board'
+                item: 'tfcreborn:wooden_board'
             }
         },
         input_fluid: {
@@ -543,7 +543,7 @@ ServerEvents.recipes(event => {
         ],
         {
             R: '#forge:dusts/redstone',
-            C: 'kubejs:laser_core',
+            C: 'tfcreborn:laser_core',
             O: '#forge:obsidian'
         }
     )
@@ -807,7 +807,7 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:cobblestone',
-            F: 'kubejs:pipe_frame/cobblestone'
+            F: 'tfcreborn:pipe_frame/cobblestone'
         }
     )
 
@@ -829,7 +829,7 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/wood'
+                    item: 'tfcreborn:pipe_frame/wood'
                 }
             },
             result: {
@@ -848,7 +848,7 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/wood'
+            F: 'tfcreborn:pipe_frame/wood'
         }
     )
 
@@ -869,7 +869,7 @@ ServerEvents.recipes(event => {
                 ' A '
             ],
             key: {
-                A: { item: 'kubejs:pipe_frame/cobblestone' }
+                A: { item: 'tfcreborn:pipe_frame/cobblestone' }
             },
             result: {
                 item: 'buildcrafttransport:cobblestone_item',
@@ -887,7 +887,7 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/cobblestone'
+            F: 'tfcreborn:pipe_frame/cobblestone'
         }
     )
 
@@ -909,7 +909,7 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/stone'
+                    item: 'tfcreborn:pipe_frame/stone'
                 }
             },
             result: {
@@ -928,7 +928,7 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/stone'
+            F: 'tfcreborn:pipe_frame/stone'
         }
     )
 
@@ -950,7 +950,7 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/quartz'
+                    item: 'tfcreborn:pipe_frame/quartz'
                 }
             },
             result: {
@@ -969,7 +969,7 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/quartz'
+            F: 'tfcreborn:pipe_frame/quartz'
         }
     )
 
@@ -991,7 +991,7 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/iron'
+                    item: 'tfcreborn:pipe_frame/iron'
                 }
             },
             result: {
@@ -1010,7 +1010,7 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/iron'
+            F: 'tfcreborn:pipe_frame/iron'
         }
     )
 
@@ -1032,7 +1032,7 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/gold'
+                    item: 'tfcreborn:pipe_frame/gold'
                 }
             },
             result: {
@@ -1051,7 +1051,7 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/gold'
+            F: 'tfcreborn:pipe_frame/gold'
         }
     )
 
@@ -1073,7 +1073,7 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/clay'
+                    item: 'tfcreborn:pipe_frame/clay'
                 }
             },
             result: {
@@ -1092,7 +1092,7 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/clay'
+            F: 'tfcreborn:pipe_frame/clay'
         }
     )
 
@@ -1114,7 +1114,7 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/sandstone'
+                    item: 'tfcreborn:pipe_frame/sandstone'
                 }
             },
             result: {
@@ -1133,7 +1133,7 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/sandstone'
+            F: 'tfcreborn:pipe_frame/sandstone'
         }
     )
 
@@ -1155,10 +1155,10 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/obsidian'
+                    item: 'tfcreborn:pipe_frame/obsidian'
                 },
                 B: {
-                    item: 'kubejs:pipe_frame/cobblestone'
+                    item: 'tfcreborn:pipe_frame/cobblestone'
                 }
             },
             result: {
@@ -1177,8 +1177,8 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/obsidian',
-            P: 'kubejs:pipe_frame/cobblestone'  
+            F: 'tfcreborn:pipe_frame/obsidian',
+            P: 'tfcreborn:pipe_frame/cobblestone'  
         }
     )
 
@@ -1200,7 +1200,7 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/obsidian'
+                    item: 'tfcreborn:pipe_frame/obsidian'
                 }
             },
             result: {
@@ -1219,7 +1219,7 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/obsidian'
+            F: 'tfcreborn:pipe_frame/obsidian'
         }
     )
 
@@ -1241,7 +1241,7 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/diamond'
+                    item: 'tfcreborn:pipe_frame/diamond'
                 }
             },
             result: {
@@ -1260,7 +1260,7 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/diamond'
+            F: 'tfcreborn:pipe_frame/diamond'
         }
     )
 
@@ -1282,10 +1282,10 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/diamond'
+                    item: 'tfcreborn:pipe_frame/diamond'
                 },
                 B: {
-                    item: 'kubejs:pipe_frame/wood'
+                    item: 'tfcreborn:pipe_frame/wood'
                 }
             },
             result: {
@@ -1304,8 +1304,8 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/diamond',
-            P: 'kubejs:pipe_frame/wood'  
+            F: 'tfcreborn:pipe_frame/diamond',
+            P: 'tfcreborn:pipe_frame/wood'  
         }
     )
 
@@ -1327,7 +1327,7 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/lapis'
+                    item: 'tfcreborn:pipe_frame/lapis'
                 }
             },
             result: {
@@ -1346,7 +1346,7 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/lapis'
+            F: 'tfcreborn:pipe_frame/lapis'
         }
     )
 
@@ -1368,10 +1368,10 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/diamond'
+                    item: 'tfcreborn:pipe_frame/diamond'
                 },
                 B: {
-                    item: 'kubejs:pipe_frame/lapis'
+                    item: 'tfcreborn:pipe_frame/lapis'
                 }
             },
             result: {
@@ -1390,8 +1390,8 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/diamond',
-            P: 'kubejs:pipe_frame/lapis'  
+            F: 'tfcreborn:pipe_frame/diamond',
+            P: 'tfcreborn:pipe_frame/lapis'  
         }
     )
 
@@ -1413,10 +1413,10 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/emerald'
+                    item: 'tfcreborn:pipe_frame/emerald'
                 },
                 B: {
-                    item: 'kubejs:pipe_frame/lapis'
+                    item: 'tfcreborn:pipe_frame/lapis'
                 }
             },
             result: {
@@ -1435,8 +1435,8 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/emerald',
-            P: 'kubejs:pipe_frame/lapis'  
+            F: 'tfcreborn:pipe_frame/emerald',
+            P: 'tfcreborn:pipe_frame/lapis'  
         }
     )
 
@@ -1458,10 +1458,10 @@ ServerEvents.recipes(event => {
             ],
             key: {
                 A: {
-                    item: 'kubejs:pipe_frame/gold'
+                    item: 'tfcreborn:pipe_frame/gold'
                 },
                 B: {
-                    item: 'kubejs:pipe_frame/cobblestone'
+                    item: 'tfcreborn:pipe_frame/cobblestone'
                 }
             },
             result: {
@@ -1480,8 +1480,8 @@ ServerEvents.recipes(event => {
         ],
         {
             G: '#forge:glass_panes/colorless',
-            F: 'kubejs:pipe_frame/gold',
-            P: 'kubejs:pipe_frame/cobblestone'
+            F: 'tfcreborn:pipe_frame/gold',
+            P: 'tfcreborn:pipe_frame/cobblestone'
         }  
     )
 

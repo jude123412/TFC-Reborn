@@ -88,7 +88,7 @@ ServerEvents.recipes(event => {
             'S'
         ],
         {
-            H: 'kubejs:metal/grafter_head/bronze',
+            H: 'tfcreborn:metal/grafter_head/bronze',
             S: '#forge:rods/wooden',
         }
     )
@@ -144,7 +144,7 @@ ServerEvents.recipes(event => {
         {
             N: '#tfc:sewing_needles',
             L: '#forge:leather',
-            P: 'kubejs:pipette_tube',
+            P: 'tfcreborn:pipette_tube',
             S: '#forge:string'
         }
     ).damageIngredient('#tfc:sewing_needles')
@@ -216,8 +216,8 @@ ServerEvents.recipes(event => {
         ],
         {
             W: '#forge:plates/copper',
-            C: 'kubejs:engine_core',
-            G: 'kubejs:metal/gear/copper',
+            C: 'tfcreborn:engine_core',
+            G: 'tfcreborn:metal/gear/copper',
             B: 'buildcraftsilicon:redstone_chipset/red'
         }
     )
@@ -233,8 +233,8 @@ ServerEvents.recipes(event => {
         ],
         {
             W: '#forge:plates/bronze',
-            C: 'kubejs:engine_core',
-            G: 'kubejs:metal/gear/bronze',
+            C: 'tfcreborn:engine_core',
+            G: 'tfcreborn:metal/gear/bronze',
             B: 'buildcraftsilicon:redstone_chipset/red'
         }
     )
@@ -250,7 +250,7 @@ ServerEvents.recipes(event => {
         ],
         {
             W: '#forge:plates/gold',
-            C: 'kubejs:engine_core',
+            C: 'tfcreborn:engine_core',
             A: 'create_connected:kinetic_battery',
             H: 'create:hand_crank',
             B: 'buildcraftrobotics:redstone_board'
@@ -268,8 +268,8 @@ ServerEvents.recipes(event => {
         ],
         {
             W: '#forge:plates/wrought_iron',
-            C: 'kubejs:engine_core',
-            G: 'kubejs:metal/gear/wrought_iron',
+            C: 'tfcreborn:engine_core',
+            G: 'tfcreborn:metal/gear/wrought_iron',
             B: 'buildcraftsilicon:redstone_chipset/red'
         }
     )
@@ -285,8 +285,8 @@ ServerEvents.recipes(event => {
         ],
         {
             W: '#forge:plates/tin',
-            C: 'kubejs:engine_core',
-            G: 'kubejs:metal/gear/tin',
+            C: 'tfcreborn:engine_core',
+            G: 'tfcreborn:metal/gear/tin',
             B: 'buildcraftsilicon:redstone_chipset/red'
         }
     )

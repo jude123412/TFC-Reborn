@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "tfcreborn:block/insulator/ceramic"
+    }
+  }
+}

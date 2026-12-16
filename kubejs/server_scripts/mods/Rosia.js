@@ -85,7 +85,7 @@ ServerEvents.recipes(event => {
             }
         ],
         slag: {
-            item: 'kubejs:slag'
+            item: 'tfcreborn:slag'
         },
         secondaries: [],
         time: 100

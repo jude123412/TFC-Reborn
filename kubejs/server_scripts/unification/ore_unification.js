@@ -6,37 +6,37 @@ TFCEvents.data(event => {
         let m = global.metals[o.ore_metal]
 
         // Powder
-        if (o.ore_powder && o.ore_metal && (o.ore_powder.startsWith('kubejs:') || o.ore_powder.startsWith('tfc_ie_addon:'))) {
+        if (o.ore_powder && o.ore_metal && (o.ore_powder.startsWith('tfcreborn:') || o.ore_powder.startsWith('tfc_ie_addon:'))) {
             event.itemHeat(o.ore_powder, m.capacity / 4, m.work, m.weld)
         }
 
         // Pellets
-        if (o.ore_pellet && o.ore_pellet.startsWith('kubejs:')) {
+        if (o.ore_pellet && o.ore_pellet.startsWith('tfcreborn:')) {
             event.itemHeat(o.ore_pellet, m.capacity / 2, m.work, m.weld)
             event.itemSize(o.ore_pellet, 'small', 'medium')
         }
 
         // Refined Powder
-        if (o.ore_refined_powder && o.ore_refined_powder.startsWith('kubejs:')) {
+        if (o.ore_refined_powder && o.ore_refined_powder.startsWith('tfcreborn:')) {
             event.itemHeat(o.ore_refined_powder, m.capacity / 4, m.work, m.weld)
         }
 
         // Compressed Brick
-        if (o.ore_compressed_powder && o.ore_compressed_powder.startsWith('kubejs:')) {
+        if (o.ore_compressed_powder && o.ore_compressed_powder.startsWith('tfcreborn:')) {
             event.itemHeat(o.ore_compressed_powder, m.capacity / 2, m.work, m.weld)
         }
 
         // Roasted Powder
-        if (o.ore_roasted_powder && o.ore_roasted_powder.startsWith('kubejs:')) {
+        if (o.ore_roasted_powder && o.ore_roasted_powder.startsWith('tfcreborn:')) {
             event.itemHeat(o.ore_roasted_powder, m.capacity / 4, m.work, m.weld)
         }
 
         // Roasted Brick
-        if (o.ore_roasted_brick && o.ore_roasted_brick.startsWith('kubejs:')) {
+        if (o.ore_roasted_brick && o.ore_roasted_brick.startsWith('tfcreborn:')) {
             event.itemHeat(o.ore_roasted_brick, m.capacity / 2, m.work, m.weld)
         }
 
-        if (o.ore_sand && o.ore_sand.startsWith('kubejs:')) {
+        if (o.ore_sand && o.ore_sand.startsWith('tfcreborn:')) {
             event.itemHeat(o.ore_sand, m.capacity, m.work, m.weld)
         }
     }
@@ -445,7 +445,7 @@ ServerEvents.recipes(event => {
                     item: m.ingot
                 },
                 slag: {
-                    item: 'kubejs:slag'
+                    item: 'tfcreborn:slag'
                 },
                 time: 1200
             })
@@ -469,14 +469,14 @@ ServerEvents.recipes(event => {
                     }
                 ],
                 slag: {
-                    item: 'kubejs:slag'
+                    item: 'tfcreborn:slag'
                 },
                 secondaries: [],
                 time: 100
             })
 
             // Ore Sand Heating
-            if (o.ore_sand.startsWith('kubejs:')) {
+            if (o.ore_sand.startsWith('tfcreborn:')) {
                 event.custom({
                     type: 'tfc:heating',
                     ingredient: {

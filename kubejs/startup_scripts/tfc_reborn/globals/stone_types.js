@@ -27,7 +27,7 @@ global.stone_types = {
             'tfc:ore/opal',
             'tfc:ore/sapphire',
             'tfc:ore/topaz',
-            'kubejs:ore/apatite'
+            'tfcreborn:ore/apatite'
         ]
     },
     claystone: {
@@ -36,7 +36,7 @@ global.stone_types = {
             'tfc:ore/opal',
             'tfc:ore/sapphire',
             'tfc:ore/topaz',
-            'kubejs:ore/apatite'
+            'tfcreborn:ore/apatite'
         ]
     },
     limestone: {
@@ -46,7 +46,7 @@ global.stone_types = {
             'tfc:ore/opal',
             'tfc:ore/sapphire',
             'tfc:ore/topaz',
-            'kubejs:ore/apatite'
+            'tfcreborn:ore/apatite'
         ]
     },
     conglomerate: {
@@ -55,7 +55,7 @@ global.stone_types = {
             'tfc:ore/opal',
             'tfc:ore/sapphire',
             'tfc:ore/topaz',
-            'kubejs:ore/apatite'
+            'tfcreborn:ore/apatite'
         ]
     },
     dolomite: {
@@ -64,7 +64,7 @@ global.stone_types = {
             'tfc:ore/opal',
             'tfc:ore/sapphire',
             'tfc:ore/topaz',
-            'kubejs:ore/apatite'
+            'tfcreborn:ore/apatite'
         ]
     },
     chert: {
@@ -73,7 +73,7 @@ global.stone_types = {
             'tfc:ore/opal',
             'tfc:ore/sapphire',
             'tfc:ore/topaz',
-            'kubejs:ore/apatite'
+            'tfcreborn:ore/apatite'
         ]
     },
     chalk: {
@@ -82,7 +82,7 @@ global.stone_types = {
             'tfc:ore/opal',
             'tfc:ore/sapphire',
             'tfc:ore/topaz',
-            'kubejs:ore/apatite'
+            'tfcreborn:ore/apatite'
         ]
     },
     rhyolite: {

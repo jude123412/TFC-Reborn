@@ -1,0 +1,9 @@
+{
+    "parent":"tfc:block/ore_column",
+    "textures":{
+        "side":"tfc:block/rock/raw/claystone",
+        "end":"tfc:block/rock/raw/claystone_top",
+        "overlay":"tfcreborn:block/ore/apatite",
+        "overlay_end":"tfcreborn:block/ore/apatite"
+    }
+}

@@ -195,10 +195,10 @@ ServerEvents.tags('item', event => {
     event.add('tfc:plants/kelp', 'tfc:plant/leafy_kelp')
     event.add('tfc:plants/kelp', 'tfc:plant/giant_kelp_flower')
 
-    // Kubejs Knapping
-    event.add('kubejs:knapping/quartz', '#forge:gems/quartz')
-    event.add('kubejs:knapping/lapis', '#forge:gems/lapis')
-    event.add('kubejs:knapping/lapis', 'tfc:ore/lapis_lazuli')
+    // Tfcreborn Knapping
+    event.add('tfcreborn:knapping/quartz', '#forge:gems/quartz')
+    event.add('tfcreborn:knapping/lapis', '#forge:gems/lapis')
+    event.add('tfcreborn:knapping/lapis', 'tfc:ore/lapis_lazuli')
 
     // TFC Any Knapping
     event.add('tfc:any_knapping', '#forge:gems/quartz')
@@ -362,7 +362,7 @@ ServerEvents.tags('item', event => {
 
     // Forestry Digging Backpack
     event.add('forestry:backpack/allow/digger', new RegExp(/tfc:rock\/(mossy_)?loose\/.*/))
-    event.add('forestry:backpack/allow/digger', new RegExp(/kubejs:sandstone\/loose\/.*/))
+    event.add('forestry:backpack/allow/digger', new RegExp(/tfcreborn:sandstone\/loose\/.*/))
     event.add('forestry:backpack/allow/digger', 'beneath:crackrack_rock')
     event.add('forestry:backpack/allow/digger', 'beneath:nether_pebble')
 

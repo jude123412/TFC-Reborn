@@ -57,7 +57,7 @@ ServerEvents.recipes(event => {
             tag: 'forge:storage_blocks/coal'
         },
         result: {
-            item: 'kubejs:coal_coke_block'
+            item: 'tfcreborn:coal_coke_block'
         },
         time: 16200
     })
@@ -71,7 +71,7 @@ ServerEvents.recipes(event => {
             item: 'tfc:ore/bituminous_coal'
         },
         result: {
-            item: 'kubejs:coal_coke'
+            item: 'tfcreborn:coal_coke'
         },
         time: 1800
     })
@@ -82,7 +82,7 @@ ServerEvents.recipes(event => {
             item: 'tfc:ore/lignite'
         },
         result: {
-            item: 'kubejs:coal_coke'
+            item: 'tfcreborn:coal_coke'
         },
         time: 1800
     })
@@ -181,7 +181,7 @@ ServerEvents.recipes(event => {
         {
             R: '#forge:dusts/redstone',
             S: '#forge:rods/electrum',
-            C: 'kubejs:insulator/ceramic'
+            C: 'tfcreborn:insulator/ceramic'
         }
     )
 
@@ -196,7 +196,7 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#forge:rods/copper',
-            C: 'kubejs:insulator/ceramic'
+            C: 'tfcreborn:insulator/ceramic'
         }
     )
 
@@ -210,7 +210,7 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#forge:rods/copper',
-            C: 'kubejs:insulator/ceramic'
+            C: 'tfcreborn:insulator/ceramic'
         }
     )
 
@@ -225,7 +225,7 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#forge:rods/electrum',
-            C: 'kubejs:insulator/ceramic'
+            C: 'tfcreborn:insulator/ceramic'
         }
     )
 
@@ -239,7 +239,7 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#forge:rods/electrum',
-            C: 'kubejs:insulator/ceramic'
+            C: 'tfcreborn:insulator/ceramic'
         }
     )
 
@@ -254,7 +254,7 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#forge:rods/aluminum',
-            C: 'kubejs:insulator/ceramic'
+            C: 'tfcreborn:insulator/ceramic'
         }
     )
 
@@ -269,7 +269,7 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#forge:rods/aluminum',
-            C: 'kubejs:insulator/glass'
+            C: 'tfcreborn:insulator/glass'
         }
     )
 
@@ -499,7 +499,7 @@ ServerEvents.recipes(event => {
             'basin_pour'
         ],
         batch: {
-            item: 'kubejs:slag_glass_batch'
+            item: 'tfcreborn:slag_glass_batch'
         },
         result: {
             item: 'immersiveengineering:slag_glass'
@@ -719,7 +719,7 @@ ServerEvents.recipes(event => {
             T: '#forge:treated_wood',
             P: '#forge:plates/lead',
             I: '#forge:ingots/any_bronze',
-            C: 'kubejs:lv_capacitor_bank'
+            C: 'tfcreborn:lv_capacitor_bank'
         }
     )
 
@@ -736,7 +736,7 @@ ServerEvents.recipes(event => {
             T: '#forge:treated_wood',
             P: '#forge:plates/gold',
             I: '#forge:ingots/wrought_iron',
-            C: 'kubejs:mv_capacitor_bank'
+            C: 'tfcreborn:mv_capacitor_bank'
         }
     )
 
@@ -753,7 +753,7 @@ ServerEvents.recipes(event => {
             T: '#forge:treated_wood',
             P: '#forge:plates/electrum',
             I: '#forge:ingots/steel',
-            C: 'kubejs:hv_capacitor_bank'
+            C: 'tfcreborn:hv_capacitor_bank'
         }
     )
 })

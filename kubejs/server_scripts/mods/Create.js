@@ -444,7 +444,7 @@ ServerEvents.recipes(event => {
             'C'
         ],
         {
-            D: 'kubejs:iron_sawblade',
+            D: 'tfcreborn:iron_sawblade',
             A: '#forge:ingots/andesite_alloy',
             C: 'create:andesite_casing'
         }
@@ -886,14 +886,14 @@ ServerEvents.recipes(event => {
             },
             {
                 chance: 3.0,
-                item: 'kubejs:metal/nugget/gold'
+                item: 'tfcreborn:metal/nugget/gold'
             },
             {
                 chance: 2.0,
                 item: 'create:shaft'
             },
             {
-                item: 'kubejs:metal/nugget/brass'
+                item: 'tfcreborn:metal/nugget/brass'
             }
         ],
           sequence: [

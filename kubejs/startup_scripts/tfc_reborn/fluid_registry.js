@@ -1,7 +1,7 @@
 StartupEvents.registry('fluid', event => {
 
     // Nitrate Solution
-    event.create('nitrate_solution')
+    event.create('tfcreborn:nitrate_solution')
         .thinTexture(0xFFF9BF)
         .bucketColor(0xFFF9BF)
         .tag('tfc:usable_in_wooden_bucket')

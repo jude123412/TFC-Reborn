@@ -1,341 +1,341 @@
 StartupEvents.registry('item', event => {
     // Obsidian Powder
-    event.create('kubejs:powder/obsidian')
-        .texture('kubejs:item/powder/obsidian')
-        .translationKey('kubejs:item/powder/obsidian')
+    event.create('tfcreborn:powder/obsidian')
+        .texture('tfcreborn:item/powder/obsidian')
+        .translationKey('tfcreborn:item/powder/obsidian')
         .tag('forge:dusts')
         .tag('forge:dusts/obsidian')
 
     // Sawdust
-    event.create('kubejs:powder/wood')
-        .texture('kubejs:item/powder/wood')
-        .translationKey('kubejs:item/powder/wood')
+    event.create('tfcreborn:powder/wood')
+        .texture('tfcreborn:item/powder/wood')
+        .translationKey('tfcreborn:item/powder/wood')
         .tag('forge:dusts')
         .tag('forge:dusts/wood')
         .tag('forge:sawdust')
     
     // Coal Coke
-    event.create('kubejs:coal_coke')
-        .texture('kubejs:item/coal_coke')
-        .translationKey('kubejs:item/coal_coke')
+    event.create('tfcreborn:coal_coke')
+        .texture('tfcreborn:item/coal_coke')
+        .translationKey('tfcreborn:item/coal_coke')
         .tag('forge:coal_coke')
         .tag('tfc:forge_fuel')
         .tag('rosia:fire_box_fuel')
 
     // Iron Sawblade
-    event.create('kubejs:iron_sawblade')
-        .texture('kubejs:item/iron_sawblade')
-        .translationKey('kubejs:item/iron_sawblade')
+    event.create('tfcreborn:iron_sawblade')
+        .texture('tfcreborn:item/iron_sawblade')
+        .translationKey('tfcreborn:item/iron_sawblade')
         .tag('forge:sawblades')
 
     // Elytra Left
-    event.create('kubejs:elytra/left_wing')
-        .texture('kubejs:item/elytra_left_wing')
-        .translationKey('kubejs:item/elytra_left_wing')
+    event.create('tfcreborn:elytra/left_wing')
+        .texture('tfcreborn:item/elytra_left_wing')
+        .translationKey('tfcreborn:item/elytra_left_wing')
 
     // Elytra Right
-    event.create('kubejs:elytra/right_wing')
-        .texture('kubejs:item/elytra_right_wing')
-        .translationKey('kubejs:item/elytra_right_wing')
+    event.create('tfcreborn:elytra/right_wing')
+        .texture('tfcreborn:item/elytra_right_wing')
+        .translationKey('tfcreborn:item/elytra_right_wing')
 
     // Refactory Clay
-    event.create('kubejs:refactory_clay')
-        .texture('kubejs:item/refactory_clay')
-        .translationKey('kubejs:item/refactory_clay')
+    event.create('tfcreborn:refactory_clay')
+        .texture('tfcreborn:item/refactory_clay')
+        .translationKey('tfcreborn:item/refactory_clay')
         .tag('tfc:refactory_clay_knapping')
         .tag('tfc:any_knapping')
         .tag('forge:refactory_clay')
 
     // Unfired Refactory Brick
-    event.create('kubejs:ceramic/unfired_refactory_brick')
-        .texture('kubejs:item/ceramic/unfired_refactory_brick')
-        .translationKey('kubejs:item/ceramic/unfired_refactory_brick')
+    event.create('tfcreborn:ceramic/unfired_refactory_brick')
+        .texture('tfcreborn:item/ceramic/unfired_refactory_brick')
+        .translationKey('tfcreborn:item/ceramic/unfired_refactory_brick')
         .tag('tfc:refactory_clay_recycle_1')
 
     // Refactory Brick
-    event.create('kubejs:ceramic/refactory_brick')
-        .texture('kubejs:item/ceramic/refactory_brick')
-        .translationKey('kubejs:item/ceramic/refactory_brick')
+    event.create('tfcreborn:ceramic/refactory_brick')
+        .texture('tfcreborn:item/ceramic/refactory_brick')
+        .translationKey('tfcreborn:item/ceramic/refactory_brick')
 
     // Quicklime
-    event.create('kubejs:quicklime')
-        .texture('kubejs:item/quicklime')
-        .translationKey('kubejs:item/quicklime')
+    event.create('tfcreborn:quicklime')
+        .texture('tfcreborn:item/quicklime')
+        .translationKey('tfcreborn:item/quicklime')
 
     // Loose Brown Sandstone
-    event.create('kubejs:sandstone/loose/brown')
-        .texture('kubejs:item/sandstone/loose/brown')
-        .translationKey('kubejs:item/sandstone/loose/brown')
-        .tag('kubejs:knapping/sandstone')
+    event.create('tfcreborn:sandstone/loose/brown')
+        .texture('tfcreborn:item/sandstone/loose/brown')
+        .translationKey('tfcreborn:item/sandstone/loose/brown')
+        .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
 
     // Loose White Sandstone
-    event.create('kubejs:sandstone/loose/white')
-        .texture('kubejs:item/sandstone/loose/white')
-        .translationKey('kubejs:item/sandstone/loose/white')
-        .tag('kubejs:knapping/sandstone')
+    event.create('tfcreborn:sandstone/loose/white')
+        .texture('tfcreborn:item/sandstone/loose/white')
+        .translationKey('tfcreborn:item/sandstone/loose/white')
+        .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
 
     // Loose Black Sandstone
-    event.create('kubejs:sandstone/loose/black')
-        .texture('kubejs:item/sandstone/loose/black')
-        .translationKey('kubejs:item/sandstone/loose/black')
-        .tag('kubejs:knapping/sandstone')
+    event.create('tfcreborn:sandstone/loose/black')
+        .texture('tfcreborn:item/sandstone/loose/black')
+        .translationKey('tfcreborn:item/sandstone/loose/black')
+        .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
 
     // Loose Red Sandstone
-    event.create('kubejs:sandstone/loose/red')
-        .texture('kubejs:item/sandstone/loose/red')
-        .translationKey('kubejs:item/sandstone/loose/red')
-        .tag('kubejs:knapping/sandstone')
+    event.create('tfcreborn:sandstone/loose/red')
+        .texture('tfcreborn:item/sandstone/loose/red')
+        .translationKey('tfcreborn:item/sandstone/loose/red')
+        .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
 
     // Loose Yellow Sandstone
-    event.create('kubejs:sandstone/loose/yellow')
-        .texture('kubejs:item/sandstone/loose/yellow')
-        .translationKey('kubejs:item/sandstone/loose/yellow')
-        .tag('kubejs:knapping/sandstone')
+    event.create('tfcreborn:sandstone/loose/yellow')
+        .texture('tfcreborn:item/sandstone/loose/yellow')
+        .translationKey('tfcreborn:item/sandstone/loose/yellow')
+        .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
 
     // Loose Green Sandstone
-    event.create('kubejs:sandstone/loose/green')
-        .texture('kubejs:item/sandstone/loose/green')
-        .translationKey('kubejs:item/sandstone/loose/green')
-        .tag('kubejs:knapping/sandstone')
+    event.create('tfcreborn:sandstone/loose/green')
+        .texture('tfcreborn:item/sandstone/loose/green')
+        .translationKey('tfcreborn:item/sandstone/loose/green')
+        .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
 
     // Loose Pink Sandstone
-    event.create('kubejs:sandstone/loose/pink')
-        .texture('kubejs:item/sandstone/loose/pink')
-        .translationKey('kubejs:item/sandstone/loose/pink')
-        .tag('kubejs:knapping/sandstone')
+    event.create('tfcreborn:sandstone/loose/pink')
+        .texture('tfcreborn:item/sandstone/loose/pink')
+        .translationKey('tfcreborn:item/sandstone/loose/pink')
+        .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
 
     // Wooden Pipe Frame
-    event.create('kubejs:pipe_frame/wood')
-        .texture('kubejs:item/pipe_frame/wood')
-        .translationKey('kubejs:item/pipe_frame/wood')
+    event.create('tfcreborn:pipe_frame/wood')
+        .texture('tfcreborn:item/pipe_frame/wood')
+        .translationKey('tfcreborn:item/pipe_frame/wood')
     
     // Cobblestone Pipe Frame
-    event.create('kubejs:pipe_frame/cobblestone')
-        .texture('kubejs:item/pipe_frame/cobblestone')
-        .translationKey('kubejs:item/pipe_frame/cobblestone')
+    event.create('tfcreborn:pipe_frame/cobblestone')
+        .texture('tfcreborn:item/pipe_frame/cobblestone')
+        .translationKey('tfcreborn:item/pipe_frame/cobblestone')
 
     // Stone Pipe Frame
-    event.create('kubejs:pipe_frame/stone')
-        .texture('kubejs:item/pipe_frame/stone')
-        .translationKey('kubejs:item/pipe_frame/stone')
+    event.create('tfcreborn:pipe_frame/stone')
+        .texture('tfcreborn:item/pipe_frame/stone')
+        .translationKey('tfcreborn:item/pipe_frame/stone')
 
     // Quartz Pipe Frame
-    event.create('kubejs:pipe_frame/quartz')
-        .texture('kubejs:item/pipe_frame/quartz')
-        .translationKey('kubejs:item/pipe_frame/quartz')
+    event.create('tfcreborn:pipe_frame/quartz')
+        .texture('tfcreborn:item/pipe_frame/quartz')
+        .translationKey('tfcreborn:item/pipe_frame/quartz')
     
     // Iron Pipe Frame
-    event.create('kubejs:pipe_frame/iron')
-        .texture('kubejs:item/pipe_frame/iron')
-        .translationKey('kubejs:item/pipe_frame/iron')
+    event.create('tfcreborn:pipe_frame/iron')
+        .texture('tfcreborn:item/pipe_frame/iron')
+        .translationKey('tfcreborn:item/pipe_frame/iron')
     
     // Golden Pipe Frame
-    event.create('kubejs:pipe_frame/gold')
-        .texture('kubejs:item/pipe_frame/gold')
-        .translationKey('kubejs:item/pipe_frame/gold')
+    event.create('tfcreborn:pipe_frame/gold')
+        .texture('tfcreborn:item/pipe_frame/gold')
+        .translationKey('tfcreborn:item/pipe_frame/gold')
     
     // Clay Pipe Frame
-    event.create('kubejs:pipe_frame/clay')
-        .texture('kubejs:item/pipe_frame/clay')
-        .translationKey('kubejs:item/pipe_frame/clay')
+    event.create('tfcreborn:pipe_frame/clay')
+        .texture('tfcreborn:item/pipe_frame/clay')
+        .translationKey('tfcreborn:item/pipe_frame/clay')
     
     // Sandstone Pipe Frame
-    event.create('kubejs:pipe_frame/sandstone')
-        .texture('kubejs:item/pipe_frame/sandstone')
-        .translationKey('kubejs:item/pipe_frame/sandstone')
+    event.create('tfcreborn:pipe_frame/sandstone')
+        .texture('tfcreborn:item/pipe_frame/sandstone')
+        .translationKey('tfcreborn:item/pipe_frame/sandstone')
     
     // Obsidian Pipe Frame
-    event.create('kubejs:pipe_frame/obsidian')
-        .texture('kubejs:item/pipe_frame/obsidian')
-        .translationKey('kubejs:item/pipe_frame/obsidian')
+    event.create('tfcreborn:pipe_frame/obsidian')
+        .texture('tfcreborn:item/pipe_frame/obsidian')
+        .translationKey('tfcreborn:item/pipe_frame/obsidian')
     
     // Diamond Pipe Frame
-    event.create('kubejs:pipe_frame/diamond')
-        .texture('kubejs:item/pipe_frame/diamond')
-        .translationKey('kubejs:item/pipe_frame/diamond')
+    event.create('tfcreborn:pipe_frame/diamond')
+        .texture('tfcreborn:item/pipe_frame/diamond')
+        .translationKey('tfcreborn:item/pipe_frame/diamond')
     
     // Lapis Pipe Frame
-    event.create('kubejs:pipe_frame/lapis')
-        .texture('kubejs:item/pipe_frame/lapis')
-        .translationKey('kubejs:item/pipe_frame/lapis')
+    event.create('tfcreborn:pipe_frame/lapis')
+        .texture('tfcreborn:item/pipe_frame/lapis')
+        .translationKey('tfcreborn:item/pipe_frame/lapis')
     
     // Emerald Pipe Frame
-    event.create('kubejs:pipe_frame/emerald')
-        .texture('kubejs:item/pipe_frame/emerald')
-        .translationKey('kubejs:item/pipe_frame/emerald')
+    event.create('tfcreborn:pipe_frame/emerald')
+        .texture('tfcreborn:item/pipe_frame/emerald')
+        .translationKey('tfcreborn:item/pipe_frame/emerald')
 
     // Mana Glass Batch
-    event.create('kubejs:mana_glass_batch')
-        .texture('kubejs:item/mana_glass_batch')
-        .translationKey('kubejs:item/mana_glass_batch')
+    event.create('tfcreborn:mana_glass_batch')
+        .texture('tfcreborn:item/mana_glass_batch')
+        .translationKey('tfcreborn:item/mana_glass_batch')
         .tag('tfc:glass_batches')
         .tag('tfc:glass_batches_tier_2')
 
     // Alf Glass Batch
-    event.create('kubejs:alf_glass_batch')
-        .texture('kubejs:item/alf_glass_batch')
-        .translationKey('kubejs:item/alf_glass_batch')
+    event.create('tfcreborn:alf_glass_batch')
+        .texture('tfcreborn:item/alf_glass_batch')
+        .translationKey('tfcreborn:item/alf_glass_batch')
         .tag('tfc:glass_batches')
         .tag('tfc:glass_batches_tier_3')
 
     // Slag Glass Batch
-    event.create('kubejs:slag_glass_batch')
-        .texture('kubejs:item/slag_glass_batch')
-        .translationKey('kubejs:item/slag_glass_batch')
+    event.create('tfcreborn:slag_glass_batch')
+        .texture('tfcreborn:item/slag_glass_batch')
+        .translationKey('tfcreborn:item/slag_glass_batch')
         .tag('tfc:glass_batches')
         .tag('tfc:glass_batches_not_tier_1')
 
     // Engine Core
-    event.create('kubejs:engine_core')
-        .texture('kubejs:item/engine_core')
-        .translationKey('kubejs:item/engine_core')
+    event.create('tfcreborn:engine_core')
+        .texture('tfcreborn:item/engine_core')
+        .translationKey('tfcreborn:item/engine_core')
 
     // Wooden Board
-    event.create('kubejs:wooden_board')
-        .texture('kubejs:item/wooden_board')
-        .translationKey('kubejs:item/wooden_board')
+    event.create('tfcreborn:wooden_board')
+        .texture('tfcreborn:item/wooden_board')
+        .translationKey('tfcreborn:item/wooden_board')
 
     // Laser Core
-    event.create('kubejs:laser_core')
-        .texture('kubejs:item/laser_core')
-        .translationKey('kubejs:item/laser_core')
+    event.create('tfcreborn:laser_core')
+        .texture('tfcreborn:item/laser_core')
+        .translationKey('tfcreborn:item/laser_core')
 
     // Slag
-    event.create('kubejs:slag')
-        .texture('kubejs:item/slag')
-        .translationKey('kubejs:item/slag')
+    event.create('tfcreborn:slag')
+        .texture('tfcreborn:item/slag')
+        .translationKey('tfcreborn:item/slag')
         .tag('forge:slag')
 
     // Ender Pearl Powder
-    event.create('kubejs:powder/ender')
-        .texture('kubejs:item/powder/ender')
-        .translationKey('kubejs:item/powder/ender')
+    event.create('tfcreborn:powder/ender')
+        .texture('tfcreborn:item/powder/ender')
+        .translationKey('tfcreborn:item/powder/ender')
         .tag('forge:dusts')
         .tag('forge:dusts/ender')
 
     // Concentrated Blasting Mixture
-    event.create('kubejs:powder/concentrated_blasting_mixture')
-        .texture('kubejs:item/powder/concentrated_blasting_mixture')
-        .translationKey('kubejs:item/powder/concentrated_blasting_mixture')
+    event.create('tfcreborn:powder/concentrated_blasting_mixture')
+        .texture('tfcreborn:item/powder/concentrated_blasting_mixture')
+        .translationKey('tfcreborn:item/powder/concentrated_blasting_mixture')
         .tag('forge:dusts')
 
     // Nitrated Blasting Mixture
-    event.create('kubejs:powder/nitrated_blasting_mixture')
-        .texture('kubejs:item/powder/nitrated_blasting_mixture')
-        .translationKey('kubejs:item/powder/nitrated_blasting_mixture')
+    event.create('tfcreborn:powder/nitrated_blasting_mixture')
+        .texture('tfcreborn:item/powder/nitrated_blasting_mixture')
+        .translationKey('tfcreborn:item/powder/nitrated_blasting_mixture')
         .tag('forge:dusts')
         .tag('tfc:usable_in_powder_keg')
 
     // Iron Spike Maul Head
-    event.create('kubejs:metal/spike_maul_head/iron')
-        .texture('kubejs:item/metal/spike_maul_head/iron')
-        .translationKey('kubejs:item/metal/spike_maul_head/iron')
+    event.create('tfcreborn:metal/spike_maul_head/iron')
+        .texture('tfcreborn:item/metal/spike_maul_head/iron')
+        .translationKey('tfcreborn:item/metal/spike_maul_head/iron')
         .tag('tfc:metal_item/wrought_iron')
 
     // Steel Spike Maul Head
-    event.create('kubejs:metal/spike_maul_head/steel')
-        .texture('kubejs:item/metal/spike_maul_head/steel')
-        .translationKey('kubejs:item/metal/spike_maul_head/steel')
+    event.create('tfcreborn:metal/spike_maul_head/steel')
+        .texture('tfcreborn:item/metal/spike_maul_head/steel')
+        .translationKey('tfcreborn:item/metal/spike_maul_head/steel')
         .tag('tfc:metal_item/steel')
 
     // Diamond Spike Maul Head
-    event.create('kubejs:metal/spike_maul_head/diamond')
-        .texture('kubejs:item/metal/spike_maul_head/diamond')
-        .translationKey('kubejs:item/metal/spike_maul_head/diamond')
+    event.create('tfcreborn:metal/spike_maul_head/diamond')
+        .texture('tfcreborn:item/metal/spike_maul_head/diamond')
+        .translationKey('tfcreborn:item/metal/spike_maul_head/diamond')
 
     // Unfinished Iron Crowbar
-    event.create('kubejs:metal/unfinished_crowbar/iron')
-        .texture('kubejs:item/metal/unfinished_crowbar/iron')
-        .translationKey('kubejs:item/metal/unfinished_crowbar/iron')
+    event.create('tfcreborn:metal/unfinished_crowbar/iron')
+        .texture('tfcreborn:item/metal/unfinished_crowbar/iron')
+        .translationKey('tfcreborn:item/metal/unfinished_crowbar/iron')
         .tag('tfc:metal_item/wrought_iron')
 
     // Unfinished Steel Crowbar
-    event.create('kubejs:metal/unfinished_crowbar/steel')
-        .texture('kubejs:item/metal/unfinished_crowbar/steel')
-        .translationKey('kubejs:item/metal/unfinished_crowbar/steel')
+    event.create('tfcreborn:metal/unfinished_crowbar/steel')
+        .texture('tfcreborn:item/metal/unfinished_crowbar/steel')
+        .translationKey('tfcreborn:item/metal/unfinished_crowbar/steel')
         .tag('tfc:metal_item/steel')
 
     // Unfinished Diamond Crowbar
-    event.create('kubejs:metal/unfinished_crowbar/diamond')
-        .texture('kubejs:item/metal/unfinished_crowbar/diamond')
-        .translationKey('kubejs:item/metal/unfinished_crowbar/diamond')
+    event.create('tfcreborn:metal/unfinished_crowbar/diamond')
+        .texture('tfcreborn:item/metal/unfinished_crowbar/diamond')
+        .translationKey('tfcreborn:item/metal/unfinished_crowbar/diamond')
 
     // Rough Gun Stock
-    event.create('kubejs:rough_gun_stock')
-        .texture('kubejs:item/rough_gun_stock')
-        .translationKey('kubejs:item/rough_gun_stock')
+    event.create('tfcreborn:rough_gun_stock')
+        .texture('tfcreborn:item/rough_gun_stock')
+        .translationKey('tfcreborn:item/rough_gun_stock')
 
     // Gun Stock
-    event.create('kubejs:gun_stock')
-        .texture('kubejs:item/gun_stock')
-        .translationKey('kubejs:item/gun_stock')
+    event.create('tfcreborn:gun_stock')
+        .texture('tfcreborn:item/gun_stock')
+        .translationKey('tfcreborn:item/gun_stock')
 
     // Illegal Gun Parts
-    event.create('kubejs:illegal_gun_parts')
-        .texture('kubejs:item/illegal_gun_parts')
-        .translationKey('kubejs:item/illegal_gun_parts')
+    event.create('tfcreborn:illegal_gun_parts')
+        .texture('tfcreborn:item/illegal_gun_parts')
+        .translationKey('tfcreborn:item/illegal_gun_parts')
 
     // Unfinished Engine Core
-    event.create('kubejs:unfinished_engine_core')
-        .texture('kubejs:item/unfinished_engine_core')
-        .translationKey('kubejs:item/unfinished_engine_core')
+    event.create('tfcreborn:unfinished_engine_core')
+        .texture('tfcreborn:item/unfinished_engine_core')
+        .translationKey('tfcreborn:item/unfinished_engine_core')
 
     // Bronze Grafter Head
-    event.create('kubejs:metal/grafter_head/bronze')
-        .texture('kubejs:item/metal/grafter_head/bronze')
-        .translationKey('kubejs:item/metal/grafter_head/bronze')
+    event.create('tfcreborn:metal/grafter_head/bronze')
+        .texture('tfcreborn:item/metal/grafter_head/bronze')
+        .translationKey('tfcreborn:item/metal/grafter_head/bronze')
     
     // Pipette Tube
-    event.create('kubejs:pipette_tube')
-        .texture('kubejs:item/pipette_tube')
-        .translationKey('kubejs:item/pipette_tube')
+    event.create('tfcreborn:pipette_tube')
+        .texture('tfcreborn:item/pipette_tube')
+        .translationKey('tfcreborn:item/pipette_tube')
 
     // IE Metal Press Mold: Brick
-    event.create('kubejs:mold_brick')
-        .texture('kubejs:item/metal_press/mold_brick')
-        .translationKey('kubejs:item/mold_brick')
+    event.create('tfcreborn:mold_brick')
+        .texture('tfcreborn:item/metal_press/mold_brick')
+        .translationKey('tfcreborn:item/mold_brick')
         .tag('tfc_ie_addon:molds')
     
     // IE Metal Press Mold: Brick
-    event.create('kubejs:mold_pipe_frame')
-        .texture('kubejs:item/metal_press/mold_pipe_frame')
-        .translationKey('kubejs:item/mold_pipe_frame')
+    event.create('tfcreborn:mold_pipe_frame')
+        .texture('tfcreborn:item/metal_press/mold_pipe_frame')
+        .translationKey('tfcreborn:item/mold_pipe_frame')
         .tag('tfc_ie_addon:molds')
     
     // Unfired Ceramic Plate
-    event.create('kubejs:ceramic/unfired_ceramic_plate')
-        .texture('kubejs:item/ceramic/unfired_ceramic_plate')
-        .translationKey('kubejs:item/ceramic/unfired_ceramic_plate')
+    event.create('tfcreborn:ceramic/unfired_ceramic_plate')
+        .texture('tfcreborn:item/ceramic/unfired_ceramic_plate')
+        .translationKey('tfcreborn:item/ceramic/unfired_ceramic_plate')
 
     // Ceramic Plate
-    event.create('kubejs:ceramic/ceramic_plate')
-        .texture('kubejs:item/ceramic_plate')
-        .translationKey('kubejs:item/ceramic_plate')
+    event.create('tfcreborn:ceramic/ceramic_plate')
+        .texture('tfcreborn:item/ceramic_plate')
+        .translationKey('tfcreborn:item/ceramic_plate')
 
     // Capacitor Block
-    event.create('kubejs:capacitor_block')
-        .texture('kubejs:item/capacitor_block')
-        .translationKey('kubejs:item/capacitor_block')
+    event.create('tfcreborn:capacitor_block')
+        .texture('tfcreborn:item/capacitor_block')
+        .translationKey('tfcreborn:item/capacitor_block')
 
     // LV Capacitor Bank
-    event.create('kubejs:lv_capacitor_bank')
-        .texture('kubejs:item/lv_capacitor_bank')
-        .translationKey('kubejs:item/lv_capacitor_bank')
+    event.create('tfcreborn:lv_capacitor_bank')
+        .texture('tfcreborn:item/lv_capacitor_bank')
+        .translationKey('tfcreborn:item/lv_capacitor_bank')
     
     // MV Capacitor Bank
-    event.create('kubejs:mv_capacitor_bank')
-        .texture('kubejs:item/mv_capacitor_bank')
-        .translationKey('kubejs:item/mv_capacitor_bank')
+    event.create('tfcreborn:mv_capacitor_bank')
+        .texture('tfcreborn:item/mv_capacitor_bank')
+        .translationKey('tfcreborn:item/mv_capacitor_bank')
     
     // HV Capacitor Bank
-    event.create('kubejs:hv_capacitor_bank')
-        .texture('kubejs:item/hv_capacitor_bank')
-        .translationKey('kubejs:item/hv_capacitor_bank')
+    event.create('tfcreborn:hv_capacitor_bank')
+        .texture('tfcreborn:item/hv_capacitor_bank')
+        .translationKey('tfcreborn:item/hv_capacitor_bank')
 })
