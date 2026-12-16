@@ -273,6 +273,18 @@ ServerEvents.tags('item', event => {
     // TFC Usable in Sandwich
     event.add('tfc:foods/usable_in_sandwich', '#tfc:foods/fruits')
 
+    // TFC Axes that Log
+    event.add('tfc:axes_that_log', 'minecraft:netherite_axe')
+    event.add('tfc:axes_that_log', 'minecraft:diamond_axe')
+    event.add('tfc:axes_that_log', 'botania:manasteel_axe')
+    event.add('tfc:axes_that_log', 'botania:elementium_axe')
+    event.add('tfc:axes_that_log', 'mekanismtools:lapis_lazuli_axe')
+    event.add('tfc:axes_that_log', 'mekanismtools:osmium_axe')
+    event.add('tfc:axes_that_log', 'mekanismtools:refined_glowstone_axe')
+    event.add('tfc:axes_that_log', 'mekanismtools:refined_obsidian_axe')
+    event.add('tfc:axes_that_log', 'avaritia:blaze_axe')
+    event.add('tfc:axes_that_log', 'avaritia:crystal_axe')
+
     // Minecreaft Iron
     event.remove('forge:ingots/cast_iron', 'minecraft:iron_ingot')
     event.add('forge:ingots/wrought_iron', 'minecraft:iron_ingot')
