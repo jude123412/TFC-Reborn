@@ -77,7 +77,7 @@
 			]
 			title: "Sticks \\& Stones, Literally"
 			x: 1.5d
-			y: -2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["524A2A58BEA8FC09"]
@@ -178,8 +178,8 @@
 				}
 			]
 			title: "Your first tools"
-			x: 4.0d
-			y: -1.0d
+			x: 3.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["0BB6BFC650391F89"]
@@ -214,7 +214,7 @@
 				}
 			]
 			title: "Pit Kiln Prep"
-			x: 6.0d
+			x: 5.0d
 			y: -1.0d
 		}
 		{
@@ -302,12 +302,20 @@
 			]
 			title: "Firing Pottery"
 			x: 8.0d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0224CA3C8AA40DEC"]
+			description: ["During your search for clay, you may have come across some strange looking rocks. These rocks can be melted to obtain metals. To get started you should probably be looking for copper."]
 			id: "74F0F74C4F254A1E"
+			rewards: [{
+				count: 4
+				id: "7CFA008E8CED62F3"
+				item: "tfc:torch"
+				type: "item"
+			}]
 			tasks: [{
+				count: 10L
 				id: "1F202806DDBD9A8B"
 				item: {
 					Count: 1
@@ -353,6 +361,162 @@
 			title: "A strange looking rock"
 			x: 8.0d
 			y: 3.0d
+		}
+		{
+			dependencies: ["74F0F74C4F254A1E"]
+			description: ["If for some reson you have decided to go down this path, Congrats. Bronze can be made from 3 sets of metals, Gold , Silver \\& Copper, Bismuth, Zinc \\& Copper, Tin \\& Copper. Black bronze is the best being the hardest to make, Bismuth Bronze is the middle ground and Bronze is base level being the easiest to make."]
+			id: "6A3EC9CA07663D55"
+			tasks: [{
+				id: "03980733D456B4E1"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											ForgeCaps: {
+												"tfc:item_heat": {
+													heat: 0.0f
+													ticks: 0L
+												}
+											}
+											id: "tfc:ore/small_bismuthinite"
+										}
+										{
+											Count: 1b
+											ForgeCaps: {
+												"tfc:item_heat": {
+													heat: 0.0f
+													ticks: 0L
+												}
+											}
+											id: "tfc:ore/small_sphalerite"
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [
+										{
+											Count: 1b
+											ForgeCaps: {
+												"tfc:item_heat": {
+													heat: 0.0f
+													ticks: 0L
+												}
+											}
+											id: "tfc:ore/small_native_silver"
+										}
+										{
+											Count: 1b
+											ForgeCaps: {
+												"tfc:item_heat": {
+													heat: 0.0f
+													ticks: 0L
+												}
+											}
+											id: "tfc:ore/small_native_gold"
+										}
+									]
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:or"
+								tag: {
+									items: [{
+										Count: 1b
+										ForgeCaps: {
+											"tfc:item_heat": {
+												heat: 0.0f
+												ticks: 0L
+											}
+										}
+										id: "tfc:ore/small_cassiterite"
+									}]
+								}
+							}
+						]
+					}
+				}
+				title: "Any Bronze Making Rocks"
+				type: "item"
+			}]
+			title: "Bronze Making"
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"0212C3CCC9F849A7"
+				"74F0F74C4F254A1E"
+			]
+			description: ["After a while you have arived at your first big goal. Being able to mine was easy, but no more. Expect mining large ore veins to take quite a while."]
+			id: "0D8932A9E9CD84BE"
+			tasks: [{
+				id: "2F31F00038CD0363"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								ForgeCaps: {
+									"tfc:item_heat": {
+										heat: 0.0f
+										ticks: 0L
+									}
+								}
+								id: "tfc:metal/pickaxe_head/black_bronze"
+							}
+							{
+								Count: 1b
+								ForgeCaps: {
+									"tfc:item_heat": {
+										heat: 0.0f
+										ticks: 0L
+									}
+								}
+								id: "tfc:metal/pickaxe_head/bismuth_bronze"
+							}
+							{
+								Count: 1b
+								ForgeCaps: {
+									"tfc:item_heat": {
+										heat: 0.0f
+										ticks: 0L
+									}
+								}
+								id: "tfc:metal/pickaxe_head/bronze"
+							}
+							{
+								Count: 1b
+								ForgeCaps: {
+									"tfc:item_heat": {
+										heat: 0.0f
+										ticks: 0L
+									}
+								}
+								id: "tfc:metal/pickaxe_head/copper"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Just let me mine"
+			x: 10.0d
+			y: 1.0d
 		}
 	]
 	title: "Chapter 1: Dawn of Stone \\& Bronze"
