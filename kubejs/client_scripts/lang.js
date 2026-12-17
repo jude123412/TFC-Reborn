@@ -25,7 +25,6 @@ ClientEvents.lang('en_us', event => {
 
     // Metal Gears
     event.add('item.tfcreborn.metal.gear.copper', 'Copper Gear')
-    event.add('item.tfcreborn.metal.gear.lead', 'Lead Gear')
     event.add('item.tfcreborn.metal.gear.silver', 'Silver Gear')
     event.add('item.tfcreborn.metal.gear.nickel', 'Nickel Gear')
     event.add('item.tfcreborn.metal.gear.steel', 'Steel Gear')
@@ -40,7 +39,6 @@ ClientEvents.lang('en_us', event => {
 
     // Metal Half Gears
     event.add('item.tfcreborn.metal.gear.half.copper', 'Copper Gear Half')
-    event.add('item.tfcreborn.metal.gear.half.lead', 'Lead Gear Half')
     event.add('item.tfcreborn.metal.gear.half.silver', 'Silver Gear Half')
     event.add('item.tfcreborn.metal.gear.half.nickel', 'Nickel Gear Half')
     event.add('item.tfcreborn.metal.gear.half.steel', 'Steel Gear Half')
@@ -77,7 +75,6 @@ ClientEvents.lang('en_us', event => {
     // Metal Wires
     event.add('item.tfcreborn.metal.wire.electrum', 'Electrum Wire')
     event.add('item.tfcreborn.metal.wire.aluminum', 'Aluminium Wire')
-    event.add('item.tfcreborn.metal.wire.lead', 'Lead Wire')
     event.add('item.tfcreborn.metal.wire.copper', 'Copper Wire')
     event.add('item.tfcreborn.metal.wire.wrought_iron', 'Wrought Iron Wire')
     event.add('item.tfcreborn.metal.wire.steel', 'Steel Wire')

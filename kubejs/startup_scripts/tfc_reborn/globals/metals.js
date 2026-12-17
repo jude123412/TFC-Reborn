@@ -282,9 +282,9 @@ global.metals = {
 
         nugget: 'immersiveengineering:nugget_lead',
         plate: 'tfcreborn:metal/plate/lead',
-        gear: 'tfcreborn:metal/gear/lead',
-        gear_half: 'tfcreborn:metal/gear/half/lead',
-        wire: 'tfcreborn:metal/wire/lead',
+        gear: null,
+        gear_half: null,
+        wire: null,
         rod: null,
         dust: 'tfcreborn:metal/powder/lead',
         block: 'tfc_ie_addon:metal/block/lead',

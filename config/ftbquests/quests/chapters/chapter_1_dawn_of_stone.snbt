@@ -532,17 +532,6 @@
 			x: 10.0d
 			y: 1.0d
 		}
-		{
-			id: "59189630858A2E1B"
-			tasks: [{
-				count: 32L
-				id: "018CFA2E09CDB1A0"
-				item: { Count: 32, id: "minecraft:charcoal" }
-				type: "item"
-			}]
-			x: 13.0d
-			y: 0.0d
-		}
 	]
 	title: "Chapter 1: Dawn of Stone \\& Bronze"
 }
