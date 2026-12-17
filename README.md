@@ -10,7 +10,7 @@ TFC Reborn rebalances and integrates a wide range of mods, creating a cohesive p
 
 - Extensive TerraFirmaCraft integration
 - Custom recipes and progression
-- Create, Railcraft, Immersive Engineering, Forestry, and Mekanism integration
+- Create, Railcraft, Immersive Engineering and Forestry integration
 - Hundreds of custom KubeJS scripts
 - Custom assets, models, and textures
 - Reworked resource processing chains
