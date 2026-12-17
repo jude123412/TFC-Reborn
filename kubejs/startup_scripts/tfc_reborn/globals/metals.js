@@ -545,7 +545,7 @@ global.metals = {
         double_sheet: null,
         anvil: null,
 
-        nugget: 'railcraft:bronze_nugget',
+        nugget: 'tfcreborn:metal/nugget/bronze',
         plate: 'tfcreborn:metal/plate/bronze',
         gear: 'tfcreborn:metal/gear/bronze',
         gear_half: 'tfcreborn:metal/gear/half/bronze',
@@ -598,7 +598,7 @@ global.metals = {
         double_sheet: null,
         anvil: null,
 
-        nugget: 'create:brass_nugget',
+        nugget: 'tfcreborn:metal/nugget/brass',
         plate: 'tfcreborn:metal/plate/brass',
         gear: 'tfcreborn:metal/gear/brass',
         gear_half: 'tfcreborn:metal/gear/half/brass',
@@ -651,7 +651,7 @@ global.metals = {
         double_sheet: null,
         anvil: null,
         
-        nugget: 'immersiveengineering:nugget_copper',
+        nugget: 'tfcreborn:metal/nugget/copper',
         plate: 'tfcreborn:metal/plate/copper',
         gear: 'tfcreborn:metal/gear/copper',
         gear_half: 'tfcreborn:metal/gear/half/copper',
@@ -704,7 +704,7 @@ global.metals = {
         double_sheet: null,
         anvil: null,
 
-        nugget: 'minecraft:gold_nugget',
+        nugget: 'tfcreborn:metal/nugget/gold',
         plate: 'tfcreborn:metal/plate/gold',
         gear: 'tfcreborn:metal/gear/gold',
         gear_half: 'tfcreborn:metal/gear/half/gold',
@@ -757,7 +757,7 @@ global.metals = {
         double_sheet: null,
         anvil: null,
 
-        nugget: 'immersiveengineering:nugget_nickel',
+        nugget: 'tfcreborn:metal/nugget/nickel',
         plate: 'tfcreborn:metal/plate/nickel',
         gear: 'tfcreborn:metal/gear/nickel',
         gear_half: 'tfcreborn:metal/gear/half/nickel',
@@ -863,7 +863,7 @@ global.metals = {
         double_sheet: null,
         anvil: null,
 
-        nugget: 'immersiveengineering:nugget_silver',
+        nugget: 'tfcreborn:metal/nugget/silver',
         plate: 'tfcreborn:metal/plate/silver',
         gear: 'tfcreborn:metal/gear/silver',
         gear_half: 'tfcreborn:metal/gear/half/silver',
@@ -916,7 +916,7 @@ global.metals = {
         double_sheet: null,
         anvil: null,
 
-        nugget: 'forestry:tin_nugget',
+        nugget: 'tfcreborn:metal/nugget/tin',
         plate: 'tfcreborn:metal/plate/tin',
         gear: 'tfcreborn:metal/gear/tin',
         gear_half: 'tfcreborn:metal/gear/half/tin',
@@ -969,7 +969,7 @@ global.metals = {
         double_sheet: null,
         anvil: null,
 
-        nugget: 'create:zinc_nugget',
+        nugget: 'tfcreborn:metal/nugget/zinc',
         plate: 'tfcreborn:metal/plate/zinc',
         gear: 'tfcreborn:metal/gear/zinc',
         gear_half: 'tfcreborn:metal/gear/half/zinc',
@@ -1075,7 +1075,7 @@ global.metals = {
         double_sheet: null,
         anvil: null,
 
-        nugget: 'minecraft:iron_nugget',
+        nugget: 'tfcreborn:metal/nugget/wrought_iron',
         plate: 'tfcreborn:metal/plate/wrought_iron',
         gear: 'tfcreborn:metal/gear/wrought_iron',
         gear_half: 'tfcreborn:metal/gear/half/wrought_iron',
@@ -1181,7 +1181,7 @@ global.metals = {
         double_sheet: null,
         anvil: null,
 
-        nugget: 'immersiveengineering:nugget_steel',
+        nugget: 'tfcreborn:metal/nugget/steel',
         plate: 'tfcreborn:metal/plate/steel',
         gear: 'tfcreborn:metal/gear/steel',
         gear_half: 'tfcreborn:metal/gear/half/steel',

@@ -55,17 +55,15 @@ ClientEvents.lang('en_us', event => {
 
     // Metal Nuggets
     event.add('item.tfcreborn.metal.nugget.copper', 'Copper Nugget')
-    event.add('item.tfcreborn.metal.nugget.lead', 'Lead Nugget')
     event.add('item.tfcreborn.metal.nugget.silver', 'Silver Nugget')
-    event.add('item.tfcreborn.metal.nugget.constantan', 'Constantan Nugget')
-    event.add('item.tfcreborn.metal.nugget.electrum', 'Electrum Nugget')
     event.add('item.tfcreborn.metal.nugget.steel', 'Steel Nugget')
     event.add('item.tfcreborn.metal.nugget.wrought_iron', 'Wrought Iron Nugget')
     event.add('item.tfcreborn.metal.nugget.gold', 'Gold Nugget')
     event.add('item.tfcreborn.metal.nugget.zinc', 'Zinc Nugget')
     event.add('item.tfcreborn.metal.nugget.brass', 'Brass Nugget')
+    event.add('item.tfcreborn.metal.nugget.nickel', 'Nickel Nugget')
+    event.add('item.tfcreborn.metal.nugget.tin', 'Tin Nugget')
     event.add('item.tfcreborn.metal.nugget.bronze', 'Bronze Nugget')
-    event.add('item.tfcreborn.metal.nugget.cast_iron', 'Cast Iron Nugget')
 
     // Metal Powders
     event.add('item.tfcreborn.metal.powder.copper', 'Copper Powder')
