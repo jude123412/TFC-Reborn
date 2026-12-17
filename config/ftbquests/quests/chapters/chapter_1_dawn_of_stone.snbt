@@ -460,8 +460,22 @@
 				"0212C3CCC9F849A7"
 				"74F0F74C4F254A1E"
 			]
-			description: ["After a while you have arived at your first big goal. Being able to mine was easy, but no more. Expect mining large ore veins to take quite a while."]
+			description: ["After a while you have arived at your first big goal. Expect mining ore veins to take a while."]
 			id: "0D8932A9E9CD84BE"
+			rewards: [{
+				id: "4F2F6F866AC3E449"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"tfc:food": {
+							creationDate: 4026000L
+							traits: [ ]
+						}
+					}
+					id: "tfc_gourmet:adjika_bread"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "2F31F00038CD0363"
 				item: {
@@ -517,6 +531,17 @@
 			title: "Just let me mine"
 			x: 10.0d
 			y: 1.0d
+		}
+		{
+			id: "59189630858A2E1B"
+			tasks: [{
+				count: 32L
+				id: "018CFA2E09CDB1A0"
+				item: { Count: 32, id: "minecraft:charcoal" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 0.0d
 		}
 	]
 	title: "Chapter 1: Dawn of Stone \\& Bronze"
