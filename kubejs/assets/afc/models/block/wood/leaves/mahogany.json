@@ -1,0 +1,6 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "loader": "betterfoliage:leaves",
+  "leaves": "afc:block/wood/leaves/mahogany",
+  "fluff": "afc:block/wood/leaves/mahogany_fluff"
+}

@@ -1,0 +1,6 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "loader": "betterfoliage:leaves",
+  "leaves": "afc:block/wood/leaves/bald_cypress",
+  "fluff": "afc:block/wood/leaves/bald_cypress_fluff"
+}
