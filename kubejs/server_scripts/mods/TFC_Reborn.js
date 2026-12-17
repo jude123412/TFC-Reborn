@@ -16,7 +16,7 @@ TFCEvents.data(event => {
     event.itemHeat('tfcreborn:ceramic/unfired_refactory_brick', 0.8, null, null)
 
     // Unfired Ceramics
-    event.itemHeat('tfcreborn:insulator/unfired_ceramic', 2.332, null, null)
+    event.itemHeat('tfcreborn:ceramic/unfired_ceramic_insulator', 2.332, null, null)
     event.itemHeat('tfcreborn:ceramic/unfired_ceramic_plate', 2.332, null, null)
 
     // Pipe Frame
@@ -287,7 +287,7 @@ ServerEvents.recipes(event => {
             ' XXX '
         ],
         result: {
-            item: 'tfcreborn:insulator/unfired_ceramic'
+            item: 'tfcreborn:ceramic/unfired_ceramic_insulator'
         }
     })
 
@@ -295,10 +295,10 @@ ServerEvents.recipes(event => {
     event.custom({
         type: 'tfc:heating',
         ingredient: {
-            item: 'tfcreborn:insulator/unfired_ceramic'
+            item: 'tfcreborn:ceramic/unfired_ceramic_insulator'
         },
         result_item: {
-            item: 'tfcreborn:insulator/ceramic'
+            item: 'tfcreborn:ceramic/ceramic_insulator'
         },
         temperature: 1399
     })
@@ -318,7 +318,7 @@ ServerEvents.recipes(event => {
             tag: 'tfc:glass_batches'
         },
         result: {
-            item: 'tfcreborn:insulator/glass'
+            item: 'tfcreborn:glass_insulator'
         }
     })
 

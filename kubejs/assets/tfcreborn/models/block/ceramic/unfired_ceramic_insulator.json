@@ -5,7 +5,7 @@
     "loader":"forge:obj",
     "model":"immersiveengineering:models/block/connector/connector_lv.obj",
     "textures":{
-        "particle":"tfcreborn:block/insulator/unfired_ceramic",
-        "texture":"tfcreborn:block/insulator/unfired_ceramic"
+        "particle":"tfcreborn:block/ceramic/unfired_ceramic_insulator",
+        "texture":"tfcreborn:block/ceramic/unfired_ceramic_insulator"
     }
 }

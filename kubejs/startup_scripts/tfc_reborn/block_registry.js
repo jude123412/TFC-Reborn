@@ -12,42 +12,6 @@ StartupEvents.registry('block', event => {
         .tagItem('rosia:fire_box_fuel')
         .tagItem('forge:storage_blocks')
         .tagItem('forge:storage_blocks/coal_coke')
-
-    // Unfired Insulator
-    event.create('tfcreborn:insulator/unfired_ceramic')
-        .model('tfcreborn:block/insulator/unfired_ceramic')
-        .gravelSoundType()
-        .hardness(0.6)
-        .resistance(0.5)
-        .fullBlock(false)
-        .notSolid()
-        .box(5, 0, 5, 11, 8, 11)
-        .tagBlock('minecraft:mineable/shovel')
-    
-    // Insulator
-    event.create('tfcreborn:insulator/ceramic')
-        .model('tfcreborn:block/insulator/ceramic')
-        .stoneSoundType()
-        .hardness(1.5)
-        .resistance(6)
-        .requiresTool(true)
-        .fullBlock(false)
-        .notSolid()
-        .box(5, 0, 5, 11, 8, 11)
-        .tagBlock('minecraft:mineable/pickaxe')
-
-    // Glass Insulator
-    event.create('tfcreborn:insulator/glass')
-        .model('tfcreborn:block/insulator/glass')
-        .glassSoundType()
-        .hardness(1.5)
-        .resistance(6)
-        .requiresTool(true)
-        .fullBlock(false)
-        .notSolid()
-        .renderType('translucent')
-        .box(5, 0, 5, 11, 14, 11)
-        .tagBlock('minecraft:mineable/pickaxe')
     
     // Precision Machine Frame
     event.create('tfcreborn:precision_machine_frame')

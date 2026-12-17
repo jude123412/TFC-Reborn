@@ -158,6 +158,6 @@
   "loader":"forge:obj",
   "model":"immersiveengineering:models/block/connector/connector_lv.obj",
   "textures":{
-    "texture":"tfcreborn:block/insulator/ceramic"
+    "texture":"tfcreborn:block/ceramic/unfired_ceramic_insulator"
   }
 }

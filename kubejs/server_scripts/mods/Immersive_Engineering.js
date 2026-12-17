@@ -181,7 +181,7 @@ ServerEvents.recipes(event => {
         {
             R: '#forge:dusts/redstone',
             S: '#forge:rods/electrum',
-            C: 'tfcreborn:insulator/ceramic'
+            C: 'tfcreborn:ceramic/ceramic_insulator'
         }
     )
 
@@ -196,7 +196,7 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#forge:rods/copper',
-            C: 'tfcreborn:insulator/ceramic'
+            C: 'tfcreborn:ceramic/ceramic_insulator'
         }
     )
 
@@ -210,7 +210,7 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#forge:rods/copper',
-            C: 'tfcreborn:insulator/ceramic'
+            C: 'tfcreborn:ceramic/ceramic_insulator'
         }
     )
 
@@ -225,7 +225,7 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#forge:rods/electrum',
-            C: 'tfcreborn:insulator/ceramic'
+            C: 'tfcreborn:ceramic/ceramic_insulator'
         }
     )
 
@@ -239,11 +239,11 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#forge:rods/electrum',
-            C: 'tfcreborn:insulator/ceramic'
+            C: 'tfcreborn:ceramic/ceramic_insulator'
         }
     )
 
-    // MV Wire Connector
+    // HV Wire Connector
     event.remove({id: 'immersiveengineering:crafting/connector_hv'})
     event.shaped(
         Item.of('immersiveengineering:connector_hv', 4),
@@ -254,11 +254,11 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#forge:rods/aluminum',
-            C: 'tfcreborn:insulator/ceramic'
+            C: 'tfcreborn:ceramic/ceramic_insulator'
         }
     )
 
-    // MV Wire Relay
+    // HV Wire Relay
     event.remove({id: 'immersiveengineering:crafting/connector_hv_relay'})
     event.shaped(
         Item.of('immersiveengineering:connector_hv_relay', 8),
@@ -269,7 +269,7 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#forge:rods/aluminum',
-            C: 'tfcreborn:insulator/glass'
+            C: 'tfcreborn:glass_insulator'
         }
     )
 

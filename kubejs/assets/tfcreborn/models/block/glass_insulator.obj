@@ -1,5 +1,5 @@
 # Model created by Damien A.W. Hazard
-mtllib glass.mtl
+mtllib glass_insulator.mtl
 
 o relayHV
 v 0.406250 -0.000000 0.406250

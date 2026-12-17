@@ -192,12 +192,15 @@ ClientEvents.lang('en_us', event => {
     event.add('item.tfcreborn.lv_capacitor_bank', 'LV MLCC Capacitor Bank')
     event.add('item.tfcreborn.mv_capacitor_bank', 'MV MLCC Capacitor Bank')
     event.add('item.tfcreborn.hv_capacitor_bank', 'HV MLCC Capacitor Bank')
+    event.add('item.tfcreborn.glass_insulator', 'Glass Insulator')
 
     // Ceramics
     event.add('item.tfcreborn.ceramic.unfired_refactory_brick', 'Unfired Refactory Brick')
     event.add('item.tfcreborn.ceramic.refactory_brick', 'Refactory Brick')
     event.add('item.tfcreborn.ceramic.unfired_ceramic_plate', 'Unfired Ceramic Plate')
     event.add('item.tfcreborn.ceramic.ceramic_plate', 'Ceramic Plate')
+    event.add('item.tfcreborn.ceramic.unfired_ceramic_insulator', 'Unfired Ceramic Insulator')
+    event.add('item.tfcreborn.ceramic.ceramic_insulator', 'Ceramic Insulator')
 
     // Ore Powders
     event.add('item.tfcreborn.powder.chromite', 'Chromite Powder')
@@ -423,9 +426,6 @@ ClientEvents.lang('en_us', event => {
 
     // Blocks
     event.add('block.tfcreborn.coal_coke_block', 'Block of Coal Coke')
-    event.add('block.tfcreborn.insulator.unfired_ceramic', 'Unfired Ceramic Insulator')
-    event.add('block.tfcreborn.insulator.ceramic', 'Ceramic Insulator')
-    event.add('block.tfcreborn.insulator.glass', 'Glass Insulator')
     event.add('block.tfcreborn.precision_machine_frame', 'Precision Machine Frame')
     event.add('block.tfcreborn.refactory_clay_block', 'Refactory Clay Block')
     event.add('block.tfcreborn.refactory_bricks', 'Refactory Bricks')

@@ -156,5 +156,8 @@
   },
   "flip_v":true,
   "loader":"forge:obj",
-  "model":"tfcreborn:models/block/insulator/glass.obj"
+  "model":"immersiveengineering:models/block/connector/connector_lv.obj",
+  "textures":{
+    "texture":"tfcreborn:block/ceramic/ceramic_insulator"
+  }
 }
