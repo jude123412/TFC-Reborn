@@ -545,7 +545,7 @@ global.metals = {
         double_sheet: null,
         anvil: null,
 
-        nugget: 'mekanism:nugget_bronze',
+        nugget: 'railcraft:bronze_nugget',
         plate: 'tfcreborn:metal/plate/bronze',
         gear: 'tfcreborn:metal/gear/bronze',
         gear_half: 'tfcreborn:metal/gear/half/bronze',

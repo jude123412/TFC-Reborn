@@ -62,9 +62,6 @@
     "jade_robot": true,
     "jade_owner": false
   },
-  "dtaddon_lib": {
-    "maple_spile": true
-  },
   "railcraft": {
     "signals": true,
     "track_component": true,
@@ -172,6 +169,7 @@
     "fishing_hook": true,
     "water_wheel": true,
     "crankshaft": true,
+    "mana_forge": true,
     "powder_keg": true,
     "pit_kiln_internal": true,
     "fish": true,
@@ -194,13 +192,6 @@
     "slurry": true,
     "energy": true,
     "tooltip_renderer": true
-  },
-  "dynamictrees": {
-    "rooty_water": true,
-    "pod": true,
-    "fruit": true,
-    "rooty": true,
-    "branch": true
   },
   "corpse": {
     "corpse": true

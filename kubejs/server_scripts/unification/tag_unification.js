@@ -456,10 +456,10 @@ ServerEvents.tags('block', event => {
 ServerEvents.tags('entity_type', event => {
 
     // TFC Monsters
-    event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_creeper')
-    event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_enderman')
-    event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_skeleton')
-    event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_stray')
-    event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_wither_skeleton')
+    // event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_creeper')
+    // event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_enderman')
+    // event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_skeleton')
+    // event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_stray')
+    // event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_wither_skeleton')
 })
 

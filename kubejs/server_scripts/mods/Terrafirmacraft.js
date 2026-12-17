@@ -395,114 +395,21 @@ ServerEvents.recipes(event => {
     event.remove({id: 'tfc_ie_addon:crusher/fluxstone'})
     event.remove({id: 'tfc:crafting/flux'})
     event.shapeless(
-        Item.of('tfc:powder/flux', 2),
+        Item.of('tfc:powder/lime', 2),
         [
-            'tfcreborn:quicklime',
+            '#tfc:fluxstone',
             '#tfc:hammers'
         ]
     ).damageIngredient('#tfc:hammers')
-    tfc.quern(
-        Item.of('tfc:powder/flux', 2),
-        'tfcreborn:quicklime'
+    global.simpleCrushingRecipe(
+        event, 
+        'tfcreborn:quicklime', 
+        'tfc:powder/flux', 
+        1, 
+        2
     )
-    event.custom({
-        type: 'create:milling',
-        ingredients: [
-            {
-                item: 'tfc:ore/borax'
-            }
-        ],
-        processingTime: 200,
-        results: [
-            {
-                item: 'tfc:powder/flux',
-                count: 6
-            }
-        ]
-    })
-    event.custom({
-        type: 'create:milling',
-        ingredients: [
-            {
-                item: 'tfcreborn:quicklime'
-            }
-        ],
-        processingTime: 200,
-        results: [
-            {
-                item: 'tfc:powder/flux',
-                count: 2
-            }
-        ]
-    })
-    event.custom({
-        type: 'railcraft:crusher',
-        ingredient: {
-            item: 'tfc:ore/borax'
-        },
-        outputs: [
-            {
-                probability: 1.0,
-                result: {
-                    item: 'tfc:powder/flux'      
-                },
-                count: 6
-            }
-        ]
-    })
-    event.custom({
-        type: 'railcraft:crusher',
-        ingredient: {
-            item: 'tfcreborn:quicklime'
-        },
-        outputs: [
-            {
-                probability: 1.0,
-                result: {
-                    item: 'tfc:powder/flux'      
-                },
-                count: 2
-            }
-        ]
-    })
-    event.custom({
-        type: "immersiveengineering:crusher",
-        energy: 3000,
-        input: {
-            item: 'tfcreborn:quicklime'
-        },
-        result: {
-            item: 'tfc:powder/flux',
-            count: 2
-        },
-        secondaries: []
-    })
-    event.custom({
-        type: 'mekanism:crushing',
-        input: {
-            ingredient: {
-                item: 'tfc:ore/borax'
-            }
-        },
-        output: {
-            item: 'tfc:powder/flux',
-            count: 6
-        }
-    })
-    event.custom({
-        type: 'mekanism:crushing',
-        input: {
-            ingredient: {
-                item: 'tfcreborn:quicklime'
-            }
-        },
-        output: {
-            item: 'tfc:powder/flux',
-            count: 2
-        }
-    })
-
-    // Limestone
+    
+    // Lime
     event.remove({id: 'tfc:heating/lime'})
     event.shapeless(
         Item.of('tfc:powder/lime', 2),
@@ -511,64 +418,13 @@ ServerEvents.recipes(event => {
             '#tfc:hammers'
         ]
     ).damageIngredient('#tfc:hammers')
-    tfc.quern(
-        Item.of('tfc:powder/lime', 2),
-        '#tfc:fluxstone'
+    global.simpleCrushingRecipe(
+        event, 
+        '#tfc:fluxstone', 
+        'tfc:powder/lime', 
+        1, 
+        2
     )
-    event.custom({
-        type: 'create:milling',
-        ingredients: [
-            {
-                tag: 'tfc:fluxstone'
-            }
-        ],
-        processingTime: 200,
-        results: [
-            {
-                item: 'tfc:powder/lime',
-                count: 2
-            }
-        ]
-    })
-    event.custom({
-        type: 'railcraft:crusher',
-        ingredient: {
-            tag: 'tfc:fluxstone'
-        },
-        outputs: [
-            {
-                probability: 1.0,
-                result: {
-                    item: 'tfc:powder/lime'      
-                },
-                count: 2
-            }
-        ]
-    })
-    event.custom({
-        type: "immersiveengineering:crusher",
-        energy: 3000,
-        input: {
-            tag: 'tfc:fluxstone'
-        },
-        result: {
-            item: 'tfc:powder/lime',
-            count: 2
-        },
-        secondaries: []
-    })
-    event.custom({
-        type: 'mekanism:crushing',
-        input: {
-            ingredient: {
-                tag: 'tfc:fluxstone'
-            }
-        },
-        output: {
-            item: 'tfc:powder/lime',
-            count: 2
-        }
-    })
     
     // Raw Brown Sandstone
     event.shaped(

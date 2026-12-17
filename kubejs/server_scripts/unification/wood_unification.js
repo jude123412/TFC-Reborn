@@ -117,36 +117,6 @@ ServerEvents.recipes(event => {
                 ],
                 t.wood
             )
-            event.custom({
-                type: 'mekanism:sawing',
-                input: {
-                    ingredient: {
-                        item: t.log
-                    }
-                },
-                mainOutput: {
-                    item: t.stripped_log
-                },
-                secondaryChance: 1.0,
-                secondaryOutput: {
-                    item: t.bark
-                }
-            })
-            event.custom({
-                type: 'mekanism:sawing',
-                input: {
-                    ingredient: {
-                        item: t.wood
-                    }
-                },
-                mainOutput: {
-                    item: t.stripped_wood
-                },
-                secondaryChance: 1.0,
-                secondaryOutput: {
-                    item: t.bark
-                }
-            })
         }
 
         // Support
@@ -241,38 +211,6 @@ ServerEvents.recipes(event => {
                     item: t.stripped_wood
                 }
             })
-            event.custom({
-                type: 'mekanism:sawing',
-                input: {
-                    ingredient: {
-                        item: t.stripped_log
-                    }
-                },
-                mainOutput: {
-                    item: t.support,
-                    count: 5
-                },
-                secondaryChance: 1.0,
-                secondaryOutput: {
-                    item: 'tfcreborn:powder/wood'
-                }
-            })
-            event.custom({
-                type: 'mekanism:sawing',
-                input: {
-                    ingredient: {
-                        item: t.stripped_wood
-                    }
-                },
-                mainOutput: {
-                    item: t.support,
-                    count: 5
-                },
-                secondaryChance: 1.0,
-                secondaryOutput: {
-                    item: 'tfcreborn:powder/wood'
-                }
-            })
         }
 
         // Lumber
@@ -322,22 +260,6 @@ ServerEvents.recipes(event => {
                         item: t.support
                     }
                 ]
-            })
-            event.custom({
-                type: 'mekanism:sawing',
-                input: {
-                    ingredient: {
-                        item: t.support
-                    }
-                },
-                mainOutput: {
-                    item: t.lumber,
-                    count: 4
-                },
-                secondaryChance: 1.0,
-                secondaryOutput: {
-                    item: 'tfcreborn:powder/wood'
-                }
             })
         }
 

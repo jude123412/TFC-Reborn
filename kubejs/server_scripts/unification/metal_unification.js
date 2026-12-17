@@ -969,18 +969,6 @@ ServerEvents.recipes(event => {
                 secondaries: []
             })
 
-            event.custom({
-                type: 'mekanism:crushing',
-                input: {
-                    ingredient: {
-                        item: m.ingot
-                    }
-                },
-                output: {
-                    item: m.dust
-                }
-            })
-
             tfc.heating(m.dust, m.melt)
                 .resultFluid(Fluid.of(m.fluid, 100))
         }
