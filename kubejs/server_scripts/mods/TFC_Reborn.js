@@ -83,6 +83,13 @@ TFCEvents.data(event => {
         'tfcreborn:refactory_clay',
         'tfcreborn:refactory_clay'
     )
+
+    // TFC Foods
+    // Stuffed Potato
+    event.itemSize('tfcreborn:food/stuffed_potato', 'small', 'light')
+    event.foodItem('tfcreborn:food/stuffed_potato', food => {
+        food.type('dynamic')
+    })
 })
 
 ServerEvents.recipes(event => {
@@ -1469,6 +1476,67 @@ ServerEvents.recipes(event => {
             result: {
                 item: 'tfcreborn:hv_capacitor_bank'
             }
+        }
+    })
+
+    // Baked Potato
+    event.custom({
+        type: 'tfc:damage_inputs_shaped_crafting',
+        recipe: {
+            type: 'tfc:advanced_shaped_crafting',
+            pattern: [
+                'ZX',
+                'YY',
+            ],
+            key: {
+                X: {
+                    type: 'tfc:not_rotten',
+                    ingredient: {
+                        item: 'tfc:food/baked_potato'
+                    }
+                },
+                Y: {
+                    type: 'tfc:not_rotten',
+                    ingredient: {
+                        tag: 'tfc:foods/stuffed_potato_ingredients'
+                    }
+                },
+                Z: {
+                    tag: 'tfc:knives'
+                }
+            },
+            result: {
+                stack: {
+                    item: 'tfcreborn:food/stuffed_potato'
+                },
+                modifiers: [
+                    {
+                        type: 'tfc:meal',
+                        food: {
+                            hunger: 4,
+                            saturation: 1,
+                            decay_modifier: 4.5
+                        },
+                        portions: [
+                            {
+                                ingredient: {
+                                    item: 'tfc:food/baked_potato'
+                                },
+                                nutrient_modifier: 0.5,
+                                saturation_modifier: 0.5,
+                                water_modifier: 0.5
+                            },
+                            {
+                                nutrient_modifier: 0.8,
+                                water_modifier: 0.8,
+                                saturation_modifier: 0.8
+                            }
+                        ]
+                    }
+                ]
+            },
+            input_row: 0,
+            input_column: 1
         }
     })
 })

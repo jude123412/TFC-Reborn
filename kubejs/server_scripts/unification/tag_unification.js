@@ -285,6 +285,11 @@ ServerEvents.tags('item', event => {
     event.add('tfc:axes_that_log', 'avaritia:blaze_axe')
     event.add('tfc:axes_that_log', 'avaritia:crystal_axe')
 
+    // TFC Stuffed Potato Ingredients
+    event.add('tfc:foods/stuffed_potato_ingredients', '#tfc:foods/dairy')
+    event.add('tfc:foods/stuffed_potato_ingredients', '#tfc:foods/fruits')
+    event.add('tfc:foods/stuffed_potato_ingredients', '#tfc:foods/cook_meats')
+
     // Minecreaft Iron
     event.remove('forge:ingots/cast_iron', 'minecraft:iron_ingot')
     event.add('forge:ingots/wrought_iron', 'minecraft:iron_ingot')

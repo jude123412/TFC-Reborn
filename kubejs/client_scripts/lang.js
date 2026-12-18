@@ -1,5 +1,8 @@
 ClientEvents.lang('en_us', event => {
 
+    // Food
+    event.add('item.tfcreborn.food.stuffed_potato', 'Stuffed Potato')
+
     // Metal Plates
     event.add('item.tfcreborn.metal.plate.copper', 'Copper Plate')
     event.add('item.tfcreborn.metal.plate.aluminum', 'Aluminium Plate')
@@ -170,7 +173,6 @@ ClientEvents.lang('en_us', event => {
     event.add('item.tfcreborn.powder.ender', 'Ender Pearl Powder')
     event.add('item.tfcreborn.powder.concentrated_blasting_mixture', 'Concentrated Blasting Mixture')
     event.add('item.tfcreborn.powder.nitrated_blasting_mixture', 'Nitrated Blasting Powder')
-
 
     // Misc Items
     event.add('item.tfcreborn.coal_coke', 'Coal Coke')
