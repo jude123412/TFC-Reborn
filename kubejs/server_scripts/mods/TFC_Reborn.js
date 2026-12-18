@@ -1515,7 +1515,7 @@ ServerEvents.recipes(event => {
                         food: {
                             hunger: 4,
                             saturation: 1,
-                            decay_modifier: 4.5
+                            decay_modifier: 3.0
                         },
                         portions: [
                             {
