@@ -35,10 +35,6 @@ TFCEvents.data(event => {
         if (o.ore_roasted_brick && o.ore_roasted_brick.startsWith('tfcreborn:')) {
             event.itemHeat(o.ore_roasted_brick, m.capacity / 2, m.work, m.weld)
         }
-
-        if (o.ore_sand && o.ore_sand.startsWith('tfcreborn:')) {
-            event.itemHeat(o.ore_sand, m.capacity, m.work, m.weld)
-        }
     }
 })
 
@@ -474,21 +470,6 @@ ServerEvents.recipes(event => {
                 secondaries: [],
                 time: 100
             })
-
-            // Ore Sand Heating
-            if (o.ore_sand.startsWith('tfcreborn:')) {
-                event.custom({
-                    type: 'tfc:heating',
-                    ingredient: {
-                        item: o.ore_sand
-                    },
-                    result_fluid: {
-                        fluid: m.fluid,
-                        amount: 100
-                    },
-                    temperature: m.melt
-                })
-            } 
         }
     }
 })
