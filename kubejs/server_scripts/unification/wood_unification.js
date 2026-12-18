@@ -3,6 +3,8 @@ ServerEvents.recipes(event => {
     const create = event.recipes.create
     const tfc = event.recipes.tfc
 
+    const registeredSupports = new Set()
+
     // Recipe Removal
     event.remove({id: /create:cutting\/runtime_generated\/compat\/minecraft\/.*/})
     event.remove({id: /create:cutting\/compat\/immersiveengineering\/.*/})
@@ -67,42 +69,66 @@ ServerEvents.recipes(event => {
         
         // Stripped Log/Wood
         if (t.log && t.wood && t.stripped_log && t.stripped_wood && t.bark) {
-            lychee.block_interacting(
-                '#minecraft:axes', 
-                BlockPredicate.of(t.log)
-            ).post([ 
-                Post.drop_item(Item.of(t.bark)).withChance(0.5),
-                Post.place(t.stripped_log),
-                Post.damage_item(),
-                Post.execute('playsound minecraft:item.axe.strip master @a ~ ~ ~ 0.8 1')
-            ])
-            lychee.block_interacting(
-                '#minecraft:axes', 
-                BlockPredicate.of(t.wood)
-            ).post([ 
-                Post.drop_item(Item.of(t.bark)).withChance(0.5),
-                Post.place(t.stripped_wood),
-                Post.damage_item(),
-                Post.execute('playsound minecraft:item.axe.strip master @a ~ ~ ~ 0.8 1')
-            ])
-            lychee.block_interacting(
-                '#tfc:saws', 
-                BlockPredicate.of(t.log)
-            ).post([ 
-                Post.drop_item(Item.of(t.bark)).withChance(0.5),
-                Post.place(t.stripped_log),
-                Post.damage_item(),
-                Post.execute('playsound minecraft:item.axe.strip master @a ~ ~ ~ 0.8 1')
-            ])
-            lychee.block_interacting(
-                '#tfc:saws', 
-                BlockPredicate.of(t.wood)
-            ).post([ 
-                Post.drop_item(Item.of(t.bark)).withChance(0.5),
-                Post.place(t.stripped_wood),
-                Post.damage_item(),
-                Post.execute('playsound minecraft:item.axe.strip master @a ~ ~ ~ 0.8 1')
-            ])
+            event.custom({
+                type: 'tfc:extra_products_shapeless_crafting',
+                extra_products: [
+                    {
+                        item: t.bark
+                    }
+                ],
+                recipe: {
+                    type: 'tfc:damage_inputs_shapeless_crafting',
+                    recipe: {
+                        type: 'tfc:advanced_shapeless_crafting',
+                        ingredients: [
+                            {
+                                item: t.log
+                            },
+                            {
+                                tag: 'tfc:saws'
+                            }
+                        ],
+                        primary_ingredient: {
+                            item: t.log
+                        },
+                        result: {
+                            stack: {
+                                item: t.stripped_log
+                            }
+                        }
+                    }
+                }
+            })
+            event.custom({
+                type: 'tfc:extra_products_shapeless_crafting',
+                extra_products: [
+                    {
+                        item: t.bark
+                    }
+                ],
+                recipe: {
+                    type: 'tfc:damage_inputs_shapeless_crafting',
+                    recipe: {
+                        type: 'tfc:advanced_shapeless_crafting',
+                        ingredients: [
+                            {
+                                item: t.wood
+                            },
+                            {
+                                tag: 'tfc:saws'
+                            }
+                        ],
+                        primary_ingredient: {
+                            item: t.wood
+                        },
+                        result: {
+                            stack: {
+                                item: t.stripped_wood
+                            }
+                        }
+                    }
+                }
+            })
             create.cutting(
                 [
                     t.stripped_log,
@@ -121,22 +147,68 @@ ServerEvents.recipes(event => {
 
         // Support
         if (t.log && t.wood && t.stripped_log && t.stripped_wood && t.support && t.bark) {
-            lychee.block_interacting(
-                '#minecraft:axes', 
-                BlockPredicate.of(t.stripped_log)
-            ).post([ 
-                Post.drop_item(Item.of(t.support, 2)),
-                Post.place('minecraft:air'),
-                Post.damage_item()
-            ])
-            lychee.block_interacting(
-                '#minecraft:axes', 
-                BlockPredicate.of(t.stripped_wood)
-            ).post([ 
-                Post.drop_item(Item.of(t.support, 2)),
-                Post.place('minecraft:air'),
-                Post.damage_item()
-            ])
+            event.custom({
+                type: 'tfc:extra_products_shapeless_crafting',
+                extra_products: [
+                    {
+                        item: 'tfcreborn:powder/wood'
+                    }
+                ],
+                recipe: {
+                    type: 'tfc:damage_inputs_shapeless_crafting',
+                    recipe: {
+                        type: 'tfc:advanced_shapeless_crafting',
+                        ingredients: [
+                            {
+                                item: t.stripped_log
+                            },
+                            {
+                                tag: 'tfc:saws'
+                            }
+                        ],
+                        primary_ingredient: {
+                            item: t.stripped_log
+                        },
+                        result: {
+                            stack: {
+                                item: t.support,
+                                count: 2
+                            }
+                        }
+                    }
+                }
+            })
+            event.custom({
+                type: 'tfc:extra_products_shapeless_crafting',
+                extra_products: [
+                    {
+                        item: 'tfcreborn:powder/wood'
+                    }
+                ],
+                recipe: {
+                    type: 'tfc:damage_inputs_shapeless_crafting',
+                    recipe: {
+                        type: 'tfc:advanced_shapeless_crafting',
+                        ingredients: [
+                            {
+                                item: t.stripped_wood
+                            },
+                            {
+                                tag: 'tfc:saws'
+                            }
+                        ],
+                        primary_ingredient: {
+                            item: t.stripped_wood
+                        },
+                        result: {
+                            stack: {
+                                item: t.support,
+                                count: 2
+                            }
+                        }
+                    }
+                }
+            })
             create.cutting(
                 [
                     Item.of(t.support, 3),
@@ -214,25 +286,41 @@ ServerEvents.recipes(event => {
         }
 
         // Lumber
-        if (t.stripped_log && t.stripped_wood && t.support && t.bark) {
-            lychee.block_interacting(
-                '#tfc:saws', 
-                BlockPredicate.of(t.stripped_log)
-            ).post([ 
-                Post.drop_item(Item.of(t.lumber, 4)),
-                Post.drop_item(Item.of('tfcreborn:powder/wood')),
-                Post.place('minecraft:air'),
-                Post.damage_item()
-            ])
-            lychee.block_interacting(
-                '#tfc:saws', 
-                BlockPredicate.of(t.stripped_wood)
-            ).post([ 
-                Post.drop_item(Item.of(t.lumber, 4)),
-                Post.drop_item(Item.of('tfcreborn:powder/wood')),
-                Post.place('minecraft:air'),
-                Post.damage_item()
-            ])
+        if (t.stripped_log && t.stripped_wood && t.support && t.bark && t.lumber && !registeredSupports.has(t.support)) {
+            // Add once so extra recipes don't get added
+            registeredSupports.add(t.support)
+
+            event.custom({
+                type: 'tfc:extra_products_shapeless_crafting',
+                extra_products: [
+                    {
+                        item: 'tfcreborn:powder/wood'
+                    }
+                ],
+                recipe: {
+                    type: 'tfc:damage_inputs_shapeless_crafting',
+                    recipe: {
+                        type: 'tfc:advanced_shapeless_crafting',
+                        ingredients: [
+                            {
+                                item: t.support
+                            },
+                            {
+                                tag: 'tfc:saws'
+                            }
+                        ],
+                        primary_ingredient: {
+                            item: t.support
+                        },
+                        result: {
+                            stack: {
+                                item: t.lumber,
+                                count: 4
+                            }
+                        }
+                    }
+                }
+            })
             create.cutting(
                 [
                     Item.of(t.lumber, 4),
