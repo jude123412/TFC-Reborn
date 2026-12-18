@@ -276,6 +276,12 @@ ServerEvents.recipes(event => {
     for (const metal in global.metals) {
         let m = global.metals[metal]
 
+        let tool_rod = m.tool_rod == null ? null : m.tool_rod.startsWith('#') ? {
+            tag: m.tool_rod.substring(1)
+        } : {
+            item: m.tool_rod
+        }
+
         // New Metals
         if (m.is_custom) {
             if (m.ingot != null) {
@@ -298,12 +304,20 @@ ServerEvents.recipes(event => {
             }
 
             if (m.double_ingot && m.ingot != null) {
-                tfc.welding(
-                    TFC.itemStackProvider.of(m.double_ingot).copyHeat(),
-                    Ingredient.of(m.ingot),
-                    Ingredient.of(m.ingot),
-                    m.tier - 1
-                )
+                event.custom({
+                    type: 'tfc:welding',
+                    first_input: {
+                        item: m.ingot
+                    },
+                    second_input: {
+                        item: m.ingot
+                    },
+                    tier: m.tier > 0 ? m.tier - 1 : 0,
+                    result: {
+                        item: m.double_ingot
+                    },
+                    combine_forging_bonus: false
+                })
 
                 tfc.heating(m.double_ingot , m.melt)
                     .resultFluid(Fluid.of(m.fluid, 200))
@@ -315,99 +329,160 @@ ServerEvents.recipes(event => {
                     .useDurability(true)
             }
             
-            if (m.pickaxe && m.pickaxe_head && m.tool_rod != null) {
+            if (m.pickaxe && m.pickaxe_head && tool_rod != null) {
                 event.remove({output: m.pickaxe})
 
-                event.shaped(
-                    Item.of(m.pickaxe),
-                    [
-                        'H',
-                        'S'
+                event.custom({
+                    type: 'tfc:advanced_shaped_crafting',
+                    result: {
+                        stack: {
+                            item: m.pickaxe
+                        },
+                        modifiers: [
+                            'tfc:copy_forging_bonus'
+                        ]
+                    },
+                    pattern: [
+                        'X',
+                        'Y'
                     ],
-                    {
-                        H: m.pickaxe_head,
-                        S: m.tool_rod,
-                    }
-                )
+                    key: {
+                        X: {
+                            item: m.pickaxe_head
+                        },
+                        Y: tool_rod
+                    },
+                    input_row: 0,
+                    input_column: 0
+                })
 
                 tfc.heating(m.pickaxe, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 100))
                     .useDurability(true)
             }
 
-            if (m.axe && m.axe_head && m.tool_rod != null) {
+            if (m.axe && m.axe_head && tool_rod != null) {
                 event.remove({output: m.axe})
 
-                event.shaped(
-                    Item.of(m.axe),
-                    [
-                        'H',
-                        'S'
+                event.custom({
+                    type: 'tfc:advanced_shaped_crafting',
+                    result: {
+                        stack: {
+                            item: m.axe
+                        },
+                        modifiers: [
+                            'tfc:copy_forging_bonus'
+                        ]
+                    },
+                    pattern: [
+                        'X',
+                        'Y'
                     ],
-                    {
-                        H: m.axe_head,
-                        S: m.tool_rod,
-                    }
-                )
+                    key: {
+                        X: {
+                            item: m.axe_head
+                        },
+                        Y: tool_rod
+                    },
+                    input_row: 0,
+                    input_column: 0
+                })
 
                 tfc.heating(m.axe, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 100))
                     .useDurability(true)
             }
 
-            if (m.shovel && m.shovel_head && m.tool_rod != null) {
+            if (m.shovel && m.shovel_head && tool_rod != null) {
                 event.remove({output: m.shovel})
 
-                event.shaped(
-                    Item.of(m.shovel),
-                    [
-                        'H',
-                        'S'
+                event.custom({
+                    type: 'tfc:advanced_shaped_crafting',
+                    result: {
+                        stack: {
+                            item: m.shovel
+                        },
+                        modifiers: [
+                            'tfc:copy_forging_bonus'
+                        ]
+                    },
+                    pattern: [
+                        'X',
+                        'Y'
                     ],
-                    {
-                        H: m.shovel_head,
-                        S: m.tool_rod,
-                    }
-                )
+                    key: {
+                        X: {
+                            item: m.shovel_head
+                        },
+                        Y: tool_rod
+                    },
+                    input_row: 0,
+                    input_column: 0
+                })
+
                 tfc.heating(m.shovel, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 100))
                     .useDurability(true)
             }
 
-            if (m.hoe && m.hoe_head && m.tool_rod != null) {
+            if (m.hoe && m.hoe_head && tool_rod != null) {
                 event.remove({output: m.hoe})
 
-                event.shaped(
-                    Item.of(m.hoe),
-                    [
-                        'H',
-                        'S'
+                event.custom({
+                    type: 'tfc:advanced_shaped_crafting',
+                    result: {
+                        stack: {
+                            item: m.hoe
+                        },
+                        modifiers: [
+                            'tfc:copy_forging_bonus'
+                        ]
+                    },
+                    pattern: [
+                        'X',
+                        'Y'
                     ],
-                    {
-                        H: m.hoe_head,
-                        S: m.tool_rod,
-                    }
-                )
+                    key: {
+                        X: {
+                            item: m.hoe_head
+                        },
+                        Y: tool_rod
+                    },
+                    input_row: 0,
+                    input_column: 0
+                })
 
                 tfc.heating(m.hoe, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 100))
                     .useDurability(true)
             }
 
-            if (m.sword && m.sword_blade && m.tool_rod != null) {
+            if (m.sword && m.sword_blade && tool_rod != null) {
                 event.remove({output: m.sword})
 
-                event.shaped(
-                    Item.of(m.sword),
-                    [
-                        'H',
-                        'S'
+                event.custom({
+                    type: 'tfc:advanced_shaped_crafting',
+                    result: {
+                        stack: {
+                            item: m.sword
+                        },
+                        modifiers: [
+                            'tfc:copy_forging_bonus'
+                        ]
+                    },
+                    pattern: [
+                        'X',
+                        'Y'
                     ],
-                    {
-                        H: m.sword_blade,
-                        S: m.tool_rod,
-                    }
-                )
+                    key: {
+                        X: {
+                            item: m.sword_blade
+                        },
+                        Y: tool_rod
+                    },
+                    input_row: 0,
+                    input_column: 0
+                })
 
                 tfc.heating(m.sword, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 200))
@@ -417,12 +492,20 @@ ServerEvents.recipes(event => {
             if (m.shears && m.knife_blade != null) {
                 event.remove({output: m.shears})
 
-                tfc.welding(
-                    TFC.itemStackProvider.of(m.shears).copyHeat(),
-                    Ingredient.of(m.knife_blade),
-                    Ingredient.of(m.knife_blade),
-                    m.tier
-                )
+                event.custom({
+                    type: 'tfc:welding',
+                    first_input: {
+                        item: m.knife_blade
+                    },
+                    second_input: {
+                        item: m.knife_blade
+                    },
+                    tier: m.tier,
+                    result: {
+                        item: m.shears
+                    },
+                    combine_forging_bonus: true
+                })
 
                 tfc.heating(m.shears, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 100))
@@ -432,12 +515,20 @@ ServerEvents.recipes(event => {
             if (m.helmet && m.unfinished_helmet && m.sheet != null) {
                 event.remove({output: m.helmet})
 
-                tfc.welding(
-                    TFC.itemStackProvider.of(m.helmet).copyHeat(),
-                    Ingredient.of(m.unfinished_helmet),
-                    Ingredient.of(m.sheet),
-                    m.tier
-                )
+                event.custom({
+                    type: 'tfc:welding',
+                    first_input: {
+                        item: m.unfinished_helmet
+                    },
+                    second_input: {
+                        item: m.sheet
+                    },
+                    tier: m.tier > 0 ? m.tier - 1 : 0,
+                    result: {
+                        item: m.helmet
+                    },
+                    combine_forging_bonus: false
+                })
 
                 tfc.heating(m.helmet, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 600))
@@ -447,12 +538,20 @@ ServerEvents.recipes(event => {
             if (m.chestplate && m.unfinished_chestplate && m.double_sheet != null) {
                 event.remove({output: m.chestplate})
 
-                tfc.welding(
-                    TFC.itemStackProvider.of(m.chestplate).copyHeat(),
-                    Ingredient.of(m.unfinished_chestplate),
-                    Ingredient.of(m.double_sheet),
-                    m.tier
-                )
+                event.custom({
+                    type: 'tfc:welding',
+                    first_input: {
+                        item: m.unfinished_chestplate
+                    },
+                    second_input: {
+                        item: m.double_sheet
+                    },
+                    tier: m.tier > 0 ? m.tier - 1 : 0,
+                    result: {
+                        item: m.chestplate
+                    },
+                    combine_forging_bonus: false
+                })
 
                 tfc.heating(m.chestplate, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 800))
@@ -461,12 +560,21 @@ ServerEvents.recipes(event => {
 
             if (m.greaves && m.unfinished_greaves && m.sheet != null) {
                 event.remove({output: m.greaves})
-                tfc.welding(
-                    TFC.itemStackProvider.of(m.greaves).copyHeat(),
-                    Ingredient.of(m.unfinished_greaves),
-                    Ingredient.of(m.sheet),
-                    m.tier
-                )
+                
+                event.custom({
+                    type: 'tfc:welding',
+                    first_input: {
+                        item: m.unfinished_greaves
+                    },
+                    second_input: {
+                        item: m.sheet
+                    },
+                    tier: m.tier > 0 ? m.tier - 1 : 0,
+                    result: {
+                        item: m.greaves
+                    },
+                    combine_forging_bonus: false
+                })
 
                 tfc.heating(m.greaves, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 600))
@@ -476,12 +584,20 @@ ServerEvents.recipes(event => {
             if (m.boots && m.unfinished_boots && m.sheet != null) {
                 event.remove({output: m.boots})
 
-                tfc.welding(
-                    TFC.itemStackProvider.of(m.boots).copyHeat(),
-                    Ingredient.of(m.unfinished_boots),
-                    Ingredient.of(m.sheet),
-                    m.tier
-                )
+                event.custom({
+                    type: 'tfc:welding',
+                    first_input: {
+                        item: m.unfinished_boots
+                    },
+                    second_input: {
+                        item: m.sheet
+                    },
+                    tier: m.tier > 0 ? m.tier - 1 : 0,
+                    result: {
+                        item: m.boots
+                    },
+                    combine_forging_bonus: false
+                })
 
                 tfc.heating(m.boots, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 400))
@@ -489,149 +605,219 @@ ServerEvents.recipes(event => {
             }
 
             if (m.pickaxe_head && m.ingot != null) {
-                tfc.anvil(
-                    TFC.itemStackProvider.of(m.pickaxe_head).copyHeat(),
-                    m.ingot,
-                    [
+                event.custom({
+                    type: 'tfc:anvil',
+                    input: {
+                        item: m.ingot
+                    },
+                    result: {
+                        item: m.pickaxe_head
+                    },
+                    tier: m.tier,
+                    rules: [
                         'punch_last',
                         'bend_not_last',
                         'draw_not_last'
-                    ]
-                ).tier(m.tier)
+                    ],
+                    apply_forging_bonus: true
+                })
 
                 tfc.heating(m.pickaxe_head, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 100))
             }
 
             if (m.axe_head && m.ingot != null) {
-                tfc.anvil(
-                    TFC.itemStackProvider.of(m.axe_head).copyHeat(),
-                    m.ingot,
-                    [
+                event.custom({
+                    type: 'tfc:anvil',
+                    input: {
+                        item: m.ingot
+                    },
+                    result: {
+                        item: m.axe_head
+                    },
+                    tier: m.tier,
+                    rules: [
                         'punch_last',
                         'hit_second_last',
                         'upset_third_last'
-                    ]
-                ).tier(m.tier)
+                    ],
+                    apply_forging_bonus: true
+                })
 
                 tfc.heating(m.axe_head, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 100))
             }
 
             if (m.shovel_head && m.ingot != null) {
-               tfc.anvil(
-                    TFC.itemStackProvider.of(m.shovel_head).copyHeat(),
-                    m.ingot,
-                    [
+                event.custom({
+                    type: 'tfc:anvil',
+                    input: {
+                        item: m.ingot
+                    },
+                    result: {
+                        item: m.shovel_head
+                    },
+                    tier: m.tier,
+                    rules: [
                         'punch_last',
                         'hit_not_last'
-                    ]
-                ).tier(m.tier)
+                    ],
+                    apply_forging_bonus: true
+                })
 
                 tfc.heating(m.shovel_head, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 100))
             }
 
             if (m.hoe_head && m.ingot != null) {
-                tfc.anvil(
-                    TFC.itemStackProvider.of(m.hoe_head).copyHeat(),
-                    m.ingot,
-                    [
+                event.custom({
+                    type: 'tfc:anvil',
+                    input: {
+                        item: m.ingot
+                    },
+                    result: {
+                        item: m.hoe_head
+                    },
+                    tier: m.tier,
+                    rules: [
                         'punch_last',
                         'hit_not_last',
                         'bend_not_last'
-                    ]
-                ).tier(m.tier)
+                    ],
+                    apply_forging_bonus: true
+                })
 
                 tfc.heating(m.hoe_head, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 100))
             }
 
             if (m.sword_blade && m.double_ingot != null) {
-                tfc.anvil(
-                    TFC.itemStackProvider.of(m.sword_blade).copyHeat(),
-                    m.double_ingot,
-                    [
+                event.custom({
+                    type: 'tfc:anvil',
+                    input: {
+                        item: m.double_ingot
+                    },
+                    result: {
+                        item: m.sword_blade
+                    },
+                    tier: m.tier,
+                    rules: [
                         'hit_last',
                         'bend_second_last',
                         'bend_third_last'
-                    ]
-                ).tier(m.tier)
+                    ],
+                    apply_forging_bonus: true
+                })
 
                 tfc.heating(m.sword_blade, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 200))
             }
 
             if (m.knife_blade && m.ingot != null) {
-                tfc.anvil(
-                    TFC.itemStackProvider.of(m.knife_blade).copyHeat(),
-                    m.ingot,
-                    [
+                event.custom({
+                    type: 'tfc:anvil',
+                    input: {
+                        item: m.ingot
+                    },
+                    result: {
+                        item: m.knife_blade
+                    },
+                    tier: m.tier,
+                    rules: [
                         'hit_last',
                         'draw_second_last',
                         'draw_third_last'
-                    ]
-                ).tier(m.tier)
+                    ],
+                    apply_forging_bonus: true
+                })
 
                 tfc.heating(m.knife_blade, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 100))
             }
 
             if (m.unfinished_helmet && m.double_sheet != null) {
-                tfc.anvil(
-                    TFC.itemStackProvider.of(m.unfinished_helmet).copyHeat(),
-                    m.double_sheet,
-                    [
+                event.custom({
+                    type: 'tfc:anvil',
+                    input: {
+                        item: m.double_sheet
+                    },
+                    result: {
+                        item: m.unfinished_helmet
+                    },
+                    tier: m.tier,
+                    rules: [
                         'hit_last',
                         'bend_second_last',
                         'bend_third_last'
-                    ]
-                ).tier(m.tier)
+                    ],
+                    apply_forging_bonus: false
+                })
 
                 tfc.heating(m.unfinished_helmet, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 400))
             }
 
             if (m.unfinished_chestplate && m.double_sheet != null) {
-                tfc.anvil(
-                    TFC.itemStackProvider.of(m.unfinished_chestplate).copyHeat(),
-                    m.double_sheet,
-                    [
+                event.custom({
+                    type: 'tfc:anvil',
+                    input: {
+                        item: m.double_sheet
+                    },
+                    result: {
+                        item: m.unfinished_chestplate
+                    },
+                    tier: m.tier,
+                    rules: [
                         'bend_any',
                         'draw_any',
                         'hit_any'
-                    ]
-                ).tier(m.tier)
+                    ],
+                    apply_forging_bonus: false
+                })
 
                 tfc.heating(m.unfinished_chestplate, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 400))
             }
 
             if (m.unfinished_greaves && m.double_sheet != null) {
-                tfc.anvil(
-                    TFC.itemStackProvider.of(m.unfinished_greaves).copyHeat(),
-                    m.double_sheet,
-                    [
+                event.custom({
+                    type: 'tfc:anvil',
+                    input: {
+                        item: m.double_sheet
+                    },
+                    result: {
+                        item: m.unfinished_greaves
+                    },
+                    tier: m.tier,
+                    rules: [
                         'hit_last',
                         'hit_second_last',
                         'upset_third_last'
-                    ]
-                ).tier(m.tier)
+                    ],
+                    apply_forging_bonus: false
+                })
 
                 tfc.heating(m.unfinished_greaves, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 400))
             }
 
             if (m.unfinished_boots && m.sheet != null) {
-                tfc.anvil(
-                    TFC.itemStackProvider.of(m.unfinished_boots).copyHeat(),
-                    m.sheet,
-                    [
+                event.custom({
+                    type: 'tfc:anvil',
+                    input: {
+                        item: m.sheet
+                    },
+                    result: {
+                        item: m.unfinished_boots
+                    },
+                    tier: m.tier,
+                    rules: [
                         'bend_last',
                         'bend_second_last',
                         'shrink_third_last'
-                    ]
-                ).tier(m.tier)
+                    ],
+                    apply_forging_bonus: false
+                })
 
                 tfc.heating(m.unfinished_boots, m.melt)
                     .resultFluid(Fluid.of(m.fluid, 200))
@@ -646,15 +832,22 @@ ServerEvents.recipes(event => {
         if (m.sheet && m.double_ingot && m.fluid != null) {
             event.remove({output: m.sheet})
             
-            tfc.anvil(
-                TFC.itemStackProvider.of(m.sheet).copyHeat(),
-                m.double_ingot,
-                [
+            event.custom({
+                type: 'tfc:anvil',
+                input: {
+                    item: m.double_ingot
+                },
+                result: {
+                    item: m.sheet
+                },
+                tier: m.tier,
+                rules: [
                     'hit_third_last',
                     'hit_second_last',
                     'hit_last'
-                ]
-            ).tier(m.tier)
+                ],
+                apply_forging_bonus: false
+            })
 
             event.custom({
                 type: 'railcraft:rolling',
@@ -706,14 +899,22 @@ ServerEvents.recipes(event => {
         
         // Plates
         if (m.plate && m.ingot && m.fluid != null) {
-            tfc.anvil(
-                TFC.itemStackProvider.of(m.plate).copyHeat(),
-                m.ingot,
-                [
+             event.custom({
+                type: 'tfc:anvil',
+                input: {
+                    item: m.ingot
+                },
+                result: {
+                    item: m.plate
+                },
+                tier: m.tier,
+                rules: [
                     'hit_third_last',
                     'hit_second_last',
                     'hit_last'
-                ]).tier(m.tier)
+                ],
+                apply_forging_bonus: false
+            })
 
             create.pressing(m.plate, m.ingot)
 
@@ -767,21 +968,39 @@ ServerEvents.recipes(event => {
         if (m.gear && m.gear_half && m.ingot && m.double_ingot && m.fluid != null) {
             event.remove({output: m.gear})
 
-            tfc.anvil(
-                TFC.itemStackProvider.of(m.gear_half).copyHeat(),
-                m.double_ingot,
-                [
+            event.custom({
+                type: 'tfc:anvil',
+                input: {
+                    item: m.double_ingot
+                },
+                result: {
+                    stack: {
+                        item: m.gear_half
+                    }
+                },
+                tier: m.tier,
+                rules: [
                     'upset_any',
                     'draw_any',
                     'bend_not_last'
-                ]).tier(m.tier)
+                ],
+                apply_forging_bonus: false
+            })
 
-            tfc.welding(
-                TFC.itemStackProvider.of(m.gear).copyHeat(),
-                Ingredient.of(m.gear_half),
-                Ingredient.of(m.gear_half),
-                m.tier
-            )
+            event.custom({
+                type: 'tfc:welding',
+                first_input: {
+                    item: m.gear_half
+                },
+                second_input: {
+                    item: m.gear_half
+                },
+                tier: m.tier > 0 ? m.tier - 1 : 0,
+                result: {
+                    item: m.gear
+                },
+                combine_forging_bonus: false
+            })
 
             event.custom({
                 type: "immersiveengineering:metal_press",
@@ -975,12 +1194,20 @@ ServerEvents.recipes(event => {
 
         // Double Sheets
         if (m.double_sheet && m.sheet && m.fluid != null) {
-            tfc.welding(
-                TFC.itemStackProvider.of(m.double_sheet).copyHeat(),
-                Ingredient.of(m.sheet),
-                Ingredient.of(m.sheet),
-                m.tier - 1
-            )
+            event.custom({
+                type: 'tfc:welding',
+                first_input: {
+                    item: m.sheet
+                },
+                second_input: {
+                    item: m.sheet
+                },
+                tier: m.tier > 0 ? m.tier - 1 : 0,
+                result: {
+                    item: m.double_sheet
+                },
+                combine_forging_bonus: false
+            })
 
             if (m.double_sheet.startsWith('tfcreborn:')) {
                 tfc.heating(m.double_sheet, m.melt)
