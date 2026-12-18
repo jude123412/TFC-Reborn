@@ -270,9 +270,6 @@ ServerEvents.tags('item', event => {
     // TFC Makes Pink Dye
     event.add('tfc:makes_pink_dye', '#botania:petals/pink')
 
-    // TFC Usable in Sandwich
-    event.add('tfc:foods/usable_in_sandwich', '#tfc:foods/fruits')
-
     // TFC Axes that Log
     event.add('tfc:axes_that_log', 'minecraft:netherite_axe')
     event.add('tfc:axes_that_log', 'minecraft:diamond_axe')

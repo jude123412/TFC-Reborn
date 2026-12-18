@@ -1522,7 +1522,7 @@ ServerEvents.recipes(event => {
                                 ingredient: {
                                     item: 'tfc:food/baked_potato'
                                 },
-                                nutrient_modifier: 0.5,
+                                nutrient_modifier: 0.8,
                                 saturation_modifier: 0.5,
                                 water_modifier: 0.5
                             },
