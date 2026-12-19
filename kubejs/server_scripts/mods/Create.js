@@ -861,6 +861,7 @@ ServerEvents.recipes(event => {
     })
 
     // Precision Mechanism
+    event.remove({id: 'create:sequenced_assembly/precision_mechanism'})
     event.custom({
         type: 'create:sequenced_assembly',
         ingredient: {
