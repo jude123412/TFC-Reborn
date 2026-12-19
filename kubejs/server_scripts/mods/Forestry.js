@@ -595,4 +595,18 @@ ServerEvents.recipes(event => {
             'forestry:refractory_wax_bricks_sawdust'
         ]
     )
+
+    // Phosphor Torch
+    event.remove({id: 'forestry:phosphor_torch'})
+    event.shaped(
+        Item.of('forestry:phosphor_torch', 2),
+        [
+            'G',
+            'S'
+        ],
+        {
+            G: 'forestry:phosphor',
+            S: '#forge:rods/wooden'
+        }
+    )
 })

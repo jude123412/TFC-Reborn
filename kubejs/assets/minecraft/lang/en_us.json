@@ -1,3 +1,5 @@
 {
-    "block.minecraft.iron_bars": "Cast Iron Bars"
+    "block.minecraft.iron_bars": "Cast Iron Bars",
+    "block.minecraft.torch": "Eternal Torch",
+    "block.minecraft.wall_torch": "Eternal Wall Torch"
 }

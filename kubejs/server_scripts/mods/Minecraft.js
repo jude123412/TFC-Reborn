@@ -842,4 +842,32 @@ ServerEvents.recipes(event => {
             'firmalife:raw_honey'
         ]
     )
+
+    // Eternal Torch
+    event.shaped(
+        Item.of('minecraft:torch', 2),
+        [
+            'G',
+            'S'
+        ],
+        {
+            G: '#forge:dusts/glowstone',
+            S: '#forge:rods/wooden'
+        }
+    )
+
+    // Soul Torch
+    event.shaped(
+        Item.of('minecraft:soul_torch', 2),
+        [
+            'G',
+            'T',
+            'S'
+        ],
+        {
+            G: '#forge:dusts/glowstone',
+            T: '#forge:rods/wooden',
+            S: '#minecraft:soul_fire_base_blocks'
+        }
+    )
 })
