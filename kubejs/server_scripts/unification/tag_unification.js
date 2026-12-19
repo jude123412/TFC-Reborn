@@ -355,8 +355,6 @@ ServerEvents.tags('item', event => {
 
     // Blast Furnace Fuel
     event.add('tfc:blast_furnace_fuel', '#forge:coal_coke')
-    event.add('tfc:blast_furnace_fuel', 'tfcoreprocessing:kindle/charcoal_pellets')
-    event.add('tfc:blast_furnace_fuel', 'tfcoreprocessing:kindle/coke_pellets')
 
     // Forestry Mining Backpack
     event.add('forestry:backpack/allow/miner', '#tfc:small_ore_pieces')

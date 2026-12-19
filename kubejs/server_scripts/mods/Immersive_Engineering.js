@@ -46,61 +46,6 @@ ServerEvents.recipes(event => {
     // Recipe Removal by output
     event.remove({output: 'immersiveengineering:dust_wood'})
 
-    // Block of Coal Coke
-    event.remove({id: 'tfc_ie_addon:cokeoven/bituminous_coal'})
-    event.remove({id: 'immersiveengineering:cokeoven/coke'})
-    event.remove({id: 'tfc_ie_addon:cokeoven/lignite'})
-    event.custom({
-        type: 'immersiveengineering:coke_oven',
-        creosote: 4500,
-        input: {
-            tag: 'forge:storage_blocks/coal'
-        },
-        result: {
-            item: 'tfcreborn:coal_coke_block'
-        },
-        time: 16200
-    })
-
-    // Coal Coke
-    event.remove({id: 'immersiveengineering:cokeoven/coke_block'})
-    event.custom({
-        type: 'immersiveengineering:coke_oven',
-        creosote: 500,
-        input: {
-            item: 'tfc:ore/bituminous_coal'
-        },
-        result: {
-            item: 'tfcreborn:coal_coke'
-        },
-        time: 1800
-    })
-    event.custom({
-        type: 'immersiveengineering:coke_oven',
-        creosote: 250,
-        input: {
-            item: 'tfc:ore/lignite'
-        },
-        result: {
-            item: 'tfcreborn:coal_coke'
-        },
-        time: 1800
-    })
-
-    // Charcoal
-    event.remove({id: 'immersiveengineering:cokeoven/charcoal'})
-    event.custom({
-        type: 'immersiveengineering:coke_oven',
-        creosote: 250,
-        input: {
-            tag: 'tfc:firepit_logs'
-        },
-        result: {
-            item: 'minecraft:charcoal'
-        },
-        time: 900
-    })
-
     // Steel Sawblade
     event.remove({id: 'immersiveengineering:crafting/sawblade'})
     tfc.anvil(
