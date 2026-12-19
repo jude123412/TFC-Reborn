@@ -285,7 +285,7 @@ ServerEvents.tags('item', event => {
     // TFC Stuffed Potato Ingredients
     event.add('tfc:foods/stuffed_potato_ingredients', '#tfc:foods/dairy')
     event.add('tfc:foods/stuffed_potato_ingredients', '#tfc:foods/fruits')
-    event.add('tfc:foods/stuffed_potato_ingredients', '#tfc:foods/cook_meats')
+    event.add('tfc:foods/stuffed_potato_ingredients', '#firmalife:foods/cooked_meats_and_substitutes')
 
     // Minecreaft Iron
     event.remove('forge:ingots/cast_iron', 'minecraft:iron_ingot')
