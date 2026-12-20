@@ -393,6 +393,7 @@ ServerEvents.tags('item', event => {
 ServerEvents.tags('fluid', event => {
     const red_steel_bucket = [
         'railcraft:creosote',
+        'immersiveengineering:creosote',
         'createdieselgenerators:biodiesel',
         'createdieselgenerators:diesel',
         'createdieselgenerators:crude_oil',
@@ -406,6 +407,8 @@ ServerEvents.tags('fluid', event => {
     for (const fluid of red_steel_bucket) {
         event.add('tfc:usable_in_wooden_bucket', fluid)
         event.add('tfc:usable_in_red_steel_bucket', fluid)
+        event.add('tfc:usable_in_blue_steel_bucket', fluid)
+        event.add('tfc:usable_in_jug', fluid)
         event.add('tfc:usable_in_barrel', fluid)
     }
 
