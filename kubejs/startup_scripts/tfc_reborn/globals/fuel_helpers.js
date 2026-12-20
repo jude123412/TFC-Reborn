@@ -8,10 +8,6 @@ const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocatio
  * Registers a fluid tag as a valid fuel for Railcraft's
  * Liquid Fueled Boiler.
  *
- * The fuel is also stored in global.railcraft_liquid_fuels
- * so custom JEI categories can display all registered
- * boiler fuels automatically.
- *
  * Intended to be called from StartupEvents.postInit.
  *
  * Example:
@@ -24,11 +20,6 @@ const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocatio
  *   heat - Boiler heat value provided by the fuel
  */
 global.addBoilerLiquidFuel = function(tag, heat) {
-    global.railcraft_liquid_fuels[tag.split(':')[1]] = {
-        tag: tag,
-        heat: heat
-    }
-
     FuelUtil.fuelManager().addFuel(
         FluidTags.create(new ResourceLocation(tag.substring(1))),
         heat

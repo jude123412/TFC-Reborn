@@ -2,13 +2,26 @@ JEIKubeJSEvents.registerCategories(event => {
 
     // Railcraft Fluid Boiler Fuel
     event.create('tfcreborn:railcraft_fluid_boiler', cat => cat
-        .title(Text.of('Fluid Boiler Fuels'))
+        .title(Text.translate('jei.tfcreborn.liquid_boiler_fuel.category'))
         .icon('railcraft:fluid_fueled_firebox')
         .size(90, 50)
         .inputTank('fuel', 4, 2, 16, 47, 1000)
         .flame(30, 18, 200)
         .text('heat', 28, 40)
         .catalyst('railcraft:fluid_fueled_firebox')
+        .catalyst('railcraft:high_pressure_steam_boiler_tank')
+        .catalyst('railcraft:low_pressure_steam_boiler_tank')
+    )
+
+    // Railcraft Solid Boiler Fuel
+    event.create('tfcreborn:railcraft_solid_boiler', cat => cat
+        .title(Text.translate('jei.tfcreborn.solid_boiler_fuel.category'))
+        .icon('railcraft:solid_fueled_firebox')
+        .size(90, 50)
+        .inputSlot('fuel', 4, 2)
+        .flame(30, 18, 200)
+        .text('heat', 28, 40)
+        .catalyst('railcraft:solid_fueled_firebox')
         .catalyst('railcraft:high_pressure_steam_boiler_tank')
         .catalyst('railcraft:low_pressure_steam_boiler_tank')
     )

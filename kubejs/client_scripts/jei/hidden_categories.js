@@ -11,4 +11,5 @@ JEIEvents.removeCategories(event => {
 
     // Hidded Railcraft Recipe Categories
     event.remove('railcraft:fluid_boiler')
+    event.remove('railcraft:solid_boiler')
 })
