@@ -54,13 +54,6 @@ global.addBoilerLiquidFuel = function(tag, heat) {
 global.addCombustionFuel = function(fluid, powerPerCycle, burnDuration, dissipationMultiplier) {
     let name = fluid.split(':')[1]
 
-    global.forestry_combustion_fuels[name] = {
-        fluid: fluid,
-        powerPerCycle: powerPerCycle,
-        burnDuration: burnDuration,
-        dissipationMultiplier: dissipationMultiplier
-    }
-
     FuelManager.combustionEngineFuel.put(
         Fluid.of(fluid).fluid,
         new EngineBronzeFuel(
