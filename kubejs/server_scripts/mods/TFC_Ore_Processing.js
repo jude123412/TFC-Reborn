@@ -162,7 +162,4 @@ ServerEvents.recipes(event => {
             '#tfc:knives'
         ]
     ).damageIngredient('#tfc:knives')
-    global.simpleCrushingRecipe(event, '#tfc:compost_greens_low', 'tfcoreprocessing:kindle/bamboo_fiber')
-    global.simpleCrushingRecipe(event, '#tfc:compost_browns_low', 'tfcoreprocessing:kindle/bamboo_fiber')
-    global.simpleCrushingRecipe(event, '#minecraft:leaves', 'tfcoreprocessing:kindle/bamboo_fiber')
 })
