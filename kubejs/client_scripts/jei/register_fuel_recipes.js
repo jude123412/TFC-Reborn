@@ -13,7 +13,7 @@ JEIKubeJSEvents.registerRecipes(event => {
         .forEach(fluid => {
             event.add('tfcreborn:railcraft_fluid_boiler', r => r
                 .fluid('fuel', ForgeRegistries.FLUIDS.getKey(fluid).toString(), 1000)
-                .text('heat', `${FuelUtil.fuelManager().getFuelValue(fluid)} Heat`)
+                .slotTooltip('fuel', Text.translate('jei.tfcreborn.liquid_boiler.heat', FuelUtil.fuelManager().getFuelValue(fluid)))
             )
         })
 
@@ -24,7 +24,7 @@ JEIKubeJSEvents.registerRecipes(event => {
         .forEach(item => {
             event.add('tfcreborn:railcraft_solid_boiler', r => r
                 .slot('fuel', new ItemStack(item))
-                .text('heat', `${ForgeHooks.getBurnTime(new ItemStack(item), null)} Heat`)
+                .slotTooltip('fuel', Text.translate('jei.tfcreborn.solid_boiler.heat', ForgeHooks.getBurnTime(new ItemStack(item), null)))
             )
         })
     

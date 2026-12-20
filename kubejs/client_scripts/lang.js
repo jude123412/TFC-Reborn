@@ -549,6 +549,10 @@ ClientEvents.lang('en_us', event => {
     event.add('jei.tfcreborn.tfc_ore_veins.category', 'TFC Ore Veins')
     event.add('jei.tfcreborn.liquid_boiler_fuel.category', 'Fluid Boiler Fuels')
     event.add('jei.tfcreborn.solid_boiler_fuel.category', 'Solid Boiler Fuels')
+
+    // Jei Recipe Information
+    event.add('jei.tfcreborn.liquid_boiler.heat', 'Heat: %s per bucket')
+    event.add('jei.tfcreborn.solid_boiler.heat', 'Heat: %s per item')
     event.add('jei.tfcreborn.tfc_ore_veins.height', 'Height:')
     event.add('jei.tfcreborn.tfc_ore_veins.stone', 'Generates In:')
 
