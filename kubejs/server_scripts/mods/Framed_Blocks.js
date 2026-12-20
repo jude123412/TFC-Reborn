@@ -1,5 +1,19 @@
 ServerEvents.recipes(event => {
 
+    // Framed Cube
+    event.remove({id: 'framedblocks:framed_cube'})
+    event.shaped(
+        Item.of('framedblocks:framed_cube', 4), 
+        [
+            'LSL',
+            'S S',
+            'LSL'
+        ],
+        {
+            L: '#tfc:lumber',
+            S: '#forge:rods/wooden'
+        }
+    )
 
     // Eternal Framed Torch
     event.remove({id: 'framedblocks:framed_torch'})

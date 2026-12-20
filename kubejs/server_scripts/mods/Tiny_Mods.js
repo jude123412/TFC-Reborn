@@ -212,4 +212,14 @@ ServerEvents.recipes(event => {
         ],
         "apply_forging_bonus": false
     })
+
+    // Framed Cube
+    event.remove({id: 'rnr:crafting/roof_framing'})
+    event.shapeless(
+        Item.of('rnr:roof_frame'),
+        [
+            'framedblocks:framed_cube',
+            '#tfc:lumber'
+        ]
+    )
 })
