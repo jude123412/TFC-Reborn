@@ -29,17 +29,6 @@
 	#Display trash can OSD as per tick average instead of per second (Default: false).
 	per_tick_trash_cans = false
 
-#Particle options
-[particles]
-	#Enable particle collisions with blocks (Default: false).
-	collide = false
-	#Height scale for colored smoke particles (Default: 0.7).
-	#Range: 0.0 ~ 3.0
-	colored_smoke_height = 0.7
-	#Height scale for custom smoke particles (Default: 1.0).
-	#Range: 0.0 ~ 3.0
-	custom_smoke_height = 1.0
-
 #Advanced Coke Oven Base Heater options
 [advanced_coke_oven_baseheater]
 	#Maximum fan speed for the base heater animation.

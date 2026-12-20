@@ -8,3 +8,14 @@
 	#Use the Immersive Convergence manual even when Immersive Engineering is loaded. Immersive Engineering's own manual keeps every entry either way
 	use_own_book_with_ie = false
 
+#Particle settings shared by every mod built on Immersive Convergence
+[particles]
+	#Enable particle collisions with blocks
+	collide = false
+	#Height scale for colored smoke particles
+	#Range: 0.0 ~ 3.0
+	colored_smoke_height = 0.7
+	#Height scale for custom smoke particles
+	#Range: 0.0 ~ 3.0
+	custom_smoke_height = 1.0
+
