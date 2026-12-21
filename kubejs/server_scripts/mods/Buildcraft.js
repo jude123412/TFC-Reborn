@@ -306,7 +306,7 @@ ServerEvents.recipes(event => {
             L: '#tfc:lumber',
             K: '#tfc:knives'
         }
-    )
+    ).damageIngredient('#tfc:knives')
     event.custom({
         type: 'immersiveengineering:metal_press',
         energy: 1600,
