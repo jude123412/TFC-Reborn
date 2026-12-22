@@ -191,17 +191,6 @@
       ]
     },
     {
-      "id": "tfc_structures:desert_pyramid",
-      "biomes": [
-        "#tfc_structures:is_any_badlands",
-        "#tfc_structures:is_hill",
-        "tfc:shore"
-      ],
-      "structures": [
-        "minecraft:desert_pyramid"
-      ]
-    },
-    {
       "id": "tfc_structures:pillager_outpost",
       "biomes": [
         "#tfc_structures:is_canyons",
@@ -240,17 +229,6 @@
       ]
     },
     {
-      "id": "tfc_structures:swamp_hut",
-      "biomes": [
-        "#tfc_structures:is_swamp",
-        "#tfc_structures:is_any_lake",
-        "#tfc_structures:is_beach"
-      ],
-      "structures": [
-        "minecraft:swamp_hut"
-      ]
-    },
-    {
       "id": "tfc_structures:trail_ruins",
       "biomes": [
         "#tfc_structures:is_highlands",
@@ -261,27 +239,6 @@
       ],
       "structures": [
         "minecraft:trail_ruins"
-      ]
-    },
-    {
-      "id": "tfc_structures:mansion",
-      "biomes": [
-        "#tfc_structures:is_any_badlands",
-        "#tfc_structures:is_plains"
-      ],
-      "structures": [
-        "minecraft:mansion"
-      ]
-    },
-    {
-      "id": "tfc_structures:jungle_pyramid",
-      "biomes": [
-        "#tfc_structures:is_any_badlands",
-        "#tfc_structures:is_canyons",
-        "#tfc_structures:is_highlands"
-      ],
-      "structures": [
-        "minecraft:jungle_pyramid"
       ]
     },
     {
@@ -376,14 +333,6 @@
       "structures": [
         "minecraft:mineshaft"
       ]
-    },
-    {
-      "id": "tfc_structures:villages",
-      "biomes": [
-        "#tfc_structures:is_hill",
-        "#tfc_structures:is_plains"
-      ],
-      "structures": []
     },
     {
       "id": "tfc_structures:hedge_maze",
@@ -633,6 +582,10 @@
     "minecraft:village_savanna",
     "minecraft:village_taiga",
     "minecraft:pillager_outpost",
+    "minecraft:desert_pyramid",
+    "minecraft:jungle_pyramid",
+    "minecraft:swamp_hut",
+    "minecraft:mansion",
     "railcraft:geode"
   ],
   "defaultWorldgenStructures": [
