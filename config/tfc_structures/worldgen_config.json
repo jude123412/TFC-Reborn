@@ -209,9 +209,7 @@
         "#tfc_structures:is_any_mountains",
         "#tfc_structures:is_highlands"
       ],
-      "structures": [
-        "minecraft:pillager_outpost"
-      ]
+      "structures": []
     },
     {
       "id": "tfc_structures:shipwreck",
@@ -385,18 +383,18 @@
         "#tfc_structures:is_hill",
         "#tfc_structures:is_plains"
       ],
-      "structures": [
-        "minecraft:village_desert",
-        "minecraft:village_plains",
-        "minecraft:village_savanna",
-        "minecraft:village_taiga"
-      ]
+      "structures": []
     }
   ],
   "disabledStructures": [
     "minecraft:mineshaft_mesa",
     "minecraft:igloo",
-    "minecraft:village_snowy"
+    "minecraft:village_snowy",
+    "minecraft:village_desert",
+    "minecraft:village_plains",
+    "minecraft:village_savanna",
+    "minecraft:village_taiga",
+    "minecraft:pillager_outpost"
   ],
   "defaultWorldgenStructures": [
     "apotheosis:tower_leaf",
@@ -413,6 +411,22 @@
     "railcraft:geode",
     "tfc_ruins:ruin_beach",
     "tfc_ruins:ruin_rich",
-    "tfc_ruins:ruin_small"
+    "tfc_ruins:ruin_small",
+    "twilightforest:aurora_palace",
+    "twilightforest:dark_tower",
+    "twilightforest:final_castle",
+    "twilightforest:hedge_maze",
+    "twilightforest:hydra_lair",
+    "twilightforest:knight_stronghold",
+    "twilightforest:labyrinth",
+    "twilightforest:large_hollow_hill",
+    "twilightforest:lich_tower",
+    "twilightforest:medium_hollow_hill",
+    "twilightforest:mushroom_tower",
+    "twilightforest:naga_courtyard",
+    "twilightforest:quest_grove",
+    "twilightforest:small_hollow_hill",
+    "twilightforest:troll_cave",
+    "twilightforest:yeti_cave"
   ]
 }
