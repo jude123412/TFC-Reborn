@@ -540,6 +540,7 @@ ClientEvents.lang('en_us', event => {
     event.add('tfc.recipe.barrel.minecraft.nitrate_solution', 'Nitrate Solution')
     event.add('tfc.recipe.barrel.minecraft.nitrated_blasting_bixture', 'Nitrated Blasting Mixture')
     event.add('tfc.recipe.barrel.minecraft.raw_alabaster', 'Raw Alabaster')
+    event.add('tfc.recipe.barrel.minecraft.bleach_eternal_candle', 'Eternal Candle Bleaching')
 
     // Knapping Recipe Names
     event.add('tfc.jei.refactory_clay_knapping', 'Refactory Clay Knapping Recipe')

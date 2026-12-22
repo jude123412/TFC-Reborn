@@ -831,30 +831,191 @@ ServerEvents.recipes(event => {
     )
 
     // Eternal Torch
-    event.shaped(
-        Item.of('minecraft:torch', 2),
+    event.shapeless(
+        Item.of('minecraft:torch'),
         [
-            'G',
-            'S'
-        ],
-        {
-            G: '#forge:dusts/glowstone',
-            S: '#forge:rods/wooden'
-        }
+            'tfc:torch',
+            '#forge:dusts/glowstone'
+        ]
     )
 
     // Soul Torch
-    event.shaped(
-        Item.of('minecraft:soul_torch', 2),
+    event.shapeless(
+        Item.of('minecraft:soul_torch'),
         [
-            'G',
-            'T',
-            'S'
-        ],
-        {
-            G: '#forge:dusts/glowstone',
-            T: '#forge:rods/wooden',
-            S: '#minecraft:soul_fire_base_blocks'
-        }
+            'minecraft:torch',
+            '#minecraft:soul_fire_base_blocks' 
+        ]
+    )
+
+    // Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:candle'),
+        [
+            'tfc:candle',
+            '#forge:dusts/glowstone'
+        ]
+    )
+        event.custom({
+        type: 'tfc:barrel_sealed',
+        input_item: {
+            ingredient: {
+                tag: 'minecraft:colored_candles'
+            }
+        },
+        input_fluid: {
+            ingredient: {
+                fluid: `tfc:lye`
+            },
+            amount: 25
+        },
+        output_item: {
+            item: 'minecraft:candle'
+        },
+        duration: 1000
+    }).id('bleach_eternal_candle')
+
+    // White Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:white_candle'),
+        [
+            'tfc:candle/white',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Light Gray Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:light_gray_candle'),
+        [
+            'tfc:candle/light_gray',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Gray Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:gray_candle'),
+        [
+            'tfc:candle/gray',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Black Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:black_candle'),
+        [
+            'tfc:candle/black',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Brown Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:brown_candle'),
+        [
+            'tfc:candle/brown',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Red Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:red_candle'),
+        [
+            'tfc:candle/red',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Orange Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:orange_candle'),
+        [
+            'tfc:candle/orange',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Yellow Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:yellow_candle'),
+        [
+            'tfc:candle/yellow',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Lime Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:lime_candle'),
+        [
+            'tfc:candle/lime',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Green Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:green_candle'),
+        [
+            'tfc:candle/green',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Cyan Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:cyan_candle'),
+        [
+            'tfc:candle/cyan',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Light Blue Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:light_blue_candle'),
+        [
+            'tfc:candle/light_blue',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Blue Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:blue_candle'),
+        [
+            'tfc:candle/blue',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Purple Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:purple_candle'),
+        [
+            'tfc:candle/purple',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Magenta Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:magenta_candle'),
+        [
+            'tfc:candle/magenta',
+            '#forge:dusts/glowstone'
+        ]
+    )
+
+    // Pink Eternal Candle
+    event.shapeless(
+        Item.of('minecraft:pink_candle'),
+        [
+            'tfc:candle/pink',
+            '#forge:dusts/glowstone'
+        ]
     )
 })

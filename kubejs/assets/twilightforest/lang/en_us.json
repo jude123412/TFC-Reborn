@@ -1,0 +1,18 @@
+{
+    "block.twilightforest.skeleton_skull_candle": "Skeleton Skull Eternal Candle",
+    "block.twilightforest.skeleton_wall_skull_candle": "Skeleton Wall Skull Eternal Candle",
+    "block.twilightforest.creeper_skull_candle": "Creeper Skull Eternal Candle",
+    "block.twilightforest.creeper_wall_skull_candle": "Creeper Wall Skull Eternal Candle",
+    "block.twilightforest.piglin_skull_candle": "Piglin Skull Eternal Candle",
+    "block.twilightforest.piglin_wall_skull_candle": "Piglin Wall Skull Eternal Candle",
+    "block.twilightforest.player_skull_candle": "Player Skull Eternal Candle",
+    "block.twilightforest.player_skull_candle.named": "%s's Head with Eternal Candles",
+    "block.twilightforest.player_wall_skull_candle": "Player Wall Skull Eternal Candle",
+    "block.twilightforest.wither_skeleton_skull_candle": "Wither Skeleton Skull Eternal Candle",
+    "block.twilightforest.wither_skeleton_wall_skull_candle": "Wither Skeleton Wall Skull Eternal Candle",
+    "block.twilightforest.zombie_skull_candle": "Zombie Skull Eternal Candle",
+    "block.twilightforest.zombie_wall_skull_candle": "Zombie Wall Skull Eternal Candle",
+    "item.twilightforest.skull_candle.desc": "Has: %s %s Eternal Candle",
+    "item.twilightforest.skull_candle.desc.multiple": "Has: %s %s Eternal Candles",
+    "stat.twilightforest.skull_candles_made": "Skull Eternal Candles Created"
+}

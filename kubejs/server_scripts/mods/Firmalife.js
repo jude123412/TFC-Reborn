@@ -50,16 +50,6 @@ ServerEvents.recipes(event => {
         ]
     ).damageIngredient('#tfc:knives')
 
-    // Candle
-    event.remove({id: 'firmalife:crafting/bee_candle'})
-    event.shapeless(
-        Item.of('tfc:candle'), 
-        [
-            'forestry:beeswax',
-            '#forge:string'
-        ]
-    )
-
     // Waxed Lumber
     event.remove({id: 'firmalife:crafting/treated_lumber'})
     event.shapeless(

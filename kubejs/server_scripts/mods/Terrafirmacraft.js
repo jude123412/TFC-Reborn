@@ -168,8 +168,6 @@ ServerEvents.recipes(event => {
         B: 'tfc:mud_brick/silty_loam'
     })
 
-
-
     // Coke Powder
     global.simpleCrushingRecipe(
         event, 
@@ -882,5 +880,15 @@ ServerEvents.recipes(event => {
         'tfc:powder/charcoal', 
         1, 
         4
+    )
+
+    // Candle
+    event.remove({id: 'firmalife:crafting/bee_candle'})
+    event.shapeless(
+        Item.of('tfc:candle'), 
+        [
+            'forestry:beeswax',
+            '#forge:string'
+        ]
     )
 })

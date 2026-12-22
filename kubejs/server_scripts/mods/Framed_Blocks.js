@@ -18,25 +18,21 @@ ServerEvents.recipes(event => {
     // Eternal Framed Torch
     event.remove({id: 'framedblocks:framed_torch'})
     event.remove({id: 'framedblocks:framing_saw/framed_torch'})
-    event.shaped(
-        Item.of('framedblocks:framed_torch', 2),
+    event.shapeless(
+        Item.of('framedblocks:framed_torch'),
         [
-            'G',
-            'S'
-        ],
-        {
-            G: '#forge:dusts/glowstone',
-            S: 'framedblocks:framed_cube'
-        }
+            'minecraft:torch',
+            'framedblocks:framed_cube'
+        ]
     )
     event.custom({
         type: 'framedblocks:frame',
         additives:[
             {
                 ingredient: {
-                    tag: 'forge:dusts/glowstone'
+                    item: 'minecraft:torch'
                 },
-                count: 1
+                count: 2
             }
         ],
         material: 1536,
@@ -49,27 +45,21 @@ ServerEvents.recipes(event => {
     // Framed Soul Torch
     event.remove({id: 'framedblocks:framed_soul_torch'})
     event.remove({id: 'framedblocks:framing_saw/framed_soul_torch'})
-    event.shaped(
-        Item.of('framedblocks:framed_soul_torch', 2),
+    event.shapeless(
+        Item.of('framedblocks:framed_soul_torch'),
         [
-            'G',
-            'T',
-            'S'
-        ],
-        {
-            G: '#forge:dusts/glowstone',
-            T: 'framedblocks:framed_cube',
-            S: '#minecraft:soul_fire_base_blocks'
-        }
+            'minecraft:soul_torch',
+            'framedblocks:framed_cube'
+        ]
     )
     event.custom({
         type: 'framedblocks:frame',
         additives:[
             {
                 ingredient: {
-                    tag: 'forge:dusts/glowstone'
+                    item: 'minecraft:torch'
                 },
-                count: 1
+                count: 2
             },
             {
                 ingredient: {

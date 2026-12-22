@@ -291,6 +291,26 @@ ServerEvents.tags('item', event => {
     event.remove('forge:ingots/cast_iron', 'minecraft:iron_ingot')
     event.add('forge:ingots/wrought_iron', 'minecraft:iron_ingot')
 
+    // Minecraft Colored Candles
+    event.add('minecraft:colored_candles', 'minecraft:white_candle')
+    event.add('minecraft:colored_candles', 'minecraft:light_gray_candle')
+    event.add('minecraft:colored_candles', 'minecraft:gray_candle')
+    event.add('minecraft:colored_candles', 'minecraft:black_candle')
+    event.add('minecraft:colored_candles', 'minecraft:brown_candle')
+    event.add('minecraft:colored_candles', 'minecraft:red_candle')
+    event.add('minecraft:colored_candles', 'minecraft:orange_candle')
+    event.add('minecraft:colored_candles', 'minecraft:yellow_candle')
+    event.add('minecraft:colored_candles', 'minecraft:lime_candle')
+    event.add('minecraft:colored_candles', 'minecraft:green_candle')
+    event.add('minecraft:colored_candles', 'minecraft:cyan_candle')
+    event.add('minecraft:colored_candles', 'minecraft:light_blue_candle')
+    event.add('minecraft:colored_candles', 'minecraft:blue_candle')
+    event.add('minecraft:colored_candles', 'minecraft:purple_candle')
+    event.add('minecraft:colored_candles', 'minecraft:magenta_candle')
+    event.add('minecraft:colored_candles', 'minecraft:pink_candle')
+    event.add('minecraft:colored_candles', 'forestry:refractory_candle')
+    event.add('minecraft:colored_candles', 'forestry:rainbow_candle')
+
     // Iron Tags
     event.add('forge:ingots/iron', '#forge:ingots/wrought_iron')
     event.add('forge:rods/iron', '#forge:rods/wrought_iron')
@@ -379,6 +399,46 @@ ServerEvents.tags('item', event => {
 
     // Forestry Comb
     event.add('forestry:combs', new RegExp(/mobees:bee_comb.*/))
+
+    // Forestry Big Colored Candles
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_white')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_light_gray')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_gray')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_black')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_brown')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_red')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_orange')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_yellow')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_lime')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_green')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_cyan')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_light_blue')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_blue')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_purple')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_magenta')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_pink')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_refractory')
+    event.add('forestry:big_colored_candles', 'forestry:big_candle_rainbow')
+
+    // Forestry Jumbo Candles
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_white')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_light_gray')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_gray')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_black')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_brown')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_red')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_orange')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_yellow')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_lime')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_green')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_cyan')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_light_blue')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_blue')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_purple')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_magenta')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_pink')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_refractory')
+    event.add('forestry:jumbo_colored_candles', 'forestry:jumbo_candle_rainbow')
 
     // Remove these to stop them showing up
     // in railcraft loot tables

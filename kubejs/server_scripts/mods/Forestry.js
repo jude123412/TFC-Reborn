@@ -10,6 +10,10 @@ TFCEvents.data(event => {
 ServerEvents.recipes(event => {
     const tfc = event.recipes.tfc
 
+    // RegEx Recipe Removal
+    event.remove({id: /forestry:big_candle_.*/})
+    event.remove({id: /forestry:jumbo_candle_.*/})
+
     // Recipe Removal
     event.remove({id: 'forestry:gear_tin'})
     event.remove({id: 'forestry:gear_copper'})
@@ -598,15 +602,381 @@ ServerEvents.recipes(event => {
 
     // Phosphor Torch
     event.remove({id: 'forestry:phosphor_torch'})
-    event.shaped(
-        Item.of('forestry:phosphor_torch', 2),
+    event.shapeless(
+        Item.of('forestry:phosphor_torch'),
         [
-            'G',
-            'S'
-        ],
-        {
-            G: 'forestry:phosphor',
-            S: '#forge:rods/wooden'
-        }
+            'tfc:torch',
+            'forestry:phosphor'
+        ]
+    )
+
+    // Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_normal'),
+        [
+            'minecraft:candle',
+            '3x forestry:beeswax'
+        ]
+    )
+    event.custom({
+        type: 'tfc:barrel_sealed',
+        input_item: {
+            ingredient: {
+                tag: 'forestry:big_colored_candles'
+            }
+        },
+        input_fluid: {
+            ingredient: {
+                fluid: `tfc:lye`
+            },
+            amount: 25
+        },
+        output_item: {
+            item: 'forestry:big_candle_normal'
+        },
+        duration: 1000
+    }).id('bleach_big_eternal_candle')
+
+    // White Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_white'),
+        [
+            'minecraft:white_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Light Gray Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_light_gray'),
+        [
+            'minecraft:light_gray_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Gray Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_gray'),
+        [
+            'minecraft:gray_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Black Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_black'),
+        [
+            'minecraft:black_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Brown Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_brown'),
+        [
+            'minecraft:brown_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Red Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_red'),
+        [
+            'minecraft:red_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Orange Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_orange'),
+        [
+            'minecraft:orange_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Yellow Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_yellow'),
+        [
+            'minecraft:yellow_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Lime Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_lime'),
+        [
+            'minecraft:lime_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Green Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_green'),
+        [
+            'minecraft:green_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Cyan Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_cyan'),
+        [
+            'minecraft:cyan_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Light Blue Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_light_blue'),
+        [
+            'minecraft:light_blue_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Blue Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_blue'),
+        [
+            'minecraft:blue_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Purple Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_purple'),
+        [
+            'minecraft:purple_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Magenta Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_magenta'),
+        [
+            'minecraft:magenta_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Pink Big Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_pink'),
+        [
+            'minecraft:pink_candle',
+            '3x forestry:beeswax'
+        ]
+    )
+
+    // Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_normal'),
+        [
+            'minecraft:candle',
+            '8x forestry:beeswax'
+        ]
+    )
+    event.custom({
+        type: 'tfc:barrel_sealed',
+        input_item: {
+            ingredient: {
+                tag: 'forestry:jumbo_colored_candles'
+            }
+        },
+        input_fluid: {
+            ingredient: {
+                fluid: `tfc:lye`
+            },
+            amount: 25
+        },
+        output_item: {
+            item: 'forestry:jumbo_candle_normal'
+        },
+        duration: 1000
+    }).id('bleach_jumbo_eternal_candle')
+
+    // White Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_white'),
+        [
+            'minecraft:white_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Light Gray Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_light_gray'),
+        [
+            'minecraft:light_gray_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Gray Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_gray'),
+        [
+            'minecraft:gray_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Black Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_black'),
+        [
+            'minecraft:black_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Brown Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_brown'),
+        [
+            'minecraft:brown_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Red Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_red'),
+        [
+            'minecraft:red_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Orange Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_orange'),
+        [
+            'minecraft:orange_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Yellow Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_yellow'),
+        [
+            'minecraft:yellow_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Lime Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_lime'),
+        [
+            'minecraft:lime_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Green Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_green'),
+        [
+            'minecraft:green_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Cyan Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_cyan'),
+        [
+            'minecraft:cyan_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Light Blue Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_light_blue'),
+        [
+            'minecraft:light_blue_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Blue Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_blue'),
+        [
+            'minecraft:blue_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Purple Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_purple'),
+        [
+            'minecraft:purple_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Magenta Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_magenta'),
+        [
+            'minecraft:magenta_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Pink Jumbo Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_pink'),
+        [
+            'minecraft:pink_candle',
+            '8x forestry:beeswax'
+        ]
+    )
+
+    // Refractory Eternal Candle
+    event.remove({id: 'forestry:refractory_candles'})
+    event.shapeless(
+        Item.of('forestry:refractory_candle'),
+        [
+            'minecraft:candle',
+            'forestry:refractory_wax'
+        ]
+    )
+
+    // Big Refractory Eternal Candle
+    event.shapeless(
+        Item.of('forestry:big_candle_refractory'),
+        [
+            'minecraft:candle',
+            '3x forestry:refractory_wax'
+        ]
+    )
+
+    // Jumbo Refractory Eternal Candle
+    event.shapeless(
+        Item.of('forestry:jumbo_candle_refractory'),
+        [
+            'minecraft:candle',
+            '8x forestry:refractory_wax'
+        ]
     )
 })
