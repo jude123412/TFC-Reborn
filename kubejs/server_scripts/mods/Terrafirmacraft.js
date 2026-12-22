@@ -24,6 +24,86 @@ ServerEvents.recipes(event => {
     event.remove({id: 'tfc:crafting/vanilla/redstone/hopper'})
     event.remove({id: 'tfc:crafting/vanilla/blue_dye_from_graphite'})
 
+    // Silt Mud
+    event.remove({id: 'rosia:barrel/mud/silt'})
+    event.custom({
+        type: 'tfc:barrel_instant',
+        input_item: {
+            ingredient: {
+                item: 'tfc:dirt/silt'
+            }
+        },
+        input_fluid: {
+            ingredient: {
+                fluid: 'minecraft:water'
+            },
+            amount: 10
+        },
+        output_item: {
+            item: 'tfc:mud/silt'
+        }
+    })
+    
+    // Loam Mud
+    event.remove({id: 'rosia:barrel/mud/loam'})
+    event.custom({
+        type: 'tfc:barrel_instant',
+        input_item: {
+            ingredient: {
+                item: 'tfc:dirt/loam'
+            }
+        },
+        input_fluid: {
+            ingredient: {
+                fluid: 'minecraft:water'
+            },
+            amount: 10
+        },
+        output_item: {
+            item: 'tfc:mud/loam'
+        }
+    })
+
+    // Sandy Loam
+    event.remove({id: 'rosia:barrel/mud/sandy_loam'})
+    event.custom({
+        type: 'tfc:barrel_instant',
+        input_item: {
+            ingredient: {
+                item: 'tfc:dirt/sandy_loam'
+            }
+        },
+        input_fluid: {
+            ingredient: {
+                fluid: 'minecraft:water'
+            },
+            amount: 10
+        },
+        output_item: {
+            item: 'tfc:mud/sandy_loam'
+        }
+    })
+
+    // Silty Loam
+    event.remove({id: 'rosia:barrel/mud/silty_loam'})
+    event.custom({
+        type: 'tfc:barrel_instant',
+        input_item: {
+            ingredient: {
+                item: 'tfc:dirt/silty_loam'
+            }
+        },
+        input_fluid: {
+            ingredient: {
+                fluid: 'minecraft:water'
+            },
+            amount: 10
+        },
+        output_item: {
+            item: 'tfc:mud/silty_loam'
+        }
+    })
+
     // Silt Mud bricks
     event.remove({id: 'tfc:crafting/soil/silt_drying_bricks'})
     event.shapeless(Item.of('tfc:drying_bricks/silt'), [
