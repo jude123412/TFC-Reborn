@@ -384,6 +384,244 @@
         "#tfc_structures:is_plains"
       ],
       "structures": []
+    },
+    {
+      "id": "tfc_structures:hedge_maze",
+      "biomes": [
+        "#tfc_structures:is_hill",
+        "#tfc_structures:is_plains",
+        "#tfc_structures:is_swamp"
+      ],
+      "structures": [
+        "twilightforest:hedge_maze"
+      ]
+    },
+    {
+      "id": "tfc_structures:small_hollow_hill",
+      "biomes": [
+        "#tfc_structures:is_hill"
+      ],
+      "structures": [
+        "twilightforest:small_hollow_hill"
+      ]
+    },
+    {
+      "id": "tfc_structures:medium_hollow_hill",
+      "biomes": [
+        "#tfc_structures:is_hill",
+        "#tfc_structures:is_highlands"
+      ],
+      "structures": [
+        "twilightforest:medium_hollow_hill"
+      ]
+    },
+    {
+      "id": "tfc_structures:large_hollow_hill",
+      "biomes": [
+        "#tfc_structures:is_common_mountains"
+      ],
+      "structures": [
+        "twilightforest:large_hollow_hill"
+      ]
+    },
+    {
+      "id": "tfc_structures:naga_courtyard",
+      "biomes": [
+        "#tfc_structures:is_plains"
+      ],
+      "structures": [
+        "twilightforest:naga_courtyard"
+      ]
+    },
+    {
+      "id": "tfc_structures:lich_tower",
+      "biomes": [
+        "#tfc_structures:is_highlands",
+        "tfc:plateau"
+      ],
+      "structures": [
+        "twilightforest:lich_tower"
+      ]
+    },
+    {
+      "id": "tfc_structures:labyrinth",
+      "biomes": [
+        "#tfc_structures:is_any_badlands",
+        "#tfc_structures:is_canyons"
+      ],
+      "structures": [
+        "twilightforest:labyrinth"
+      ]
+    },
+    {
+      "id": "tfc_structures:hydra_lair",
+      "biomes": [
+        "#tfc_structures:is_volcanic_mountains",
+        "#tfc_structures:is_any_badlands"
+      ],
+      "structures": [
+        "twilightforest:hydra_lair"
+      ]
+    },
+    {
+      "id": "tfc_structures:knight_stronghold",
+      "biomes": [
+        "#tfc_structures:is_common_mountains"
+      ],
+      "structures": [
+        "twilightforest:knight_stronghold"
+      ]
+    },
+    {
+      "id": "tfc_structures:dark_tower",
+      "biomes": [
+        "#tfc_structures:is_swamp"
+      ],
+      "structures": [
+        "twilightforest:dark_tower"
+      ]
+    },
+    {
+      "id": "tfc_structures:yeti_cave",
+      "biomes": [
+        "#tfc_structures:is_common_mountains"
+      ],
+      "structures": [
+        "twilightforest:yeti_cave"
+      ]
+    },
+    {
+      "id": "tfc_structures:aurora_palace",
+      "biomes": [
+        "#tfc_structures:is_highlands",
+        "tfc:old_mountains"
+      ],
+      "structures": [
+        "twilightforest:aurora_palace"
+      ]
+    },
+    {
+      "id": "tfc_structures:troll_cave",
+      "biomes": [
+        "#tfc_structures:is_common_mountains",
+        "#tfc_structures:is_volcanic_mountains"
+      ],
+      "structures": [
+        "twilightforest:troll_cave"
+      ]
+    },
+    {
+      "id": "tfc_structures:quest_grove",
+      "biomes": [
+        "#tfc_structures:is_plains",
+        "tfc:lowlands"
+      ],
+      "structures": [
+        "twilightforest:quest_grove"
+      ]
+    },
+    {
+      "id": "tfc_structures:mushroom_tower",
+      "biomes": [
+        "#tfc_structures:is_swamp"
+      ],
+      "structures": [
+        "twilightforest:mushroom_tower"
+      ]
+    },
+    {
+      "id": "tfc_structures:final_castle",
+      "biomes": [
+        "#tfc_structures:is_highlands",
+        "tfc:plateau"
+      ],
+      "structures": [
+        "twilightforest:final_castle"
+      ]
+    },
+    {
+      "id": "tfc_structures:apotheosis_tower_leaf",
+      "biomes": [
+        "#tfc_structures:is_swamp",
+        "#tfc_structures:is_hill"
+      ],
+      "structures": [
+        "apotheosis:tower_leaf"
+      ]
+    },
+    {
+      "id": "tfc_structures:apotheosis_tower_main",
+      "biomes": [
+        "#tfc_structures:is_plains",
+        "#tfc_structures:is_highlands"
+      ],
+      "structures": [
+        "apotheosis:tower_main"
+      ]
+    },
+    {
+      "id": "tfc_structures:apotheosis_tower_sand",
+      "biomes": [
+        "#tfc_structures:is_any_badlands",
+        "#tfc_structures:is_canyons"
+      ],
+      "structures": [
+        "apotheosis:tower_sand"
+      ]
+    },
+    {
+      "id": "tfc_structures:apotheosis_tower_spruce",
+      "biomes": [
+        "#tfc_structures:is_common_mountains",
+        "#tfc_structures:is_highlands"
+      ],
+      "structures": [
+        "apotheosis:tower_spruce"
+      ]
+    },
+    {
+      "id": "tfc_structures:dungeoncrawl_dungeon",
+      "biomes": [
+        "#tfc_structures:is_hill",
+        "#tfc_structures:is_any_mountains",
+        "#tfc_structures:is_highlands",
+        "#tfc_structures:is_canyons"
+      ],
+      "structures": [
+        "dungeoncrawl:dungeon"
+      ]
+    },
+    {
+      "id": "tfc_structures:tfc_ruins_beach",
+      "biomes": [
+        "#tfc_structures:is_beach"
+      ],
+      "structures": [
+        "tfc_ruins:ruin_beach"
+      ]
+    },
+    {
+      "id": "tfc_structures:tfc_ruins_rich",
+      "biomes": [
+        "#tfc_structures:is_plains",
+        "#tfc_structures:is_highlands",
+        "#tfc_structures:is_hill"
+      ],
+      "structures": [
+        "tfc_ruins:ruin_rich"
+      ]
+    },
+    {
+      "id": "tfc_structures:tfc_ruins_small",
+      "biomes": [
+        "#tfc_structures:is_plains",
+        "#tfc_structures:is_hill",
+        "#tfc_structures:is_swamp",
+        "#tfc_structures:is_canyons"
+      ],
+      "structures": [
+        "tfc_ruins:ruin_small"
+      ]
     }
   ],
   "disabledStructures": [
@@ -394,39 +632,15 @@
     "minecraft:village_plains",
     "minecraft:village_savanna",
     "minecraft:village_taiga",
-    "minecraft:pillager_outpost"
+    "minecraft:pillager_outpost",
+    "railcraft:geode"
   ],
   "defaultWorldgenStructures": [
-    "apotheosis:tower_leaf",
-    "apotheosis:tower_main",
-    "apotheosis:tower_sand",
-    "apotheosis:tower_spruce",
-    "dungeoncrawl:dungeon",
     "minecraft:ancient_city",
     "minecraft:bastion_remnant",
     "minecraft:end_city",
     "minecraft:fortress",
     "minecraft:nether_fossil",
-    "minecraft:ruined_portal_nether",
-    "railcraft:geode",
-    "tfc_ruins:ruin_beach",
-    "tfc_ruins:ruin_rich",
-    "tfc_ruins:ruin_small",
-    "twilightforest:aurora_palace",
-    "twilightforest:dark_tower",
-    "twilightforest:final_castle",
-    "twilightforest:hedge_maze",
-    "twilightforest:hydra_lair",
-    "twilightforest:knight_stronghold",
-    "twilightforest:labyrinth",
-    "twilightforest:large_hollow_hill",
-    "twilightforest:lich_tower",
-    "twilightforest:medium_hollow_hill",
-    "twilightforest:mushroom_tower",
-    "twilightforest:naga_courtyard",
-    "twilightforest:quest_grove",
-    "twilightforest:small_hollow_hill",
-    "twilightforest:troll_cave",
-    "twilightforest:yeti_cave"
+    "minecraft:ruined_portal_nether"
   ]
 }
