@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "tfc:mountains",
+    "tfc:old_mountains"
+  ],
+  "spawners": {
+    "type": "twilightforest:troll",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

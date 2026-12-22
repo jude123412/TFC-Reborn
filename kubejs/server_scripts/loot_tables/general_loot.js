@@ -14,10 +14,14 @@ LootJS.modifiers((event) => {
 
     // Matches any loot table that contains 'entities' in its path (vanilla and modded)
     event.addLootTableModifier(/.*:entities\/.*/)
-        .replaceLoot('minecraft:iron_ingot', 'tfc:metal/ingot/cast_iron', true)
         .replaceLoot('minecraft:carrot', 'tfc:food/carrot', true)
         .replaceLoot('minecraft:potato', 'tfc:food/potato', true)
+        .replaceLoot('minecraft:wheat', 'tfc:food/wheat', true)
+        .replaceLoot('minecraft:cod', 'tfc:food/cod', true)
+        .replaceLoot('minecraft:iron_ingot', 'tfc:metal/ingot/cast_iron', true)
         .replaceLoot('minecraft:iron_shovel', 'tfc:metal/shovel/wrought_iron', true)
+        .replaceLoot('minecraft:gold_nugget', 'tfcreborn:metal/nugget/gold', true)
+        .replaceLoot('minecraft:coal', 'tfc:ore/lignite', true)
 
     // Matches cat gift pool :D
     event.addLootTableModifier('minecraft:gameplay/cat_morning_gift')

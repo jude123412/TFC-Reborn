@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "tfc:shore",
+    "tfc:tidal_flats"
+  ],
+  "spawners": {
+    "type": "twilightforest:helmet_crab",
+    "weight": 15,
+    "minCount": 1,
+    "maxCount": 3
+  }
+}

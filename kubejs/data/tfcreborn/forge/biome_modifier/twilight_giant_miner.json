@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "tfc:highlands"
+  ],
+  "spawners": {
+    "type": "twilightforest:giant_miner",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}
