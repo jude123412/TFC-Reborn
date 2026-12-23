@@ -96,7 +96,7 @@
 	sword_attack_entity_blacklist = []
 
 [machines_storage]
-	#Fast update rate for channels
+	#Automatic channel update interval in ticks (minimum effective interval: 4)
 	#Range: 1 ~ 40
 	channel_fast_update_rate = 1
 	#Singularity default time required
@@ -105,7 +105,7 @@
 	#Maximum channels per player
 	#Range: 4 ~ 64
 	max_channels_pre_player = 16
-	#Full update rate for channels
+	#Legacy setting. Periodic full channel updates have been removed
 	#Range: 20 ~ 1200
 	channel_full_update_rate = 40
 	#Maximum public channels

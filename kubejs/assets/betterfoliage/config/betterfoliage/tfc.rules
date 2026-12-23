@@ -1,0 +1,8 @@
+// TFC Leaves Test
+match block.class.extends(classOf("tfc:wood/leaves/oak")) setParam("type", "leaf") end
+
+match isParam("type", "leaf")
+model.extends("minecraft:block/leaves", "minecraft:block/cube_all")
+setParam("texture", model.texture("all"))
+setParam("tint", model.tint("all"))
+end
