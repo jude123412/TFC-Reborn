@@ -519,11 +519,16 @@ ServerEvents.tags('block', event => {
 
 ServerEvents.tags('entity_type', event => {
 
-    // TFC Monsters
-    // event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_creeper')
-    // event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_enderman')
-    // event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_skeleton')
-    // event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_stray')
-    // event.add('tfc:vanilla_monsters', 'mekanismadditions:baby_wither_skeleton')
+    // TFC Reborn Surface Monsters
+    event.add('tfcreborn:surface_monsters', 'twilightforest:giant_miner')
+    event.add('tfcreborn:surface_monsters', 'twilightforest:hedge_spider')
+    event.add('tfcreborn:surface_monsters', 'twilightforest:helmet_crab')
+    event.add('tfcreborn:surface_monsters', 'twilightforest:kobold')
+    event.add('tfcreborn:surface_monsters', 'twilightforest:lower_goblin_knight')
+    event.add('tfcreborn:surface_monsters', 'twilightforest:minotaur')
+    event.add('tfcreborn:surface_monsters', 'twilightforest:mosquito_swarm')
+    event.add('tfcreborn:surface_monsters', 'twilightforest:redcap')
+    event.add('tfcreborn:surface_monsters', 'twilightforest:hedge_spider')
+    event.add('tfcreborn:surface_monsters', 'twilightforest:troll')
 })
 
