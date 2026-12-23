@@ -287,6 +287,10 @@ ServerEvents.tags('item', event => {
     event.add('tfc:foods/stuffed_potato_ingredients', '#tfc:foods/fruits')
     event.add('tfc:foods/stuffed_potato_ingredients', '#firmalife:foods/cooked_meats_and_substitutes')
 
+    // TFC Disabled Monster Held Items
+    event.add('tfc:disabled_monster_held_items', 'twilightforest:gold_minotaur_axe')
+    event.add('tfc:disabled_monster_held_items', 'twilightforest:diamond_minotaur_axe')
+
     // Minecreaft Iron
     event.remove('forge:ingots/cast_iron', 'minecraft:iron_ingot')
     event.add('forge:ingots/wrought_iron', 'minecraft:iron_ingot')
