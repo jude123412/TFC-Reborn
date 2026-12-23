@@ -2,7 +2,10 @@
   "type": "forge:add_spawns",
   "biomes": [
     "tfc:badlands",
-    "tfc:inverted_badlands"
+    "tfc:inverted_badlands",
+    "tfc:highlands",
+    "tfc:mountains",
+    "tfc:old_mountains"
   ],
   "spawners": {
     "type": "twilightforest:minotaur",
