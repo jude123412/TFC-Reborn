@@ -527,9 +527,9 @@ ServerEvents.recipes(event => {
         knapping_type: 'tfc:clay',
         pattern: [
             ' X X ',
-            'X X X',
+            'XXXXX',
             ' X X ',
-            'X X X',
+            'XXXXX',
             ' X X '
         ],
         result: {
@@ -559,9 +559,9 @@ ServerEvents.recipes(event => {
         outside_slot_required: false,
         pattern: [
             ' X X ',
-            'X X X',
+            'XXXXX',
             ' X X ',
-            'X X X',
+            'XXXXX',
             ' X X '
         ],
         ingredient: {
@@ -594,9 +594,9 @@ ServerEvents.recipes(event => {
         outside_slot_required: false,
         pattern: [
             ' X X ',
-            'X X X',
+            'XXXXX',
             ' X X ',
-            'X X X',
+            'XXXXX',
             ' X X '
         ],
         ingredient: {
