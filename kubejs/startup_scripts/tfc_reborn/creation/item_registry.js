@@ -58,6 +58,7 @@ StartupEvents.registry('item', event => {
         .translationKey('tfcreborn:item/sandstone/loose/brown')
         .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
+        .tag('tfc:rock_knapping')
 
     // Loose White Sandstone
     event.create('tfcreborn:sandstone/loose/white')
@@ -65,6 +66,7 @@ StartupEvents.registry('item', event => {
         .translationKey('tfcreborn:item/sandstone/loose/white')
         .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
+        .tag('tfc:rock_knapping')
 
     // Loose Black Sandstone
     event.create('tfcreborn:sandstone/loose/black')
@@ -72,6 +74,7 @@ StartupEvents.registry('item', event => {
         .translationKey('tfcreborn:item/sandstone/loose/black')
         .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
+        .tag('tfc:rock_knapping')
 
     // Loose Red Sandstone
     event.create('tfcreborn:sandstone/loose/red')
@@ -79,6 +82,7 @@ StartupEvents.registry('item', event => {
         .translationKey('tfcreborn:item/sandstone/loose/red')
         .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
+        .tag('tfc:rock_knapping')
 
     // Loose Yellow Sandstone
     event.create('tfcreborn:sandstone/loose/yellow')
@@ -86,6 +90,7 @@ StartupEvents.registry('item', event => {
         .translationKey('tfcreborn:item/sandstone/loose/yellow')
         .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
+        .tag('tfc:rock_knapping')
 
     // Loose Green Sandstone
     event.create('tfcreborn:sandstone/loose/green')
@@ -93,6 +98,7 @@ StartupEvents.registry('item', event => {
         .translationKey('tfcreborn:item/sandstone/loose/green')
         .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
+        .tag('tfc:rock_knapping')
 
     // Loose Pink Sandstone
     event.create('tfcreborn:sandstone/loose/pink')
@@ -100,6 +106,7 @@ StartupEvents.registry('item', event => {
         .translationKey('tfcreborn:item/sandstone/loose/pink')
         .tag('tfcreborn:knapping/sandstone')
         .tag('tfc:any_knapping')
+        .tag('tfc:rock_knapping')
 
     // Engine Core
     event.create('tfcreborn:engine_core')
