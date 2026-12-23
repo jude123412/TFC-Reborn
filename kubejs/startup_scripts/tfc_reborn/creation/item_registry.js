@@ -39,13 +39,13 @@ StartupEvents.registry('item', event => {
         .texture('tfcreborn:item/elytra_right_wing')
         .translationKey('tfcreborn:item/elytra_right_wing')
 
-    // Refactory Clay
-    event.create('tfcreborn:refactory_clay')
-        .texture('tfcreborn:item/refactory_clay')
-        .translationKey('tfcreborn:item/refactory_clay')
-        .tag('tfc:refactory_clay_knapping')
+    // Refractory Clay
+    event.create('tfcreborn:refractory_clay')
+        .texture('tfcreborn:item/refractory_clay')
+        .translationKey('tfcreborn:item/refractory_clay')
+        .tag('tfc:refractory_clay_knapping')
         .tag('tfc:any_knapping')
-        .tag('forge:refactory_clay')
+        .tag('forge:refractory_clay')
 
     // Quicklime
     event.create('tfcreborn:quicklime')

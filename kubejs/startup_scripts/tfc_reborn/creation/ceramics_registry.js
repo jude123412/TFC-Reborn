@@ -2,16 +2,16 @@ StartupEvents.registry('item', event => {
     
     // Ceramics Registry
 
-    // Unfired Refactory Brick
-    event.create('tfcreborn:ceramic/unfired_refactory_brick')
-        .texture('tfcreborn:item/ceramic/unfired_refactory_brick')
-        .translationKey('tfcreborn:item/ceramic/unfired_refactory_brick')
-        .tag('tfc:refactory_clay_recycle_1')
+    // Unfired Refractory Brick
+    event.create('tfcreborn:ceramic/unfired_refractory_brick')
+        .texture('tfcreborn:item/ceramic/unfired_refractory_brick')
+        .translationKey('tfcreborn:item/ceramic/unfired_refractory_brick')
+        .tag('tfc:refractory_clay_recycle_1')
 
-    // Refactory Brick
-    event.create('tfcreborn:ceramic/refactory_brick')
-        .texture('tfcreborn:item/ceramic/refactory_brick')
-        .translationKey('tfcreborn:item/ceramic/refactory_brick')
+    // Refractory Brick
+    event.create('tfcreborn:ceramic/refractory_brick')
+        .texture('tfcreborn:item/ceramic/refractory_brick')
+        .translationKey('tfcreborn:item/ceramic/refractory_brick')
 
     // Unfired Ceramic Plate
     event.create('tfcreborn:ceramic/unfired_ceramic_plate')

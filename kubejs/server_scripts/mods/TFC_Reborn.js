@@ -12,8 +12,8 @@ TFCEvents.data(event => {
     // Right Elytra Wing
     event.itemHeat('tfcreborn:elytra/right_wing', 8.332, 910, 1200)
 
-    // Unfired Refactory Ceramics
-    event.itemHeat('tfcreborn:ceramic/unfired_refactory_brick', 0.8, null, null)
+    // Unfired Refractory Ceramics
+    event.itemHeat('tfcreborn:ceramic/unfired_refractory_brick', 0.8, null, null)
 
     // Unfired Ceramics
     event.itemHeat('tfcreborn:ceramic/unfired_ceramic_insulator', 2.332, null, null)
@@ -71,17 +71,17 @@ TFCEvents.data(event => {
     // Block of Coal Coke
     event.fuel('tfcreborn:coal_coke_block', 1550, 19800, null)
 
-    // Refactory Clay Knapping
+    // Refractory Clay Knapping
     event.knappingType(
-        'tfcreborn:refactory_clay',
+        'tfcreborn:refractory_clay',
         5,
         5,
         'tfc:item.knapping.clay',
         true,
         true,
         false,
-        'tfcreborn:refactory_clay',
-        'tfcreborn:refactory_clay'
+        'tfcreborn:refractory_clay',
+        'tfcreborn:refractory_clay'
     )
 
     // TFC Foods
@@ -182,9 +182,9 @@ ServerEvents.recipes(event => {
     tfc.heating('tfcreborn:elytra/right_wing', 1535).resultFluid(Fluid.of('rosia:invar_fluid', 400))
 
 
-    // Refactory Clay
+    // Refractory Clay
     event.shaped(
-        Item.of('tfcreborn:refactory_clay'), 
+        Item.of('tfcreborn:refractory_clay'), 
         [
             'SCS',
             'DBD',
@@ -198,22 +198,22 @@ ServerEvents.recipes(event => {
         }
     )
 
-    // Refactory Clay Block
+    // Refractory Clay Block
     event.shaped(
-        Item.of('tfcreborn:refactory_clay_block'), 
+        Item.of('tfcreborn:refractory_clay_block'), 
         [
             'CC',
             'CC'
         ],
         {
-            C: 'tfcreborn:refactory_clay'
+            C: 'tfcreborn:refractory_clay'
         }
     )
 
-    // Unfired Refactory Brick
+    // Unfired Refractory Brick
     event.custom({
         type: 'tfc:knapping',
-        knapping_type: 'tfcreborn:refactory_clay',
+        knapping_type: 'tfcreborn:refractory_clay',
         pattern: [
             'XXXXX',
             '     ',
@@ -222,62 +222,62 @@ ServerEvents.recipes(event => {
             'XXXXX'
         ],
         result: {
-            item: 'tfcreborn:ceramic/unfired_refactory_brick',
+            item: 'tfcreborn:ceramic/unfired_refractory_brick',
             count: 3
         }
     })
     global.simpleBrickRecipe(
         event,
-        'tfcreborn:refactory_clay',
-        'tfcreborn:ceramic/unfired_refactory_brick'
+        'tfcreborn:refractory_clay',
+        'tfcreborn:ceramic/unfired_refractory_brick'
     )
 
-    // Refactory Brick
+    // Refractory Brick
     event.custom({
         type: 'tfc:heating',
         ingredient: {
-            item: 'tfcreborn:ceramic/unfired_refactory_brick'
+            item: 'tfcreborn:ceramic/unfired_refractory_brick'
         },
         result_item: {
-            item: 'tfcreborn:ceramic/refactory_brick'
+            item: 'tfcreborn:ceramic/refractory_brick'
         },
         temperature: 1399
     })
 
-    // Refactory Bricks
+    // Refractory Bricks
     event.shaped(
-        Item.of('tfcreborn:refactory_bricks', 2), 
+        Item.of('tfcreborn:refractory_bricks', 2), 
         [
             'BMB',
             'MBM',
             'BMB'
         ],
         {
-            B: 'tfcreborn:ceramic/refactory_brick',
+            B: 'tfcreborn:ceramic/refractory_brick',
             M: 'tfc:mortar'
         }
     )
     event.shaped(
-        Item.of('tfcreborn:refactory_bricks', 4), 
+        Item.of('tfcreborn:refractory_bricks', 4), 
         [
             'BMB',
             'MFM',
             'BMB'
         ],
         {
-            B: 'tfcreborn:ceramic/refactory_brick',
+            B: 'tfcreborn:ceramic/refractory_brick',
             M: 'tfc:mortar',
             F: 'tfc:ceramic/fire_brick'
         }
     )
 
-    // Steel Reinforced Refactory Bricks
+    // Steel Reinforced Refractory Bricks
     event.shapeless(
-        Item.of('tfcreborn:steel_reinforced_refactory_bricks'),
+        Item.of('tfcreborn:steel_reinforced_refractory_bricks'),
         [
             '#forge:double_sheets/steel',
             '#forge:plates/black_steel',
-            'tfcreborn:refactory_bricks',
+            'tfcreborn:refractory_bricks',
             '#tfc:hammers'
         ]
     ).damageIngredient('#tfc:hammers')

@@ -179,7 +179,7 @@ ClientEvents.lang('en_us', event => {
     event.add('item.tfcreborn.iron_sawblade', 'Iron Sawblade')
     event.add('item.tfcreborn.elytra.left_wing', 'Left Elytra Wing')
     event.add('item.tfcreborn.elytra.right_wing', 'Right Elytra Wing')
-    event.add('item.tfcreborn.refactory_clay', 'Refactory Clay')
+    event.add('item.tfcreborn.refractory_clay', 'Refractory Clay')
     event.add('item.tfcreborn.quicklime', 'Quicklime')
     event.add('item.tfcreborn.engine_core', 'Engine Core')
     event.add('item.tfcreborn.wooden_board', 'Wooden Board')
@@ -197,8 +197,8 @@ ClientEvents.lang('en_us', event => {
     event.add('item.tfcreborn.glass_insulator', 'Glass Insulator')
 
     // Ceramics
-    event.add('item.tfcreborn.ceramic.unfired_refactory_brick', 'Unfired Refactory Brick')
-    event.add('item.tfcreborn.ceramic.refactory_brick', 'Refactory Brick')
+    event.add('item.tfcreborn.ceramic.unfired_refractory_brick', 'Unfired Refractory Brick')
+    event.add('item.tfcreborn.ceramic.refractory_brick', 'Refractory Brick')
     event.add('item.tfcreborn.ceramic.unfired_ceramic_plate', 'Unfired Ceramic Plate')
     event.add('item.tfcreborn.ceramic.ceramic_plate', 'Ceramic Plate')
     event.add('item.tfcreborn.ceramic.unfired_ceramic_insulator', 'Unfired Ceramic Insulator')
@@ -429,9 +429,9 @@ ClientEvents.lang('en_us', event => {
     // Blocks
     event.add('block.tfcreborn.coal_coke_block', 'Block of Coal Coke')
     event.add('block.tfcreborn.precision_machine_frame', 'Precision Machine Frame')
-    event.add('block.tfcreborn.refactory_clay_block', 'Refactory Clay Block')
-    event.add('block.tfcreborn.refactory_bricks', 'Refactory Bricks')
-    event.add('block.tfcreborn.steel_reinforced_refactory_bricks', 'Steel Reinforced Refactory Bricks')
+    event.add('block.tfcreborn.refractory_clay_block', 'Refractory Clay Block')
+    event.add('block.tfcreborn.refractory_bricks', 'Refractory Bricks')
+    event.add('block.tfcreborn.steel_reinforced_refractory_bricks', 'Steel Reinforced Refractory Bricks')
     event.add('block.tfcreborn.iron_reinforced_fire_bricks', 'Wrought Iron Reinforced Fire Bricks')
     event.add('block.tfcreborn.steel_reinforced_fire_bricks', 'Steel Reinforced Fire Bricks')
 
@@ -543,7 +543,7 @@ ClientEvents.lang('en_us', event => {
     event.add('tfc.recipe.barrel.minecraft.bleach_eternal_candle', 'Eternal Candle Bleaching')
 
     // Knapping Recipe Names
-    event.add('tfc.jei.refactory_clay_knapping', 'Refactory Clay Knapping Recipe')
+    event.add('tfc.jei.refractory_clay_knapping', 'Refractory Clay Knapping Recipe')
     event.add('tfc.jei.lumber_knapping', 'Lumber Knapping Recipe')
 
     // Jei Custom Categories
