@@ -218,7 +218,7 @@ global.simpleBrickRecipe = function(event, input, output, toRemove) {
         input: {
             base_ingredient: ingredient,
         },
-        mold: 'kubejs:mold_brick',
+        mold: 'tfcreborn:mold_brick',
         result: {
             item: output,
         }
