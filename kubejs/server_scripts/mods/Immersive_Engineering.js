@@ -2,7 +2,6 @@ ServerEvents.recipes(event => {
     const tfc = event.recipes.tfc
 
     // Recipe Removal
-
     event.remove({id: 'immersiveengineering:crusher/black_dye'})
     event.remove({id: 'immersiveengineering:crusher/nether_gold'})
     event.remove({id: 'immersiveengineering:crafting/coke_to_coal_coke'})
