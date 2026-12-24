@@ -1,4 +1,6 @@
 ServerEvents.recipes(event => {
+
+    // Recipe Removal
     event.remove({id: 'tfc_ie_addon:crusher/ingot_iron'})
     event.remove({id: 'tfc_ie_addon:crafting/copper_sheet_to_plate'})
     event.remove({id: 'tfc_ie_addon:crafting/aluminum_sheet_to_plate'})
