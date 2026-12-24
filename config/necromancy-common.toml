@@ -1,0 +1,18 @@
+
+[general]
+	#Most minions one player may own at a time. -1 means no limit.
+	#Range: -1 ~ 1000
+	maxMinions = -1
+	#Randomly, one in THIS many Zombies and Skeletons will spawn as a Night Crawler instead.
+	#Range: 1 ~ 100000
+	rarityNightcrawlers = 30
+	#Randomly, one in THIS many Zombies and Skeletons will spawn as an Isaac instead.
+	#Range: 1 ~ 100000
+	rarityIsaacs = 30
+	#Chance, in percent, that any mob that dies drops one organ: brains, a heart, muscle or lungs.
+	#Range: 0 ~ 100
+	organDropPercent = 9
+	#Percentage points added to the organ drop chance for each level of Looting. Vanilla's rarest drops add 1.
+	#Range: 0 ~ 100
+	organLootingBonusPercent = 1
+
