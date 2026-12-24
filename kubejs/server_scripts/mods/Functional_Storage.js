@@ -220,9 +220,9 @@ ServerEvents.recipes(event => {
         ],
         {
             S: '#tfc:rock/smooth',
-            P: 'buildcraftfactory:autoworkbench_item',
+            P: '#forge:ingots/wrought_iron',
             D: '#functionalstorage:drawer',
-            I: '#forge:ingots/any_bronze'
+            I: 'buildcraftfactory:autoworkbench_item'
         }
     )
 
@@ -373,14 +373,14 @@ ServerEvents.recipes(event => {
         'functionalstorage:simple_compacting_drawer', 
         [
             'SSS',
-            'SDP',
+            'PDP',
             'SIS'
         ],
         {
             S: '#tfc:rock/bricks',
             D: '#functionalstorage:drawer',
-            P: 'buildcraftfactory:autoworkbench_item',
-            I: '#forge:ingots/any_bronze'
+            P: '#forge:ingots/any_bronze',
+            I: 'buildcraftfactory:autoworkbench_item'
         }
     )
 
