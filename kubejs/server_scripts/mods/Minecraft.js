@@ -5,7 +5,6 @@ TFCEvents.data((event) => {
 
 ServerEvents.recipes((event) => {
     const tfc = event.recipes.tfc;
-    const botania = event.recipes.botania;
 
     // RegEx Recipe Removal
     event.remove({ id: /minecraft:dye_.*_wool/ });

@@ -1,5 +1,4 @@
 ServerEvents.recipes((event) => {
-    const create = event.recipes.create;
     const tfc = event.recipes.tfc;
 
     event.remove({ id: "tfc:crafting/vanilla/color/white_concrete_powder" });

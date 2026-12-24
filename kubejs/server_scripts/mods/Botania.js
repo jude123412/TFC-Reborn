@@ -10,7 +10,6 @@ TFCEvents.data((event) => {
 
 ServerEvents.recipes((event) => {
     const tfc = event.recipes.tfc;
-    const botania = event.recipes.botania;
 
     event.remove({ id: "aiotbotania:livingrock_aiot" });
     event.remove({ id: "aiotbotania:livingrock_axe" });

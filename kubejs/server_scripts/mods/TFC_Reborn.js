@@ -93,8 +93,6 @@ TFCEvents.data((event) => {
 
 ServerEvents.recipes((event) => {
     const tfc = event.recipes.tfc;
-    const mekanism = event.recipes.mekanism;
-    const create = event.recipes.create;
 
     // Andesite Alloy
     tfc.alloy("tfcreborn:andesite_alloy", [

@@ -11,6 +11,15 @@ export default defineConfig([
       sourceType: "script",
 
       globals: {
+        global: "writable",
+        TFCEvents: "readonly",
+        TFC: "readonly",
+        SoundType: "readonly",
+        JEIEvents: "readonly",
+        JEIKubeJSEvents: "readonly",
+        LootJS: "readonly",
+        LootEntry: "readonly",
+
         ServerEvents: "readonly",
         StartupEvents: "readonly",
         ClientEvents: "readonly",
