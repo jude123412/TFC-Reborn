@@ -677,7 +677,6 @@ ServerEvents.recipes((event) => {
     event.remove({ id: "botania:mana_mirror" });
     event.shaped(Item.of("botania:mana_mirror"), ["LTL", "PTP", " S "], {
         L: "botania:livingrock",
-        T: "#forge:double_ingots/terrasteel",
         P: "botania:mana_pearl",
         T: "botania:mana_tablet",
         S: "botania:livingwood_twig"

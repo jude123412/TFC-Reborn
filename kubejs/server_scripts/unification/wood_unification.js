@@ -1,8 +1,5 @@
 ServerEvents.recipes((event) => {
-    const lychee = event.recipes.lychee;
     const create = event.recipes.create;
-    const tfc = event.recipes.tfc;
-
     const registeredSupports = new Set();
 
     // Recipe Removal

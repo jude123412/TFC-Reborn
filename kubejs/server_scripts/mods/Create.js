@@ -706,7 +706,6 @@ ServerEvents.recipes((event) => {
                 ingredient: {
                     tag: "tfc:hydrating"
                 },
-                ingredient: "minecraft:water",
                 amount: 250
             },
             output_item: {

@@ -1,4 +1,4 @@
-StartupEvents.postInit((event) => {
+StartupEvents.postInit(() => {
     // Railcraft Liquid Fuels
     global.addBoilerLiquidFuel("#tfc:alcohols", 200);
     global.addBoilerLiquidFuel("#forge:crude_oil", 400);

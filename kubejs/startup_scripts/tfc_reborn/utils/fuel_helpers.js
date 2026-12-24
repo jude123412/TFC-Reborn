@@ -49,8 +49,6 @@ global.addBoilerLiquidFuel = function (tag, heat) {
  *   dissipationMultiplier - Heat dissipation multiplier
  */
 global.addCombustionFuel = function (fluid, powerPerCycle, burnDuration, dissipationMultiplier) {
-    let name = fluid.split(":")[1];
-
     FuelManager.combustionEngineFuel.put(
         Fluid.of(fluid).fluid,
         new EngineBronzeFuel(Fluid.of(fluid).fluid, powerPerCycle, burnDuration, dissipationMultiplier)
