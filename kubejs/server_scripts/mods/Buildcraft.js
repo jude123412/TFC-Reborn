@@ -374,11 +374,11 @@ ServerEvents.recipes(event => {
         knapping_type: 'tfc:rock',
         outside_slot_required: false,
         pattern: [
-            ' X X ',
-            'XXXXX',
-            ' X X ',
-            'XXXXX',
-            ' X X '
+            '  X  ',
+            ' XXX ',
+            'XX XX',
+            ' XXX ',
+            '  X  '
         ],
         ingredient: {
             tag: 'bsa:knapping/diamond'
