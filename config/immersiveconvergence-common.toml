@@ -51,26 +51,26 @@
 
 #Creative content settings
 [creative]
-	#Whether the Creative Energy Source block is registered. AUTO registers it only when Immersive Engineering is not loaded, since Immersive Engineering has its own creative capacitor; TRUE always registers it and FALSE never does. Read once at startup; a change needs a game restart.
+	#Whether the Creative Energy Source block is registered. AUTO registers it only when Immersive Engineering is not loaded, since Immersive Engineering has its own creative capacitor; TRUE always registers it and FALSE never does. With Immersive Technology or Immersive Fabrication loaded, FALSE works like AUTO. Read once at startup; a change needs a game restart.
 	#Allowed Values: AUTO, TRUE, FALSE
 	energySource = "AUTO"
 
 #Manual settings
 [manual]
-	#Whether the Immersive Manual item is registered. AUTO registers it only when Immersive Engineering is not loaded, since Immersive Engineering has its own manual; TRUE always registers it and FALSE never does. Read once at startup; a change needs a game restart.
+	#Whether the Immersive Manual item is registered. AUTO registers it only when Immersive Engineering is not loaded, since Immersive Engineering has its own manual; TRUE always registers it and FALSE never does. With Immersive Technology or Immersive Fabrication loaded, FALSE works like AUTO. Read once at startup; a change needs a game restart.
 	#Allowed Values: AUTO, TRUE, FALSE
 	registration = "AUTO"
 
 [blocks]
 
 	[blocks.barrels]
-		#Whether the Creative Barrel is registered. When false it is not registered at all, and a placed Creative Barrel and its fluid are removed when its chunk loads. Read once at startup; a change needs a game restart.
+		#Whether the Creative Barrel is registered. When false it is not registered at all, and a placed Creative Barrel and its fluid are removed when its chunk loads. Only applies when Immersive Convergence runs without Immersive Technology and Immersive Fabrication; with either loaded it is always registered. Read once at startup; a change needs a game restart.
 		barrel_creative_enable = true
-		#Whether the Open Barrel is registered. When false it is not registered at all, and a placed Open Barrel and its fluid are removed when its chunk loads. Read once at startup; a change needs a game restart.
+		#Whether the Open Barrel is registered. When false it is not registered at all, and a placed Open Barrel and its fluid are removed when its chunk loads. Only applies when Immersive Convergence runs without Immersive Technology and Immersive Fabrication; with either loaded it is always registered. Read once at startup; a change needs a game restart.
 		barrel_open_enable = true
-		#Whether the Steel Barrel is registered. When false it is not registered at all, and a placed Steel Barrel and its fluid are removed when its chunk loads. Read once at startup; a change needs a game restart.
+		#Whether the Steel Barrel is registered. When false it is not registered at all, and a placed Steel Barrel and its fluid are removed when its chunk loads. Only applies when Immersive Convergence runs without Immersive Technology and Immersive Fabrication; with either loaded it is always registered. Read once at startup; a change needs a game restart.
 		barrel_steel_enable = true
-		#Whether the Metal Barrel is registered. AUTO registers it only when Immersive Engineering is not loaded, since Immersive Engineering has its own metal barrel; TRUE always registers it and FALSE never does. When it is not registered, a placed Metal Barrel and its fluid are removed when its chunk loads. Read once at startup; a change needs a game restart.
+		#Whether the Metal Barrel is registered. AUTO registers it only when Immersive Engineering is not loaded, since Immersive Engineering has its own metal barrel; TRUE always registers it and FALSE never does. When it is not registered, a placed Metal Barrel and its fluid are removed when its chunk loads. With Immersive Technology or Immersive Fabrication loaded, FALSE works like AUTO. Read once at startup; a change needs a game restart.
 		#Allowed Values: AUTO, TRUE, FALSE
 		barrel_metal_registration = "AUTO"
 		#How much fluid the Creative Barrel offers each neighbor per tick. Default 2147483647.
@@ -94,4 +94,9 @@
 		#How fast can the Metal Barrel push fluids out, in mB. Default 40.
 		#Range: > 1
 		barrel_metal_transferSpeed = 40
+
+#Tool settings
+[tools]
+	#Off removes the Formation Tool and its recipes; tools in worlds are lost. Multiblocks then form only with the Engineer's Hammer, so without Immersive Engineering none can be formed. Only applies when Immersive Convergence runs without Immersive Technology and Immersive Fabrication; with either loaded it is always registered.
+	formation_tool_enable = true
 
