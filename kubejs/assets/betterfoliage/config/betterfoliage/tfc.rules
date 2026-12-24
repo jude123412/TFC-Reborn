@@ -6,3 +6,11 @@ model.extends("minecraft:block/leaves", "minecraft:block/cube_all")
 setParam("texture", model.texture("all"))
 setParam("tint", model.tint("all"))
 end
+
+// TFC Grass
+match block.class.extends(classOf("tfc:grass/silt"))
+setParam("type", "grass")
+setParam("texture", "tfc:block/grass_top")
+setParam("tint", "1")
+setParam("no-connect", "true")
+end
