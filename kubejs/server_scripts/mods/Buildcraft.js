@@ -72,6 +72,8 @@ ServerEvents.recipes(event => {
     event.remove({id: 'buildcrafttransport:sandstone_power_undo'})
     event.remove({id: 'buildcrafttransport:diamond_power_undo'})
     event.remove({id: 'buildcrafttransport:diamond_wood_power_undo'})
+    event.remove({id: 'buildcraftenergy:engine_create'})
+    event.remove({id: 'buildcraftfactory:water_gel_to_bucket'})
     
     // Construction Marker
     event.replaceInput(

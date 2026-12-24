@@ -116,6 +116,8 @@ ServerEvents.recipes(event => {
     event.remove({id: 'create_new_age:energising/overcharged_iron_sheet'})
     event.remove({id: 'create_new_age:pressing/overcharged_golden_sheet'})
     event.remove({id: 'create_new_age:energising/overcharged_golden_sheet'})
+    event.remove({id: 'create_new_age:mixing/thorium'})
+    event.remove({id: 'create_new_age:crushing/radioactive_thorium'})
 
     // Recipe Removal by output
     event.remove({output: 'createdieselgenerators:wood_chip'})
