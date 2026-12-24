@@ -14,7 +14,6 @@ local/kubejs/dev.properties
 /.vscode
 /.probe
 .curseclient
-/config/jei/world
 config/blazemap-client.toml
 /local/ftbchunks/data
 local/ftblibrary-client.snbt
@@ -29,7 +28,6 @@ chiselsandbits/clipboard.dat
 /screenshots
 config/oculus.properties
 /shaderpacks
-/config/jei
 /resourcepacks
 /config/structurify
 config/trinketsandbaubles_mana_hud.json
@@ -38,3 +36,6 @@ config/trinketsandbaubles_mana_hud.json
 config/buildcraft-update-checker.json
 config/resourceful-config-web.json
 /.cache
+/config/jei/client
+/config/jei/server
+/config/jei/world

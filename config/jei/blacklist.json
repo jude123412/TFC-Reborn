@@ -1,0 +1,21 @@
+[
+  {"version":1},
+  "fluid:create:potion:creosote;REGULAR;effect.railcraft.creosote, Duration: 3600",
+  "fluid:immersiveengineering:creosote",
+  "forestry:can:immersiveengineering:creosote",
+  "forestry:capsule:immersiveengineering:creosote",
+  "forestry:refractory:immersiveengineering:creosote",
+  "immersiveengineering:creosote_bucket",
+  "minecraft:lingering_potion:creosote;effect.railcraft.creosote x 2, Duration: 1800",
+  "minecraft:lingering_potion:creosote;effect.railcraft.creosote, Duration: 3600",
+  "minecraft:lingering_potion:creosote;effect.railcraft.creosote, Duration: 9600",
+  "minecraft:potion:creosote;effect.railcraft.creosote x 2, Duration: 1800",
+  "minecraft:potion:creosote;effect.railcraft.creosote, Duration: 3600",
+  "minecraft:potion:creosote;effect.railcraft.creosote, Duration: 9600",
+  "minecraft:splash_potion:creosote;effect.railcraft.creosote x 2, Duration: 1800",
+  "minecraft:splash_potion:creosote;effect.railcraft.creosote, Duration: 3600",
+  "minecraft:splash_potion:creosote;effect.railcraft.creosote, Duration: 9600",
+  "minecraft:tipped_arrow:creosote;effect.railcraft.creosote x 2, Duration: 1800",
+  "minecraft:tipped_arrow:creosote;effect.railcraft.creosote, Duration: 3600",
+  "minecraft:tipped_arrow:creosote;effect.railcraft.creosote, Duration: 9600"
+]
