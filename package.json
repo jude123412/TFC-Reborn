@@ -1,0 +1,30 @@
+{
+  "name": "tfc-reborn",
+  "version": "1.0.0",
+  "description": "<img src=\"icon.png\" width=\"400\" alt=\"Project Icon\">",
+  "private": true,
+  "scripts": {
+    "lint": "eslint kubejs",
+    "lint:fix": "eslint kubejs --fix",
+    "format": "prettier --write \"kubejs/**/*.js\"",
+    "format:check": "prettier --check \"kubejs/**/*.js\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jude123412/TFC-Reborn.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jude123412/TFC-Reborn/issues"
+  },
+  "homepage": "https://github.com/jude123412/TFC-Reborn#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "prettier": "3.10.3"
+  }
+}

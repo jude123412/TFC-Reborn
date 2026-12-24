@@ -39,3 +39,4 @@ config/resourceful-config-web.json
 /config/jei/client
 /config/jei/server
 /config/jei/world
+/node_modules
