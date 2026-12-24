@@ -35,38 +35,38 @@
  *
  * Chance is capped at 1.00
  */
-global.simpleCrushingRecipe = function(event, input, output, inputAmount, outputAmount, byproducts) {
+global.simpleCrushingRecipe = function (event, input, output, inputAmount, outputAmount, byproducts) {
+    let inputCount = inputAmount > 1 ? inputAmount : 1;
+    let outputCount = outputAmount > 1 ? outputAmount : 1;
 
-    let inputCount = inputAmount > 1 ? inputAmount : 1
-    let outputCount = outputAmount > 1 ? outputAmount : 1
-
-    let ingredient = input.startsWith('#') ? {
-        tag: input.substring(1),
-        count: inputCount
-    } : {
-        item: input,
-        count: inputCount
-    }
+    let ingredient = input.startsWith("#")
+        ? {
+              tag: input.substring(1),
+              count: inputCount
+          }
+        : {
+              item: input,
+              count: inputCount
+          };
 
     let createResults = [
         {
             item: output,
             count: outputCount
-        },
-    ]
-
+        }
+    ];
 
     let railcraftOutputs = [
         {
-            probability: 1.00,
+            probability: 1.0,
             result: {
                 item: output
             },
             count: outputCount
         }
-    ]
+    ];
 
-    let ieSecondaries = []
+    let ieSecondaries = [];
 
     if (byproducts) {
         for (let byproduct of byproducts) {
@@ -75,43 +75,41 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
                     item: byproduct.item,
                     chance: byproduct.chance,
                     count: byproduct.count || 1
-                })
+                });
 
                 railcraftOutputs.push({
-                    probability: byproduct.chance * 2 > 1.00 ? 1.00 : byproduct.chance * 2,
+                    probability: byproduct.chance * 2 > 1.0 ? 1.0 : byproduct.chance * 2,
                     result: {
-                        item: byproduct.item,
+                        item: byproduct.item
                     },
                     count: byproduct.count || 1
-                })
+                });
 
                 ieSecondaries.push({
-                    chance: byproduct.chance * 3 > 1.00 ? 1.00 : byproduct.chance * 3,
+                    chance: byproduct.chance * 3 > 1.0 ? 1.0 : byproduct.chance * 3,
                     output: {
                         item: byproduct.item,
                         count: byproduct.count || 1
                     }
-                })
+                });
             }
         }
     }
 
     // Quern
     event.custom({
-        type: 'tfc:quern',
+        type: "tfc:quern",
         ingredient: ingredient,
         result: {
             item: output,
             count: outputCount
         }
-    })
+    });
 
     // Create Milling
     event.custom({
-        type: 'create:milling',
-        ingredients: [
-            ingredient
-        ],
+        type: "create:milling",
+        ingredients: [ingredient],
         processingTime: 400,
         results: [
             {
@@ -119,30 +117,28 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
                 count: outputCount
             }
         ]
-    })
+    });
 
     // Create Crushing
     if (byproducts) {
         event.custom({
-            type: 'create:crushing',
-            ingredients: [
-                ingredient
-            ],
+            type: "create:crushing",
+            ingredients: [ingredient],
             processingTime: 400,
             results: createResults
-        })
+        });
     }
 
     // Railcraft Crushing
     event.custom({
-        type: 'railcraft:crusher',
+        type: "railcraft:crusher",
         ingredient: ingredient,
         outputs: railcraftOutputs
-    })
+    });
 
     // Immersive Engineering Crushing
     event.custom({
-        type: 'immersiveengineering:crusher',
+        type: "immersiveengineering:crusher",
         energy: 6000,
         input: ingredient,
         result: {
@@ -150,8 +146,8 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
             count: outputCount
         },
         secondaries: ieSecondaries
-    })
-}
+    });
+};
 
 /**
  * Creates standard brick crafting recipes.
@@ -178,29 +174,30 @@ global.simpleCrushingRecipe = function(event, input, output, inputAmount, output
  * @param {string} output Output brick item.
  * @param {string[]} toRemove Recipe IDs to remove before generating recipes.
  */
-global.simpleBrickRecipe = function(event, input, output, toRemove) {
-
+global.simpleBrickRecipe = function (event, input, output, toRemove) {
     // First Recipe Removal
     if (toRemove) {
         for (let recipe of toRemove) {
-            event.remove({id: recipe})
+            event.remove({ id: recipe });
         }
     }
 
-    let ingredient = input.startsWith('#') ? {
-        tag: input.substring(1)
-    } : {
-        item: input
-    }
+    let ingredient = input.startsWith("#")
+        ? {
+              tag: input.substring(1)
+          }
+        : {
+              item: input
+          };
 
     // Crafting Table Recipe
     event.custom({
-        type: 'tfc:damage_inputs_shapeless_crafting',
+        type: "tfc:damage_inputs_shapeless_crafting",
         recipe: {
-            type: 'minecraft:crafting_shapeless',
+            type: "minecraft:crafting_shapeless",
             ingredients: [
                 {
-                    tag: 'artisanal:brick_molds'
+                    tag: "artisanal:brick_molds"
                 },
                 ingredient,
                 ingredient
@@ -209,21 +206,21 @@ global.simpleBrickRecipe = function(event, input, output, toRemove) {
                 item: output
             }
         }
-    })
+    });
 
     // Immersive Engineering Metal Press Recipe
     event.custom({
-        type: 'immersiveengineering:metal_press',
+        type: "immersiveengineering:metal_press",
         energy: 6400,
         input: {
-            base_ingredient: ingredient,
+            base_ingredient: ingredient
         },
-        mold: 'tfcreborn:mold_brick',
+        mold: "tfcreborn:mold_brick",
         result: {
-            item: output,
+            item: output
         }
-    })
-}
+    });
+};
 
 /**
  * Creates matching Forestry and Vintage centrifuge recipes.
@@ -254,39 +251,38 @@ global.simpleBrickRecipe = function(event, input, output, toRemove) {
  * @param {object[]} outputs Output items with their associated chances.
  * @param {string[]} toRemove Recipe IDs to remove before generating recipes.
  */
-global.simpeCentrifugeRecipe = function(event, input, outputs, toRemove) {
-
+global.simpeCentrifugeRecipe = function (event, input, outputs, toRemove) {
     // First Recipe Removal
     if (toRemove) {
         for (let recipe of toRemove) {
-            event.remove({id: recipe})
+            event.remove({ id: recipe });
         }
     }
 
     // Separate Tags
-    let ingredient = input.startsWith('#') ? {
-        tag: input.substring(1)
-    } : {
-        item: input
-    }
+    let ingredient = input.startsWith("#")
+        ? {
+              tag: input.substring(1)
+          }
+        : {
+              item: input
+          };
 
     // Forestry Centrifuge
     event.custom({
-        type: 'forestry:centrifuge',
+        type: "forestry:centrifuge",
         input: ingredient,
         products: outputs,
         time: 20
-    })
+    });
 
     // Vintage Centrifuge
     event.custom({
-        type: 'vintage:centrifugation',
-        ingredients: [
-            ingredient
-        ],
+        type: "vintage:centrifugation",
+        ingredients: [ingredient],
         results: outputs
-    })
-}
+    });
+};
 
 /**
  * Creates standard plate processing recipes for supported mods.
@@ -301,42 +297,39 @@ global.simpeCentrifugeRecipe = function(event, input, outputs, toRemove) {
  * and automatically converts it into the appropriate ingredient format
  * for each recipe type.
  */
-global.simplePlateRecipe = function(event, input, output) {
-
+global.simplePlateRecipe = function (event, input, output) {
     // Separate Tags
-    let ingredient = input.startsWith('#') ? {
-        tag: input.substring(1)
-    } : {
-        item: input
-    }
+    let ingredient = input.startsWith("#")
+        ? {
+              tag: input.substring(1)
+          }
+        : {
+              item: input
+          };
 
     // Create Pressing
     event.custom({
-        type: 'create:pressing',
-        ingredients: [
-            ingredient
-        ],
+        type: "create:pressing",
+        ingredients: [ingredient],
         results: [
             {
                 item: output
             }
         ]
-    })
+    });
 
     // Railcraft Rolling
     event.custom({
-        type: 'railcraft:rolling',
+        type: "railcraft:rolling",
         key: {
             A: ingredient
         },
-        pattern: [
-            "AA"
-        ],
+        pattern: ["AA"],
         result: {
             count: 2,
             item: output
         }
-    })
+    });
 
     // IE Metal Press
     event.custom({
@@ -349,16 +342,14 @@ global.simplePlateRecipe = function(event, input, output) {
         result: {
             item: output
         }
-    })
+    });
 
     // Rosia Rolling Machine
     event.custom({
-        type: 'rosia:rolling_machine',
-        ingredients:[
-            ingredient
-        ],
+        type: "rosia:rolling_machine",
+        ingredients: [ingredient],
         output: {
             item: output
         }
-    })
-}
+    });
+};

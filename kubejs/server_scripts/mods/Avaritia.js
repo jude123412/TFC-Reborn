@@ -1,3 +1,3 @@
-ServerEvents.recipes(event => {
-    event.remove({id: 'avaritia:netherite_ingot_too'})
-})
+ServerEvents.recipes((event) => {
+    event.remove({ id: "avaritia:netherite_ingot_too" });
+});

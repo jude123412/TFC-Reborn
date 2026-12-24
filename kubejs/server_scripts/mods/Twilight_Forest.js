@@ -1,6 +1,4 @@
-ServerEvents.recipes(event => {
-
+ServerEvents.recipes((event) => {
     // Recipe Removal
-    event.remove({id: 'twilightforest:berry_torch'})
-
-})
+    event.remove({ id: "twilightforest:berry_torch" });
+});

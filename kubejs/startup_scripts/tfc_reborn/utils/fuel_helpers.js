@@ -1,8 +1,8 @@
-const FuelUtil = Java.loadClass('mods.railcraft.api.fuel.FuelUtil')
-const FluidTags = Java.loadClass('net.minecraft.tags.FluidTags')
-const FuelManager = Java.loadClass('forestry.api.fuels.FuelManager')
-const EngineBronzeFuel = Java.loadClass('forestry.api.fuels.EngineBronzeFuel')
-const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+const FuelUtil = Java.loadClass("mods.railcraft.api.fuel.FuelUtil");
+const FluidTags = Java.loadClass("net.minecraft.tags.FluidTags");
+const FuelManager = Java.loadClass("forestry.api.fuels.FuelManager");
+const EngineBronzeFuel = Java.loadClass("forestry.api.fuels.EngineBronzeFuel");
+const ResourceLocation = Java.loadClass("net.minecraft.resources.ResourceLocation");
 
 /*
  * Registers a fluid tag as a valid fuel for Railcraft's
@@ -19,12 +19,9 @@ const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocatio
  *   tag  - Fluid tag to register (must start with '#')
  *   heat - Boiler heat value provided by the fuel
  */
-global.addBoilerLiquidFuel = function(tag, heat) {
-    FuelUtil.fuelManager().addFuel(
-        FluidTags.create(new ResourceLocation(tag.substring(1))),
-        heat
-    )
-}
+global.addBoilerLiquidFuel = function (tag, heat) {
+    FuelUtil.fuelManager().addFuel(FluidTags.create(new ResourceLocation(tag.substring(1))), heat);
+};
 
 /*
  * Registers a fluid as a valid fuel for Forestry's
@@ -51,16 +48,11 @@ global.addBoilerLiquidFuel = function(tag, heat) {
  *   burnDuration          - Number of cycles the fuel will burn
  *   dissipationMultiplier - Heat dissipation multiplier
  */
-global.addCombustionFuel = function(fluid, powerPerCycle, burnDuration, dissipationMultiplier) {
-    let name = fluid.split(':')[1]
+global.addCombustionFuel = function (fluid, powerPerCycle, burnDuration, dissipationMultiplier) {
+    let name = fluid.split(":")[1];
 
     FuelManager.combustionEngineFuel.put(
         Fluid.of(fluid).fluid,
-        new EngineBronzeFuel(
-            Fluid.of(fluid).fluid,
-            powerPerCycle,
-            burnDuration,
-            dissipationMultiplier
-        )
-    )
-}
+        new EngineBronzeFuel(Fluid.of(fluid).fluid, powerPerCycle, burnDuration, dissipationMultiplier)
+    );
+};
