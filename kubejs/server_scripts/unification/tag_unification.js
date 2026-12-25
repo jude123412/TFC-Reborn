@@ -465,7 +465,8 @@ ServerEvents.tags("fluid", (event) => {
         "createdieselgenerators:plant_oil",
         "createdieselgenerators:ethanol",
         "buildcraftenergy:oil",
-        "buildcraftenergy:spout_oil"
+        "buildcraftenergy:spout_oil",
+        'necromancy:blood'
     ];
 
     for (const fluid of red_steel_bucket) {
