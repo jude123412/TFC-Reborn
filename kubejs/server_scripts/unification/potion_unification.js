@@ -10,7 +10,7 @@ TFCEvents.data((event) => {
         const fluidId = `tfcreborn:potion/${potionId.getNamespace()}/${potionId.getPath()}`;
 
         event.drinkable(fluidId, (data) => {
-            data.thirst(5);
+            data.thirst(1);
             data.mayDrinkWhenFull(true);
 
             entry.effects().forEach((effect) => {
