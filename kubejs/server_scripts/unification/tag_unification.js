@@ -289,6 +289,17 @@ ServerEvents.tags("item", (event) => {
     // TFC Disabled Monster Held Items
     event.add("tfc:disabled_monster_held_items", "twilightforest:gold_minotaur_axe");
     event.add("tfc:disabled_monster_held_items", "twilightforest:diamond_minotaur_axe");
+    event.add("tfc:disabled_monster_held_items", "minecraft:golden_axe");
+    event.add("tfc:disabled_monster_held_items", "minecraft:iron_axe");
+    event.add("tfc:disabled_monster_held_items", "minecraft:diamond_axe");
+    event.add("tfc:disabled_monster_held_items", "minecraft:netherite_axe");
+
+    // TFC Mob Mainhand Weapons
+    event.add("tfc:mob_mainhand_weapons", "tfc:metal/axe/copper");
+    event.add("tfc:mob_mainhand_weapons", "tfc:metal/axe/bronze");
+    event.add("tfc:mob_mainhand_weapons", "tfc:metal/axe/bismuth_bronze");
+    event.add("tfc:mob_mainhand_weapons", "tfc:metal/axe/black_bronze");
+    event.add("tfc:mob_mainhand_weapons", "tfc:metal/axe/wrought_iron");
 
     // Minecreaft Iron
     event.remove("forge:ingots/cast_iron", "minecraft:iron_ingot");
@@ -521,6 +532,10 @@ ServerEvents.tags("block", (event) => {
 });
 
 ServerEvents.tags("entity_type", (event) => {
+    // TFC Vanilla Monsters
+    event.add("tfc:vanilla_monsters", "necromancy:isaac");
+    event.add("tfc:vanilla_monsters", "necromancy:night_crawler");
+
     // TFC Reborn Surface Monsters
     event.add("tfcreborn:surface_monsters", "twilightforest:giant_miner");
     event.add("tfcreborn:surface_monsters", "twilightforest:hedge_spider");
