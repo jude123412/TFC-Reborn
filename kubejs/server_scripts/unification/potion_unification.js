@@ -80,6 +80,25 @@ ServerEvents.recipes((event) => {
                 })
                 .id(`${recipeId}_${count++}`);
             recipeCounts.set(recipeId, count);
+
+            // Bulk Fermenting Potions
+            event.custom({
+                type: "createdieselgenerators:bulk_fermenting",
+                ingredients: [
+                    {
+                        fluid: inputFluid,
+                        amount: 300
+                    },
+                    ingredient
+                ],
+                processingTime: 8000,
+                results: [
+                    {
+                        fluid: outputFluid,
+                        amount: 300
+                    }
+                ]
+            });
         });
     });
 });
