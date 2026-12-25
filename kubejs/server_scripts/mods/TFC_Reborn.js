@@ -1245,11 +1245,11 @@ ServerEvents.recipes((event) => {
             ingredient: {
                 fluid: "tfc:salt_water"
             },
-            amount: 250
+            amount: 1000
         },
         output_fluid: {
             fluid: "tfcreborn:potion/minecraft/water",
-            amount: 250
+            amount: 100
         }
     });
 });
