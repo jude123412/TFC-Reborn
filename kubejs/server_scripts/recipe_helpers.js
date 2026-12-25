@@ -1,39 +1,46 @@
-/*
- * simpleCrushingRecipe(
- *     event,
- *     input,
- *     output,
- *     inputAmount,
- *     outputAmount,
- *     byproducts
- * )
+/**
+ * Creates matching crushing recipes for multiple supported mods.
  *
- * Generates:
+ * Generates crushing recipes for:
  * - TFC Quern
  * - Create Milling
- * - Create Crushing
+ * - Create Crushing (only when byproducts are provided)
  * - Railcraft Crusher
  * - Immersive Engineering Crusher
  *
- * Input supports:
- * - Item IDs
- * - Tags (#namespace:tag)
+ * Supports both item IDs and item tags as inputs, automatically converting
+ * inputs beginning with "#" into tags.
  *
- * Byproducts:
- * [
- *     {
- *         item: 'mod:item',
- *         chance: 0.25,
- *         count: 1 // optional
- *     }
- * ]
+ * Input and output amounts default to 1 if a value less than 2 is provided.
  *
- * Chance scaling:
- * Create     = chance
- * Railcraft  = chance * 2
- * IE         = chance * 3
+ * Supports optional byproducts with individual drop chances and quantities.
+ * Byproducts are only generated for Create Crushing, Railcraft Crusher,
+ * and Immersive Engineering Crusher.
  *
- * Chance is capped at 1.00
+ * Byproduct chance scaling:
+ * - Create Crushing: Original chance (1x)
+ * - Railcraft Crusher: Double chance (2x)
+ * - Immersive Engineering Crusher: Triple chance (3x)
+ *
+ * All scaled probabilities are capped at 100% (1.0).
+ *
+ * Processing requirements:
+ * - Create Milling: 400 ticks
+ * - Create Crushing: 400 ticks
+ * - Immersive Engineering Crusher: 6000 energy
+ *
+ * @param {Object} event - The KubeJS recipe event.
+ * @param {string} input - The input item ID or tag (prefix tags with "#").
+ * @param {string} output - The primary output item ID.
+ * @param {number} inputAmount - The number of input items required (minimum 1).
+ * @param {number} outputAmount - The number of primary output items (minimum 1).
+ * @param {Array<{item: string, chance: number, count?: number}>} byproducts - Optional secondary outputs with drop chances and quantities.
+ *
+ * @example
+ * global.simpleCrushingRecipe(event, "#forge:ores/iron", "minecraft:raw_iron", 1, 2, [
+ *     { item: "minecraft:flint", chance: 0.25, count: 1 },
+ *     { item: "minecraft:gravel", chance: 0.10, count: 2 }
+ * ]);
  */
 global.simpleCrushingRecipe = function (event, input, output, inputAmount, outputAmount, byproducts) {
     let inputCount = inputAmount > 1 ? inputAmount : 1;
@@ -285,17 +292,22 @@ global.simpeCentrifugeRecipe = function (event, input, outputs, toRemove) {
 };
 
 /**
- * Creates standard plate processing recipes for supported mods.
+ * Creates matching plate processing recipes for multiple supported mods.
  *
- * Generates matching plate recipes for:
- * - Create Pressing
- * - Railcraft Rolling Machine
- * - Immersive Engineering Metal Press
- * - Rosia Rolling Machine
+ * Generates plate recipes for:
+ * - Create Pressing (1 input → 1 plate)
+ * - Railcraft Rolling Machine (2 inputs → 2 plates)
+ * - Immersive Engineering Metal Press (1 input → 1 plate)
+ * - Rosia Rolling Machine (1 input → 1 plate)
  *
- * Accepts either an item ID or a tag (prefixed with '#') as input
- * and automatically converts it into the appropriate ingredient format
- * for each recipe type.
+ * Supports both item IDs and item tags as inputs, automatically converting
+ * inputs beginning with "#" into tags.
+ *
+ * Immersive Engineering requires a Plate Mold and consumes 1600 energy.
+ *
+ * @param {Object} event - The KubeJS recipe event.
+ * @param {string} input - The input item ID or tag (prefix tags with "#").
+ * @param {string} output - The output plate item ID.
  */
 global.simplePlateRecipe = function (event, input, output) {
     // Separate Tags
@@ -351,5 +363,60 @@ global.simplePlateRecipe = function (event, input, output) {
         output: {
             item: output
         }
+    });
+};
+
+/**
+ * Creates matching Coke Oven recipes for Railcraft and Immersive Engineering.
+ *
+ * Supports both item IDs and item tags as inputs, automatically converting
+ * inputs beginning with "#" into tags.
+ *
+ * Railcraft's cooking time is multiplied by 4 to account for its different
+ * processing speed, while Immersive Engineering uses the supplied duration.
+ *
+ * @param {Object} event - The KubeJS recipe event.
+ * @param {string} input - The input item ID or tag (prefix tags with "#").
+ * @param {string} output - The output item ID.
+ * @param {number} creosoteAmount - The amount of creosote produced in mB.
+ * @param {number} duration - The processing time in ticks for Immersive Engineering.
+ * @param {number} outputAmount - The number of output items (minimum 1).
+ */
+global.simpleCokeOvenRecipe = function (event, input, output, creosoteAmount, duration, outputAmount) {
+    // Separate Tags
+    let ingredient = input.startsWith("#")
+        ? {
+              tag: input.substring(1)
+          }
+        : {
+              item: input
+          };
+
+    // Calculate Output Count
+    let outputCount = outputAmount > 1 ? outputAmount : 1;
+
+    // Railcraft
+    event.custom({
+        type: "railcraft:coking",
+        ingredient: ingredient,
+        result: {
+            item: output,
+            count: outputCount
+        },
+        cookingTime: duration * 4,
+        creosoteOutput: creosoteAmount,
+        experience: 0.0
+    });
+
+    // Immersive Engineering
+    event.custom({
+        type: "immersiveengineering:coke_oven",
+        input: ingredient,
+        result: {
+            item: output,
+            count: outputCount
+        },
+        creosote: creosoteAmount,
+        time: duration
     });
 };

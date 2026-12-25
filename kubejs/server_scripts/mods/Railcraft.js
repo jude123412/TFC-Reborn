@@ -192,7 +192,6 @@ ServerEvents.recipes((event) => {
     event.remove({ id: "railcraft:coke_oven/charcoal" });
     event.remove({ id: "railcraft:coke_oven/coal_coke_block" });
     event.remove({ id: "railcraft:coke_oven/coal_coke" });
-    event.remove({ id: "railcraft:coke_oven_bricks" });
     event.remove({ id: "railcraft:crusher/crushing_obsidian" });
     event.remove({ id: "railcraft:crusher/crushing_crushed_obsidian" });
     event.remove({ id: "railcraft:crusher/crushing_personal_world_spike" });
@@ -1034,4 +1033,12 @@ ServerEvents.recipes((event) => {
 
     // White Steel Tank Gauge
     event.replaceInput({ id: "railcraft:steel_tank_gauge" }, "minecraft:glass_pane", "#forge:glass_panes/colorless");
+
+    // Coke Oven Bricks
+    event.remove({ id: "railcraft:coke_oven_bricks" });
+    event.shaped(Item.of("railcraft:coke_oven_bricks", 2), ["CMC", "MBM", "CMC"], {
+        C: "tfc:brick/claystone",
+        B: "tfcreborn:ceramic/refractory_brick",
+        M: "#tfc:mortar"
+    });
 });

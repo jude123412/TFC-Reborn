@@ -182,6 +182,13 @@ ServerEvents.recipes((event) => {
     });
 
     // Refractory Bricks
+    event
+        .shapeless(Item.of("tfcreborn:refractory_bricks", 2), [
+            "railcraft:coke_oven_bricks",
+            "2x tfcreborn:ceramic/refractory_brick",
+            "#tfc:chisels"
+        ])
+        .damageIngredient("#tfc:chisels");
     event.shaped(Item.of("tfcreborn:refractory_bricks", 2), ["BMB", "MBM", "BMB"], {
         B: "tfcreborn:ceramic/refractory_brick",
         M: "tfc:mortar"
