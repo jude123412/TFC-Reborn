@@ -55,6 +55,10 @@ ServerEvents.recipes((event) => {
             }
 
             let count = recipeCounts.get(recipeId) ?? 0;
+            // Uncomment to see recipe ids
+            // in server logs
+            // const id = `${recipeId}_${count++}`;
+            // console.log(`[POTION RECIPE] ${id}`);
             event
                 .custom({
                     type: "tfc:barrel_sealed",
@@ -66,11 +70,11 @@ ServerEvents.recipes((event) => {
                         ingredient: {
                             fluid: inputFluid
                         },
-                        amount: 300
+                        amount: 400
                     },
                     output_fluid: {
                         fluid: outputFluid,
-                        amount: 300
+                        amount: 400
                     },
                     duration: 24000
                 })
