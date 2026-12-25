@@ -442,8 +442,7 @@
     {
       "id": "tfc_structures:aurora_palace",
       "biomes": [
-        "#tfc_structures:is_highlands",
-        "tfc:old_mountains"
+        "#tfc_structures:is_any_ocean"
       ],
       "structures": [
         "twilightforest:aurora_palace"
