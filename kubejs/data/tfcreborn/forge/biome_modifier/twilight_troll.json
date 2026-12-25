@@ -2,7 +2,8 @@
   "type": "forge:add_spawns",
   "biomes": [
     "tfc:mountains",
-    "tfc:old_mountains"
+    "tfc:old_mountains",
+    "tfc:highlands"
   ],
   "spawners": {
     "type": "twilightforest:troll",

@@ -4,7 +4,8 @@
     "tfc:plains",
     "tfc:hills",
     "tfc:rolling_hills",
-    "tfc:lowlands"
+    "tfc:lowlands",
+    "tfc:highlands"
   ],
   "spawners": {
     "type": "twilightforest:kobold",

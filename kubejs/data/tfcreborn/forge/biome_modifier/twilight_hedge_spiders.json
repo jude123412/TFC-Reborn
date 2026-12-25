@@ -2,7 +2,8 @@
   "type": "forge:add_spawns",
   "biomes": [
     "tfc:plains",
-    "tfc:lowlands"
+    "tfc:lowlands",
+    "tfc:highlands"
   ],
   "spawners": {
     "type": "twilightforest:hedge_spider",
