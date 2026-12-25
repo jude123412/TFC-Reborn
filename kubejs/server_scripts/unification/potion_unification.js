@@ -70,11 +70,11 @@ ServerEvents.recipes((event) => {
                         ingredient: {
                             fluid: inputFluid
                         },
-                        amount: 400
+                        amount: 300
                     },
                     output_fluid: {
                         fluid: outputFluid,
-                        amount: 400
+                        amount: 300
                     },
                     duration: 24000
                 })
