@@ -21,6 +21,8 @@ StartupEvents.registry("fluid", (event) => {
             .create(fluidId)
             .thinTexture(color)
             .bucketColor(color)
+            .stillTexture('create:fluid/potion_still')
+            .flowingTexture('create:fluid/potion_flow')
             .noBlock()
             .noBucket()
             .tag("tfc:usable_in_wooden_bucket")
