@@ -19,6 +19,7 @@ export default defineConfig([
         JEIKubeJSEvents: "readonly",
         LootJS: "readonly",
         LootEntry: "readonly",
+        JsonIO: "readonly",
 
         ServerEvents: "readonly",
         StartupEvents: "readonly",

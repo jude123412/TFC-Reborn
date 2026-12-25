@@ -1,0 +1,308 @@
+{
+  "potions": [
+    {
+      "id": "apotheosis:absorption",
+      "color": 2445989
+    },
+    {
+      "id": "apotheosis:extra_long_flying",
+      "color": 16733525
+    },
+    {
+      "id": "apotheosis:fatigue",
+      "color": 4866583
+    },
+    {
+      "id": "apotheosis:flying",
+      "color": 16733525
+    },
+    {
+      "id": "apotheosis:grievous",
+      "color": 11141120
+    },
+    {
+      "id": "apotheosis:haste",
+      "color": 14270531
+    },
+    {
+      "id": "apotheosis:knowledge",
+      "color": 16051778
+    },
+    {
+      "id": "apotheosis:levitation",
+      "color": 13565951
+    },
+    {
+      "id": "apotheosis:long_absorption",
+      "color": 2445989
+    },
+    {
+      "id": "apotheosis:long_fatigue",
+      "color": 4866583
+    },
+    {
+      "id": "apotheosis:long_flying",
+      "color": 16733525
+    },
+    {
+      "id": "apotheosis:long_grievous",
+      "color": 11141120
+    },
+    {
+      "id": "apotheosis:long_haste",
+      "color": 14270531
+    },
+    {
+      "id": "apotheosis:long_knowledge",
+      "color": 16051778
+    },
+    {
+      "id": "apotheosis:long_resistance",
+      "color": 9520880
+    },
+    {
+      "id": "apotheosis:long_sundering",
+      "color": 10000536
+    },
+    {
+      "id": "apotheosis:long_vitality",
+      "color": 16733525
+    },
+    {
+      "id": "apotheosis:long_wither",
+      "color": 7561558
+    },
+    {
+      "id": "apotheosis:resistance",
+      "color": 9520880
+    },
+    {
+      "id": "apotheosis:strong_absorption",
+      "color": 2445989
+    },
+    {
+      "id": "apotheosis:strong_fatigue",
+      "color": 4866583
+    },
+    {
+      "id": "apotheosis:strong_grievous",
+      "color": 11141120
+    },
+    {
+      "id": "apotheosis:strong_haste",
+      "color": 14270531
+    },
+    {
+      "id": "apotheosis:strong_knowledge",
+      "color": 16051778
+    },
+    {
+      "id": "apotheosis:strong_resistance",
+      "color": 9520880
+    },
+    {
+      "id": "apotheosis:strong_sundering",
+      "color": 10000536
+    },
+    {
+      "id": "apotheosis:strong_vitality",
+      "color": 16733525
+    },
+    {
+      "id": "apotheosis:strong_wither",
+      "color": 7561558
+    },
+    {
+      "id": "apotheosis:sundering",
+      "color": 10000536
+    },
+    {
+      "id": "apotheosis:vitality",
+      "color": 16733525
+    },
+    {
+      "id": "apotheosis:wither",
+      "color": 7561558
+    },
+    {
+      "id": "minecraft:awkward",
+      "color": 3694022
+    },
+    {
+      "id": "minecraft:fire_resistance",
+      "color": 16750848
+    },
+    {
+      "id": "minecraft:harming",
+      "color": 11101546
+    },
+    {
+      "id": "minecraft:healing",
+      "color": 16262179
+    },
+    {
+      "id": "minecraft:invisibility",
+      "color": 16185078
+    },
+    {
+      "id": "minecraft:leaping",
+      "color": 16646020
+    },
+    {
+      "id": "minecraft:long_fire_resistance",
+      "color": 16750848
+    },
+    {
+      "id": "minecraft:long_invisibility",
+      "color": 16185078
+    },
+    {
+      "id": "minecraft:long_leaping",
+      "color": 16646020
+    },
+    {
+      "id": "minecraft:long_night_vision",
+      "color": 12779366
+    },
+    {
+      "id": "minecraft:long_poison",
+      "color": 8889187
+    },
+    {
+      "id": "minecraft:long_regeneration",
+      "color": 13458603
+    },
+    {
+      "id": "minecraft:long_slow_falling",
+      "color": 15978425
+    },
+    {
+      "id": "minecraft:long_slowness",
+      "color": 9154528
+    },
+    {
+      "id": "minecraft:long_strength",
+      "color": 16762624
+    },
+    {
+      "id": "minecraft:long_swiftness",
+      "color": 3402751
+    },
+    {
+      "id": "minecraft:long_turtle_master",
+      "color": 9274086
+    },
+    {
+      "id": "minecraft:long_water_breathing",
+      "color": 10017472
+    },
+    {
+      "id": "minecraft:long_weakness",
+      "color": 4738376
+    },
+    {
+      "id": "minecraft:luck",
+      "color": 5882118
+    },
+    {
+      "id": "minecraft:mundane",
+      "color": 3694022
+    },
+    {
+      "id": "minecraft:night_vision",
+      "color": 12779366
+    },
+    {
+      "id": "minecraft:poison",
+      "color": 8889187
+    },
+    {
+      "id": "minecraft:regeneration",
+      "color": 13458603
+    },
+    {
+      "id": "minecraft:slow_falling",
+      "color": 15978425
+    },
+    {
+      "id": "minecraft:slowness",
+      "color": 9154528
+    },
+    {
+      "id": "minecraft:strength",
+      "color": 16762624
+    },
+    {
+      "id": "minecraft:strong_harming",
+      "color": 11101546
+    },
+    {
+      "id": "minecraft:strong_healing",
+      "color": 16262179
+    },
+    {
+      "id": "minecraft:strong_leaping",
+      "color": 16646020
+    },
+    {
+      "id": "minecraft:strong_poison",
+      "color": 8889187
+    },
+    {
+      "id": "minecraft:strong_regeneration",
+      "color": 13458603
+    },
+    {
+      "id": "minecraft:strong_slowness",
+      "color": 9154528
+    },
+    {
+      "id": "minecraft:strong_strength",
+      "color": 16762624
+    },
+    {
+      "id": "minecraft:strong_swiftness",
+      "color": 3402751
+    },
+    {
+      "id": "minecraft:strong_turtle_master",
+      "color": 9274854
+    },
+    {
+      "id": "minecraft:swiftness",
+      "color": 3402751
+    },
+    {
+      "id": "minecraft:thick",
+      "color": 3694022
+    },
+    {
+      "id": "minecraft:turtle_master",
+      "color": 9274086
+    },
+    {
+      "id": "minecraft:water",
+      "color": 3694022
+    },
+    {
+      "id": "minecraft:water_breathing",
+      "color": 10017472
+    },
+    {
+      "id": "minecraft:weakness",
+      "color": 4738376
+    },
+    {
+      "id": "railcraft:creosote",
+      "color": 13411072
+    },
+    {
+      "id": "railcraft:long_creosote",
+      "color": 13411072
+    },
+    {
+      "id": "railcraft:strong_creosote",
+      "color": 13411072
+    }
+  ]
+}
