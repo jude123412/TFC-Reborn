@@ -650,4 +650,27 @@ ServerEvents.recipes((event) => {
 
     // Pink Eternal Candle
     event.shapeless(Item.of("minecraft:pink_candle"), ["tfc:candle/pink", "#forge:dusts/glowstone"]);
+
+    // Netherwart
+    event.custom({
+        type: "minecraft:crafting_shapeless",
+        result: {
+            item: "minecraft:nether_wart"
+        },
+        ingredients: [
+            {
+                tag: "botania:shimmering_mushrooms"
+            },
+            {
+                type: "tfc:fluid_item",
+                fluid_ingredient: {
+                    ingredient: "necromancy:blood",
+                    amount: 100
+                }
+            },
+            {
+                tag: "forge:dusts/glowstone"
+            }
+        ]
+    });
 });
