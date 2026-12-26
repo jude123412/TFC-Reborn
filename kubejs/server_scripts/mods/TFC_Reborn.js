@@ -49,6 +49,9 @@ TFCEvents.data((event) => {
     event.itemHeat("tfcreborn:metal/grafter_head/bronze", 2.857, 570, 760);
     event.itemSize("tfcreborn:metal/grafter_head/bronze", "small", "light");
 
+    // Unfinished Lamps
+    event.itemHeat("tfcreborn:metal/unfinished_lamp/gold", 1.667, 636, 848);
+
     // Quicklime
     event.itemSize("tfcreborn:quicklime", "small", "light");
 
@@ -1259,4 +1262,19 @@ ServerEvents.recipes((event) => {
             amount: 100
         }
     });
+
+    // Gold Unfinished Lamp
+    event.custom({
+        type: "tfc:anvil",
+        input: {
+            tag: "forge:ingots/gold"
+        },
+        result: {
+            item: "tfcreborn:metal/unfinished_lamp/gold"
+        },
+        tier: 1,
+        rules: ["draw_third_last", "bend_second_last", "bend_last"],
+        apply_forging_bonus: false
+    });
+    tfc.heating("tfcreborn:metal/unfinished_lamp/gold", 1060).resultFluid(Fluid.of("tfc:metal/gold", 100));
 });
