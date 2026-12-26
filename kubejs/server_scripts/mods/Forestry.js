@@ -4,6 +4,9 @@ TFCEvents.data((event) => {
 
     // Spectacles
     event.itemHeat("forestry:naturalist_helmet", 2.857 * 2.5, 570, 760);
+
+    // Tin Chain
+    event.itemHeat("forestry:tin_chain", 7.143 / 2, 138, 184);
 });
 
 ServerEvents.recipes((event) => {
@@ -537,4 +540,21 @@ ServerEvents.recipes((event) => {
 
     // Jumbo Refractory Eternal Candle
     event.shapeless(Item.of("forestry:jumbo_candle_refractory"), ["minecraft:candle", "8x forestry:refractory_wax"]);
+
+    // Tin Chain
+    event.remove({ id: "forestry:tin_chain" });
+    event.custom({
+        type: "tfc:anvil",
+        input: {
+            tag: "forge:ingots/tin"
+        },
+        result: {
+            item: "forestry:tin_chain",
+            count: 16
+        },
+        tier: 1,
+        rules: ["hit_any", "hit_any", "draw_last"],
+        apply_forging_bonus: false
+    });
+    tfc.heating("forestry:tin_chain", 230).resultFluid(Fluid.of("tfc:metal/tin", 6));
 });
