@@ -1,0 +1,147 @@
+name: Bug Report
+description: Report a bug or unexpected behaviour in TFC Reborn.
+title: "[Bug]: "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve TFC Reborn!
+
+        Please provide as much information as possible so we can
+        investigate and reproduce the issue.
+
+        Before submitting, please check whether the issue has
+        already been reported.
+
+  - type: input
+    id: modpack-version
+    attributes:
+      label: Modpack Version
+      description: Which version of TFC Reborn are you playing?
+      placeholder: "Example: 1.0.0-beta"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue-category
+    attributes:
+      label: Issue Category
+      description: Which area of the modpack is affected?
+      options:
+        - Crash or Startup
+        - World Generation
+        - Gameplay
+        - Crafting or Recipes
+        - Food or Nutrition
+        - Metalworking
+        - Machinery or Automation
+        - Magic or Potions
+        - Mod Compatibility
+        - Graphics or Rendering
+        - Performance
+        - Multiplayer
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: Describe the issue clearly.
+      placeholder: "Explain what went wrong..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Explain how we can reproduce the issue.
+      placeholder: |
+        1. Launch TFC Reborn.
+        2. Enter a world.
+        3. Perform the following action...
+        4. Observe the issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behaviour
+      description: What should have happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behaviour
+      description: What happened instead?
+    validations:
+      required: true
+
+  - type: input
+    id: affected-mod
+    attributes:
+      label: Affected Mod
+      description: Which mod appears to be responsible, if known?
+      placeholder: "Example: TerraFirmaCraft, Create, Botania"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      description: Where did the issue occur?
+      options:
+        - Singleplayer
+        - Multiplayer
+        - Both
+        - Unknown
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or Crash Reports
+      description: |
+        Attach relevant logs or crash reports if available.
+        You can drag and drop files into this field.
+        Please remove any personal or sensitive information.
+      placeholder: "Attach latest.log, crash reports, or relevant errors."
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or Videos
+      description: Attach screenshots or videos demonstrating the issue.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Include anything else that might help.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I am using an official TFC Reborn release.
+          required: true
+        - label: I have checked for existing reports of this issue.
+          required: true
+        - label: I have provided accurate information to the best of my knowledge.
+          required: true
